@@ -5,8 +5,8 @@
 | 대본·가사·프롬프트 | 완료 (2026-11-20) |
 | 그림 16장 | **모두 합격** (2026-11-21) |
 | 영상 16컷 | **모두 합격** (2026-11-21) |
-| 노래 | 아직 (Suno 65~70초) |
-| 음성 | 아직 |
+| 노래 | 완료 (2026-11-30) |
+| 음성 | 완료 (2026-11-30) |
 
 ## 그림 받기 기록
 
@@ -15,3 +15,9 @@
 ## 영상 받기 기록
 - 1차(2026-11-21, 1초 간격 + 움직임 측정) 15개 모두 합격: S02 BTVNxg1gahE, S03 IVGpah3FtrY, S04 F4G4aRWf0Vg, S05 vd9i_5OFHXc, S06 kV0BXLA_yQY, S07 4g24_DXZDfA, S09 oG43hI2w9r4, S10 rmSgzSTNUbM, S11 h6kbhdBB4S0, S12 1zJkGeG2fFM, S13 -2tLVmmv6KQ, S14 VDW8KTkWDoE, S15 MHpKVFTVozw, S16 Wnfk-vcS5xI, S17 nPKkrbUFQ4M. 토롱 다리 4개, 피오 익룡 날개·볏, 수건 몸 색(주황·노랑·초록·하늘색), 복제·엉뚱한 동물 없음. 남은 영상: S18.
 - S18 _OvXoKuclv0 합격(2026-11-21): 다섯 친구 몸 색 수건, 바우 보라 수건 두름, 토롱 다리 4개, 화면 고정. **16화 영상 16컷 모두 완료.** 남은 것: 노래, 음성, 조립.
+
+- (2026-11-30) 노래 받음(bath_song.wav), 음성 새로 만듦(elevenlabs_v4, voices.json), 3초 로고 인트로로 고화질 조립 → `output/69.6초_ko_v1_hq.mp4` + .srt, 썸네일, upload_info.md.
+
+- (2026-11-30) 노래 받음(중), 음성 새로 만듦(elevenlabs_v4, voices.json), 3초 로고 인트로로 고화질 조립 → `output/65.5초_ko_v1_hq.mp4` + .srt, 썸네일, upload_info.md.
+
+- (2026-11-30) 노래 받음(ep16), 음성 새로 만듦(elevenlabs_v4, voices.json), 3초 로고 인트로로 고화질 조립 → `output/_ko_v1_hq.mp4` + .srt, 썸네일, upload_info.md.
