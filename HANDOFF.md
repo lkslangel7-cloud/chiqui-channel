@@ -2,6 +2,12 @@
 
 새 대화의 Claude는 이 파일과 CLAUDE.md를 먼저 읽고 이어서 한다. 규칙은 모두 CLAUDE.md에 있다.
 
+## 허락(권한)
+
+- (2026-11-30, 사용자: 전부 허용) `.claude/settings.json`에 Bash·Edit·Write·Read·Glob·Grep·Artifact·Higgsfield MCP(`mcp__Higgsfield`)·claude-code-remote MCP 등을 모두 허용해 두었다. 새 대화에서 허락을 묻지 않는다.
+- 그래도 **크레딧이 드는 Higgsfield 생성은 CLAUDE.md 규칙대로 먼저 견적을 말하고 사용자 확인을 받는다**(허용 설정과 별개).
+- 설정으로 풀 수 없는 것: 안전 검사(셸 변수로 지우는 `rm` 등 — `"${S:?}"/*`처럼 쓰거나 절대 경로로), 자동 모드가 막는 우회 동작(예: 유튜브 로봇 확인 뚫기 — 사용자 화면 녹화로 대신).
+
 ## 새 컨테이너에서 가장 먼저 (중요)
 
 합격 그림·영상(약 6GB)과 `output/*.mp4`는 용량 때문에 git에 없다. 새 대화는 빈 컨테이너에서 시작하므로:

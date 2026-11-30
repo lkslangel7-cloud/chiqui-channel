@@ -41,7 +41,23 @@
       "mcp__claude-code-remote__read_documentation",
       "Bash(python3 -I tools/check_image.py:*)",
       "Bash(python3 -I /home/user/chiqui-channel/tools/check_image.py:*)",
-      "Bash(git -c push.negotiate=true push:*)"
+      "Bash(git -c push.negotiate=true push:*)",
+      "Bash",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "NotebookEdit",
+      "WebFetch",
+      "WebSearch",
+      "ArtifactComments",
+      "ArtifactData",
+      "Agent",
+      "Skill",
+      "ToolSearch",
+      "mcp__Higgsfield",
+      "mcp__claude-code-remote",
+      "mcp__Claude_Docs"
     ]
   }
 }
