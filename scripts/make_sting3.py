@@ -10,7 +10,9 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 R = Path(__file__).resolve().parent.parent
 SRC = R / "branding/sting_wink_kling_bc1c37b6.mp4"
 OUT = R / "branding/sting3_ko.mp4"
-W, H, FPS, START, DUR = 2560, 1440, 30, 1.0, 3.0  # (2026-11-30 사용자: 3초로)
+W, H, FPS, START, DUR = 2560, 1440, 30, 1.4, 3.0  # (2026-11-30 사용자: 3초로)
+# (2026-11-30 사용자: 윙크로 시작하면 이상, 눈 뜬 채 시작해서 윙크) 1.4~4.4초를 거꾸로 재생: 눈 뜸·팔 내림 → 팔 들고 0.6초쯤 윙크 → 윙크한 채 손 흔들기
+REVERSE = True
 FONT = str(R / "remotion/public/fonts/Jua.ttf")
 LX, LY = 1800, 640
 
@@ -37,7 +39,7 @@ def logo(scale):
     return img
 
 dec = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", str(START), "-t", str(DUR), "-i", str(SRC),
-                        "-vf", f"fps={FPS},scale={W}:{H}:flags=lanczos", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+                        "-vf", ("reverse," if REVERSE else "") + f"fps={FPS},scale={W}:{H}:flags=lanczos", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                         "-ss", "17.9", "-t", "2.1", "-i", str(R / "episodes/ep01/audio/songs/opening.wav"),
                         "-filter_complex", f"[1:a]afade=t=out:st=1.85:d=0.25,adelay=200|200,apad,atrim=0:{DUR}[a]", "-map", "0:v", "-map", "[a]",
