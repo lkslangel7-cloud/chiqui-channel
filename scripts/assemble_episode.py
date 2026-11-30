@@ -36,9 +36,9 @@ def mmss(t: float) -> str:
     return f"{int(t // 60)}:{t % 60:04.1f}"
 
 
-def main(ep_dir: str, out: str, no_subs: bool = False) -> None:
+def main(ep_dir: str, out: str, no_subs: bool = False, order: str = "edit_order.json") -> None:
     ep = Path(ep_dir)
-    spec = json.loads((ep / "edit_order.json").read_text(encoding="utf-8"))
+    spec = json.loads((ep / order).read_text(encoding="utf-8"))  # (2026-11-30) --order=edit_order_short.json 으로 짧은 인트로판
     args, fc = [], []
     missing = []
     for i, v in enumerate(spec["video"]):
@@ -132,9 +132,10 @@ def main(ep_dir: str, out: str, no_subs: bool = False) -> None:
     md += [f"- {mmss(m['at'])} `{m['file']}` ({m.get('from', 0)}초부터 {m['dur']}초, 볼륨 {m['volume']}) — {m.get('note', '')}" for m in musics]
     md += ["", "## 효과음 (캡컷 무료 효과음에서 검색)", ""]
     md += [f"- {mmss(s['at'])} {s['what']}" for s in spec.get("sfx_suggestions", [])]
-    (ep / "edit_order.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (ep / order.replace(".json", ".md")).write_text("\n".join(md) + "\n", encoding="utf-8")
     print("done", out)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], "--no-subs" in sys.argv[3:])
+    _o = next((a.split("=", 1)[1] for a in sys.argv[3:] if a.startswith("--order=")), "edit_order.json")
+    main(sys.argv[1], sys.argv[2], "--no-subs" in sys.argv[3:], _o)
