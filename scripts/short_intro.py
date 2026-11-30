@@ -12,6 +12,7 @@ from pathlib import Path
 ep = Path(sys.argv[1])
 arg = lambda k, d: type(d)(sys.argv[sys.argv.index(k) + 1]) if k in sys.argv else d
 hook_line, pad, HOOK = arg("--hook-line", 4), arg("--hook-pad", 0.5), 3.5
+STING = "--sting" in sys.argv  # (2026-11-30) 주제가 두 줄 대신 3초 로고 인트로(branding/sting_ko.mp4, make_sting.py)
 spec = json.loads((ep / "edit_order.json").read_text(encoding="utf-8"))
 OPEN_END = 20.0  # 원래 오프닝 길이(영상 시작 20초)
 first = [v for v in spec["video"] if v["start"] >= OPEN_END - 1e-6]
@@ -23,26 +24,31 @@ off = ln["at"] - clip["start"] + clip["from"]  # 클립 안에서 대사가 시�
 cfrom = max(clip["from"], off - pad)
 
 A, B = 3.6, 20.36 - 17.9  # 주제가 첫 줄 / 끝 줄 길이
+if STING: A, B = 0.0, 3.0
 INTRO = HOOK + A + B
 shift = INTRO - OPEN_END
 new = dict(spec, title=spec["title"] + " (짧은 인트로)")
-new["video"] = [
-    dict(start=0, file=clip["file"], **{"from": round(cfrom, 2)}, dur=HOOK, note=f"후크: {ln['text']}"),
-    dict(start=HOOK, file="../ep01/clips/ep01_v03.mp4", **{"from": 0}, dur=A, note="주제가 첫 줄 (1화 다섯 친구)"),
-    dict(start=HOOK + A, file="../ep01/clips/ep01_v04.mp4", **{"from": 0}, dur=round(B, 2), note="치키치키 출발! (1화 점프)"),
-] + [dict(v, start=round(v["start"] + shift, 2)) for v in first]
+hookv = [dict(start=0, file=clip["file"], **{"from": round(cfrom, 2)}, dur=HOOK, note=f"후크: {ln['text']}")]
+if STING:
+    introv = [dict(start=HOOK, file="../../branding/sting_ko.mp4", **{"from": 0}, dur=B, note="치키 타운 로고 인트로 3초")]
+else:
+    introv = [dict(start=HOOK, file="../ep01/clips/ep01_v03.mp4", **{"from": 0}, dur=A, note="주제가 첫 줄 (1화 다섯 친구)"),
+              dict(start=HOOK + A, file="../ep01/clips/ep01_v04.mp4", **{"from": 0}, dur=round(B, 2), note="치키치키 출발! (1화 점프)")]
+new["video"] = hookv + introv + [dict(v, start=round(v["start"] + shift, 2)) for v in first]
 new["lines"] = [dict(ln, at=round(ln["at"] - clip["start"] - (cfrom - clip["from"]), 2))] + \
                [dict(l, at=round(l["at"] + shift, 2)) for l in spec["lines"]]
 mus = [m for m in spec["music"] if m["at"] >= OPEN_END - 1e-6]
-new["music"] = [
-    dict(file="../ep01/audio/songs/bgm.wav", at=0, **{"from": 0}, dur=HOOK, volume=0.25, fade_out=0.4, note="후크 배경음악"),
-    dict(file="../ep01/audio/songs/opening.wav", at=HOOK, **{"from": 0}, dur=A, volume=0.9, fade_out=0.15, note="주제가 첫 줄"),
-    dict(file="../ep01/audio/songs/opening.wav", at=HOOK + A, **{"from": 17.9}, dur=round(B, 2), volume=0.9, fade_in=0.1, fade_out=0.4, note="주제가 끝 줄"),
-] + [dict(m, at=round(m["at"] + shift, 2)) for m in mus]
+hookm = [dict(file="../ep01/audio/songs/bgm.wav", at=0, **{"from": 0}, dur=HOOK, volume=0.25, fade_out=0.4, note="후크 배경음악")]
+if STING:
+    introm = [dict(file="../ep01/audio/songs/opening.wav", at=HOOK + 0.3, **{"from": 17.9}, dur=2.46, volume=0.9, fade_out=0.4, note="치키치키 출발! (로고 인트로)")]
+else:
+    introm = [dict(file="../ep01/audio/songs/opening.wav", at=HOOK, **{"from": 0}, dur=A, volume=0.9, fade_out=0.15, note="주제가 첫 줄"),
+              dict(file="../ep01/audio/songs/opening.wav", at=HOOK + A, **{"from": 17.9}, dur=round(B, 2), volume=0.9, fade_in=0.1, fade_out=0.4, note="주제가 끝 줄")]
+new["music"] = hookm + introm + [dict(m, at=round(m["at"] + shift, 2)) for m in mus]
 caps = [c for c in spec.get("captions", []) if c["at"] >= OPEN_END - 1e-6]
-new["captions"] = [dict(at=HOOK, end=HOOK + A, text="쿵쿵 쾅! 쿵쿵 쾅!"), dict(at=HOOK + A, end=round(INTRO, 2), text="치키치키 출발!")] + \
+new["captions"] = ([] if STING else [dict(at=HOOK, end=HOOK + A, text="쿵쿵 쾅! 쿵쿵 쾅!"), dict(at=HOOK + A, end=round(INTRO, 2), text="치키치키 출발!")]) + \
                   [dict(c, at=round(c["at"] + shift, 2), end=round(c["end"] + shift, 2)) for c in caps]
 new["length"] = round(spec["length"] + shift, 2)
 new["sfx_suggestions"] = [dict(s, at=round(s["at"] + shift, 2)) for s in spec.get("sfx_suggestions", []) if s["at"] >= OPEN_END]
-(ep / "edit_order_short.json").write_text(json.dumps(new, ensure_ascii=False, indent=1), encoding="utf-8")
+(ep / ("edit_order_sting.json" if STING else "edit_order_short.json")).write_text(json.dumps(new, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"인트로 {INTRO:.2f}초 (원래 20초), 전체 {new['length']}초, 후크 = {clip['file']} {cfrom:.2f}초부터: {ln['text']}")
