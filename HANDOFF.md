@@ -36,7 +36,7 @@
 |---|---|
 | 1~8화 | 유튜브 업로드 완료 |
 | 9~14화 | 고화질 완성 (`output/epXX_ko_vN_hq.mp4` + .srt, upload_info.md, 썸네일). **11화는 11-30에 새 로고 인트로로 다시 완성(`ep11_ko_v5_hq`, 2:34)** |
-| 15~16화 | **고화질 완성(11-30)** `output/ep15_ko_v1_hq.mp4`(2:41)·`ep16_ko_v1_hq.mp4`(2:47) + .srt, 3초 로고 인트로, upload_info.md·썸네일. 조립 `scripts/build_ep11_15.py ep15`, `scripts/build_ep16_20.py ep16` |
+| 15~16화 | **고화질 완성(11-30)** `output/ep15_ko_v2_hq.mp4`(2:41)·`ep16_ko_v2_hq.mp4`(2:47) + .srt, 3초 로고 인트로, upload_info.md·썸네일. 조립 `scripts/build_ep11_15.py ep15`, `scripts/build_ep16_20.py ep16` |
 | 17~43화 | 그림·영상 16/16, **노래(Suno) 기다림** |
 | 44~48화 | 그림·영상 모두 완료(공통 컷 포함 16/16), **노래(Suno) 기다림** |
 | 49~60화 | **그림 16/16 모두 완료**, 영상은 다음 달 크레딧으로 (약 170개: 5초 62 + 10초 108 ≈ Kling 2,780크레딧) |
@@ -92,7 +92,7 @@
 
 ## 한 화 완성하기 (14화에서 한 그대로)
 
-1. 노래 wav를 `episodes/epXX/audio/songs/<이름>.wav`로 저장, faster-whisper(small, word_timestamps)로 받아써서 후렴·1~4절 시작 시각을 잰다.
+1. 노래 wav를 `episodes/epXX/audio/songs/<이름>.wav`로 저장, faster-whisper로 받아써서 후렴·1~4절과 **가사 줄마다** 시작 시각을 잰다. (2026-11-30, 15화 자막 어긋남) small·medium은 줄 시작이 0.5~1초 틀려서 **large-v3-turbo**(word_timestamps, vad_filter=False)를 쓴다. 메아리 "(칙칙폭폭!)"처럼 괄호 부분이 끝난 뒤에 다음 줄이 시작하는지 본다. 흐린 곳은 그 부분만 7초로 잘라 다시 받아쓴다.
 2. 음성: 대본 「대사 모음」에서 새 줄만 elevenlabs_v4로(모두 = 치키+로로 두 목소리를 60ms 어긋나게 amix). 와아·안녕 등 ♻ 표시는 1화 파일 복사. **만들기 전에 크레딧(줄당 0.23)을 알리고 확인받는다.** 받아쓰기로 대사 확인.
 3. `scripts/build_ep11_15.py`에 그 화 build(...) 추가 → edit_order.json. 노래 앞 첫 구간이 15초를 넘으면 1화 달리기 + 2화 출발로 나눈다(14화 블록 참고). 촛불 끄기처럼 대사와 동작이 맞아야 하는 컷은 speed로 늦춘다.
 4. `python3 -I scripts/assemble_episode.py episodes/epXX output/epXX_ko_v1_hq.mp4` (백그라운드, 한 번에 하나). 3초 간격 프레임으로 전체 확인.

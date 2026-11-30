@@ -21,3 +21,4 @@
 - (2026-11-30) 노래 받음(중), 음성 새로 만듦(elevenlabs_v4, voices.json), 3초 로고 인트로로 고화질 조립 → `output/65.5초_ko_v1_hq.mp4` + .srt, 썸네일, upload_info.md.
 
 - (2026-11-30) 노래 받음(ep16), 음성 새로 만듦(elevenlabs_v4, voices.json), 3초 로고 인트로로 고화질 조립 → `output/_ko_v1_hq.mp4` + .srt, 썸네일, upload_info.md.
+- (2026-11-30, 사용자: 15화 노래와 자막이 조금 안 맞음) 가사 자막 시간을 large-v3-turbo 단어 시간으로 다시 맞춰 `output/ep16_ko_v2_hq.mp4`로 다시 조립(15화는 후렴 "친구들아 어서 타"가 1초 일찍 떴음, 16화도 0.3~0.9초 늦던 줄 고침).
