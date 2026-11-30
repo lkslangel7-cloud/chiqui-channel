@@ -15,7 +15,7 @@ hook_line, pad, HOOK = arg("--hook-line", 4), arg("--hook-pad", 0.5), 3.5
 STING = "--sting" in sys.argv
 NOHOOK = "--no-hook" in sys.argv  # (2026-11-30) 후크 없이 로고 2.2초로 바로 시작
 if NOHOOK: HOOK = 0.0
-STING_LEN = 2.2  # (2026-11-30) 주제가 두 줄 대신 3초 로고 인트로(branding/sting_ko.mp4, make_sting.py)
+STING_LEN = 3.0  # (2026-11-30) 치키 윙크 로고 3초(branding/sting3_ko.mp4)  # (2026-11-30) 주제가 두 줄 대신 3초 로고 인트로(branding/sting_ko.mp4, make_sting.py)
 spec = json.loads((ep / "edit_order.json").read_text(encoding="utf-8"))
 OPEN_END = 20.0  # 원래 오프닝 길이(영상 시작 20초)
 first = [v for v in spec["video"] if v["start"] >= OPEN_END - 1e-6]
@@ -33,7 +33,7 @@ shift = INTRO - OPEN_END
 new = dict(spec, title=spec["title"] + " (짧은 인트로)")
 hookv = [] if NOHOOK else [dict(start=0, file=clip["file"], **{"from": round(cfrom, 2)}, dur=HOOK, note=f"후크: {ln['text']}")]
 if STING:
-    introv = [dict(start=HOOK, file="../../branding/sting_ko.mp4", **{"from": 0}, dur=B, note=f"치키 타운 로고 인트로 {STING_LEN}초")]
+    introv = [dict(start=HOOK, file="../../branding/sting3_ko.mp4", **{"from": 0}, dur=B, note=f"치키 타운 로고 인트로 {STING_LEN}초")]
 else:
     introv = [dict(start=HOOK, file="../ep01/clips/ep01_v03.mp4", **{"from": 0}, dur=A, note="주제가 첫 줄 (1화 다섯 친구)"),
               dict(start=HOOK + A, file="../ep01/clips/ep01_v04.mp4", **{"from": 0}, dur=round(B, 2), note="치키치키 출발! (1화 점프)")]
@@ -43,7 +43,7 @@ new["lines"] = ([] if NOHOOK else [dict(ln, at=round(ln["at"] - clip["start"] - 
 mus = [m for m in spec["music"] if m["at"] >= OPEN_END - 1e-6]
 hookm = [] if NOHOOK else [dict(file="../ep01/audio/songs/bgm.wav", at=0, **{"from": 0}, dur=HOOK, volume=0.25, fade_out=0.4, note="후크 배경음악")]
 if STING:
-    introm = [dict(file="../ep01/audio/songs/opening.wav", at=HOOK, **{"from": 17.9}, dur=2.1, volume=0.9, fade_out=0.25, note="치키치키 출발! (로고 인트로)")]
+    introm = [dict(file="../ep01/audio/songs/opening.wav", at=HOOK + 0.2, **{"from": 17.9}, dur=2.1, volume=0.9, fade_out=0.25, note="치키치키 출발! (로고 인트로)")]
 else:
     introm = [dict(file="../ep01/audio/songs/opening.wav", at=HOOK, **{"from": 0}, dur=A, volume=0.9, fade_out=0.15, note="주제가 첫 줄"),
               dict(file="../ep01/audio/songs/opening.wav", at=HOOK + A, **{"from": 17.9}, dur=round(B, 2), volume=0.9, fade_in=0.1, fade_out=0.4, note="주제가 끝 줄")]

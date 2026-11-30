@@ -18,3 +18,4 @@
 - S15 다시 만든 영상 1lHddJmM3DM(2026-11-20) 사용: 오물오물 → 눈이 반짝 동그래짐 → 활짝 웃고 한 입 더. 예전 k7k2yR0xIOY는 clips/web에 예비.
 
 - (2026-11-25) **완성**: output/ep11_ko_v1_hq.mp4 (2:51, 2560×1440, 오류 0) + .srt. 노래는 뒤 반복 후렴(58초~)을 잘라 52초에서 페이드. 썸네일 S15(브로콜리 냠), upload_info.md. edit_order는 scripts/build_ep11_15.py.
+- (2026-11-30) 11화 다시 완성: output/ep11_ko_v5_hq.mp4 (2:34). 인트로 20초 → 3초 치키 윙크 로고(branding/sting3_ko.mp4) 뒤 바로 이야기. edit_order_sting.json(short_intro.py --sting --no-hook). upload_info 순서 시간 17초 당김.
