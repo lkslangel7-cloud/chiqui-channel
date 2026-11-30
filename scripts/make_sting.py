@@ -1,7 +1,7 @@
 """(2026-11-30, 사용자: 핑크퐁·베베핀처럼 짧은 인트로) 3초 채널 로고 인트로(sting)를 만든다. 크레딧 0.
 - 그림: branding/banner_chars_cutout.png(다섯 친구) + "치키 타운 / Chiqui Town" 글자가 통통 튀며 나타남, 반짝이
 - 소리: 1화 오프닝 끝 줄 "치키치키 출발!"(아이들 합창)
-사용: python3 -I scripts/make_sting.py [ko|en|es]  → branding/sting_ko.mp4 (2560x1440, 3초)
+사용: python3 -I scripts/make_sting.py [ko|en|es]  → branding/sting_ko.mp4 (2560x1440, 2.2초)
 """
 import math, random, subprocess, sys
 from pathlib import Path
@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 R = Path(__file__).resolve().parent.parent
 LANG = sys.argv[1] if len(sys.argv) > 1 else "ko"
 TITLE = {"ko": ("치키 타운", "Chiqui Town"), "en": ("Chiqui Town", ""), "es": ("Chiqui Town", "Español")}[LANG]
-W, H, FPS, DUR = 2560, 1440, 30, 3.0
+W, H, FPS, DUR = 2560, 1440, 30, 2.2  # (2026-11-30 사용자: 3초도 길고 어색) 2.2초
 FONT = str(R / "remotion/public/fonts/Jua.ttf")
 OUT = R / f"branding/sting_{LANG}.mp4"
 
@@ -34,11 +34,10 @@ def title_img(scale):
         d.text(((img.width - w2) // 2 + sw2, h1 + gap), TITLE[1], font=f2, fill=(255, 255, 255), stroke_width=sw2, stroke_fill=(74, 140, 210))
     return img
 
-def ease_pop(t):  # 0.25초에 나타나 0.55초에 1.18배, 0.8초에 1.0, 그 뒤 살짝 통통
-    if t < 0.25: return 0
-    if t < 0.55: u = (t - 0.25) / 0.3; return 1.18 * (1 - (1 - u) ** 3)
-    if t < 0.8: u = (t - 0.55) / 0.25; return 1.18 - 0.18 * (1 - (1 - u) ** 2)
-    return 1.0 + 0.025 * math.sin((t - 0.8) * 2 * math.pi * 1.6)
+def ease_pop(t):  # 바로 튀어나옴: 0.2초에 1.15배, 0.4초에 1.0, 그 뒤 살짝 통통
+    if t < 0.2: u = t / 0.2; return 1.15 * (1 - (1 - u) ** 3)
+    if t < 0.4: u = (t - 0.2) / 0.2; return 1.15 - 0.15 * (1 - (1 - u) ** 2)
+    return 1.0 + 0.02 * math.sin((t - 0.4) * 2 * math.pi * 2)
 
 random.seed(7)
 SPARKS = [(random.uniform(0, 2 * math.pi), random.uniform(380, 760), random.uniform(16, 34), random.choice([(255, 255, 255), (255, 236, 140), (255, 190, 220)])) for _ in range(22)]
@@ -50,8 +49,8 @@ def star(d, x, y, r, col, a):
 
 cache = {}
 proc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                         "-ss", "17.9", "-t", "2.46", "-i", str(R / "episodes/ep01/audio/songs/opening.wav"),
-                         "-filter_complex", "[1:a]afade=t=out:st=2.06:d=0.4,adelay=300|300,apad,atrim=0:3[a]", "-map", "0:v", "-map", "[a]",
+                         "-ss", "17.9", "-t", "2.1", "-i", str(R / "episodes/ep01/audio/songs/opening.wav"),
+                         "-filter_complex", "[1:a]afade=t=out:st=1.85:d=0.25,apad,atrim=0:2.2[a]", "-map", "0:v", "-map", "[a]",
                          "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", str(DUR), str(OUT)],
                         stdin=subprocess.PIPE)
 for i in range(int(DUR * FPS)):
@@ -64,8 +63,8 @@ for i in range(int(DUR * FPS)):
     if s > 0.02:
         ti = cache.get(s) or cache.setdefault(s, title_img(s))
         fr.alpha_composite(ti, (CX - ti.width // 2, max(0, CY - ti.height // 2)))
-    if 0.5 < t < 1.6:  # 반짝이 퍼짐
-        u = (t - 0.5) / 1.1; d = ImageDraw.Draw(fr)
+    if 0.2 < t < 1.2:  # 반짝이 퍼짐
+        u = (t - 0.2) / 1.0; d = ImageDraw.Draw(fr)
         for ang, dist, r, col in SPARKS:
             x = CX + math.cos(ang) * dist * (0.4 + 0.6 * u); y = CY + math.sin(ang) * dist * 0.45 * (0.4 + 0.6 * u)
             star(d, x, y, r * (1 - 0.5 * u), col, int(255 * (1 - u)))
