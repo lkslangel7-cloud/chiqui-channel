@@ -57,6 +57,23 @@ def build(ep, title, song, songlen, sec, intro, intro_lines, post, post_lines, o
     (R / ep / "edit_order.json").write_text(json.dumps(dict(title=title, length=total, draft="완성", video=V, lines=L, music=M, captions=C, sfx_suggestions=[]), ensure_ascii=False, indent=2), encoding="utf-8")
     print(ep, total, len(C) - len(OPENCAP) - len(ENDCAP), "lyric captions of", len(ly))
 
+
+def split_run(ep):
+    """노래 앞 첫 구간이 15초를 넘으면 1화 달리기 반 + 2화 다 같이 출발 반으로 나눈다 (14화와 같음)."""
+    p = R / ep / "edit_order.json"; d = json.loads(p.read_text(encoding="utf-8"))
+    i = next(i for i, x in enumerate(d["video"]) if x["file"].endswith("ep01_v05.mp4"))
+    a = d["video"][i]; h = round(a["dur"] / 2, 2)
+    d["video"][i:i + 1] = [dict(a, dur=h, speed=1.0), dict(start=round(a["start"] + h, 2), file="../ep02/clips/ep02_s08.mp4", **{"from": 0}, dur=round(a["dur"] - h, 2), note="다 같이 출발 (2화, 노래 후렴)")]
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+
+def new_farewell(ep):
+    """(2026-11-30, 사용자: 마지막 손 흔드는 장면에서 토롱·바우 손이 다섯 개) 엔딩 마지막 인사 4화 S21 → 5화 S18(무지개 아래 다섯 친구, 네 발 모두 땅). 춤(4화 S20)은 그대로."""
+    p = R / ep / "edit_order.json"; d = json.loads(p.read_text(encoding="utf-8"))
+    for v in d["video"]:
+        if v["file"].endswith("ep04_s21.mp4"):
+            v.update(file="../ep05/clips/ep05_s18.mp4", speed=1.0, note="엔딩 인사 (5화 무지개 아래 다섯 친구)"); v.pop("pingpong", None)
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+
 # 7화 사과 (노래 53.6초)
 build("ep07", "7화 사과야 어디 있니?", "apple_song.wav", 53.6,
       [(12.6, {}, [2.5, 5.1, 7.9, 10.1, 12.6, 15.3, 17.4]), (20.1, {}, [20.1, 22.8, 25.2]), (27.8, {"keep": 6.5}, [27.8, 30.3, 32.4]), (35.3, {}, [35.3, 37.8, 40.0]), (42.6, {}, [42.6, 45.3, 47.8, 50.2])],

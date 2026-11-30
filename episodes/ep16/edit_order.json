@@ -169,12 +169,11 @@
     },
     {
       "start": 174.5,
-      "file": "../ep04/clips/ep04_s21.mp4",
+      "file": "../ep05/clips/ep05_s18.mp4",
       "from": 0,
       "dur": 10,
-      "note": "엔딩 노을 인사 (4화)",
-      "speed": 0.9,
-      "pingpong": true
+      "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+      "speed": 1.0
     }
   ],
   "lines": [
