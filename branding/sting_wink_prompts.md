@@ -19,3 +19,4 @@ Chiqui gives ONE big cute wink: the LEFT eye closes and opens again once while t
 
 확인할 것: 윙크가 정말 한쪽 눈만(두 눈 다 감으면 '깜빡'), 손 흔들 때 다리 5개 안 생김, 배경색 그대로, 확대·자리 이동 없음.
 합격하면 make_sting2.py에서 오려 낸 치키 대신 이 영상을 쓰고, 오른쪽에 로고를 톡 튀어나오게 붙인다(크레딧 0).
+- (2026-11-30) 시작 그림 합격: 9Xk0w162WYw (branding/sting_wink_start_9Xk0w162WYw.png). 배경 한 가지 하늘색(#47AAF3), 치키 왼쪽, 뒷다리 둘로 서기, 두 눈 뜸, 글자 없음.
