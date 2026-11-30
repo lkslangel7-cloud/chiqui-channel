@@ -14,6 +14,8 @@
 
 ## 페이지 (아티팩트, 같은 URL에 계속 다시 올림)
 
+- **모든 아티팩트 URL과 새 대화에서 다시 올리는 순서는 `ARTIFACTS.md`에 있다.** (먼저 `read` → 저장 파일을 바탕으로 고침 → 같은 URL에 올림)
+
 - 완성 영상 + 진행 현황 탭: https://claude.ai/artifact/VrXoeRAAETxzuRQbFUxKJ6
   - 만들기: `python3 prompts/build_video_page.py <스크래치패드>/videopage`
   - 올리기: index.html. 새로 완성한 화는 `v/epXX.mp4`·`t/epXX.jpg`·`th/epXX.jpg`도 `files`로 올린다(바꿀 때는 `overwrite_unread`).
