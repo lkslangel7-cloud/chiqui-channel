@@ -69,7 +69,17 @@
   - 11~12화 방식: `python3 -I scripts/build_ep11_15.py epXX` (노래 파일·길이를 거기에 추가)
   - 기본 2560×1440 고화질. **조립은 한 번에 하나만** 돌린다(동시에 돌리면 파일이 깨짐).
 - 음성: elevenlabs_v4, 줄당 약 0.23크레딧. **크레딧을 쓰기 전에 반드시 비용을 알리고 확인받는다.**
-  - voice_id: 치키 0178ef57-ada4-43d9-992b-8d9221045bb4, 바우 ca12fd00-218c-5198-b10c-7d36e768c12c, 내레이션 c25f78a0-714e-42af-8da3-a399cef94968, 로로 5c615d8a-5135-539d-8ab0-497b7ceabbae
+  - 같은 내용이 `episodes/voices.json`에도 있다. voice_id (모두 `voice_type: "preset"`, model `elevenlabs_v4`, stability·similarity_boost 기본값). (2026-11-30) 토롱·피오가 빠져 있던 것을 Higgsfield 음성 기록(1화 "쭈욱~ 여기 있다!", "슝~ 나도!", 5화 "무서워…", "내가 도와줄게!")에서 찾아 넣음:
+
+    | 역할 | 목소리 이름 | voice_id |
+    |---|---|---|
+    | 치키 | Pixie (여, 어림) | 0178ef57-ada4-43d9-992b-8d9221045bb4 |
+    | 로로 | Kayla (여, 어림) | 5c615d8a-5135-539d-8ab0-497b7ceabbae |
+    | **토롱** | **Zoe (여, 어림)** | **d0374db1-44b9-4f05-939e-0a9ae9dbbe6a** |
+    | **피오** | **Skye (여, 어림)** | **1fb253b8-928b-4d29-a349-f242a71eaddf** |
+    | 바우 할아버지 | Bob (남, 중년) | ca12fd00-218c-5198-b10c-7d36e768c12c |
+    | 내레이션 | Hana (여, 어림) | c25f78a0-714e-42af-8da3-a399cef94968 |
+    | 모두 | 치키 + 로로 두 목소리를 60ms 어긋나게 amix | |
 - 커밋: `git -c user.name=lkslangel7 -c user.email=lkslangel7@gmail.com commit` 후 push.
 
 ## 나중에 할 일

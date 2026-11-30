@@ -1,0 +1,27 @@
+{
+ "_설명": "대사 음성(elevenlabs_v4, voice_type preset). 2026-11-30 Higgsfield 음성 기록에서 확인. 모두 = chiqui+roro 60ms 어긋나게 amix",
+ "chiqui": {
+  "name": "Pixie",
+  "voice_id": "0178ef57-ada4-43d9-992b-8d9221045bb4"
+ },
+ "roro": {
+  "name": "Kayla",
+  "voice_id": "5c615d8a-5135-539d-8ab0-497b7ceabbae"
+ },
+ "torong": {
+  "name": "Zoe",
+  "voice_id": "d0374db1-44b9-4f05-939e-0a9ae9dbbe6a"
+ },
+ "pio": {
+  "name": "Skye",
+  "voice_id": "1fb253b8-928b-4d29-a349-f242a71eaddf"
+ },
+ "bau": {
+  "name": "Bob",
+  "voice_id": "ca12fd00-218c-5198-b10c-7d36e768c12c"
+ },
+ "narr": {
+  "name": "Hana",
+  "voice_id": "c25f78a0-714e-42af-8da3-a399cef94968"
+ }
+}
