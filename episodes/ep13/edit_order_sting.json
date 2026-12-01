@@ -1,0 +1,405 @@
+{
+ "title": "13화 아~ 해 보세요! (짧은 인트로)",
+ "length": 169.0,
+ "draft": "완성",
+ "video": [
+  {
+   "start": 0.0,
+   "file": "../../branding/sting3_ko.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "note": "치키 타운 로고 인트로 3.0초"
+  },
+  {
+   "start": 3.0,
+   "file": "clips/ep13_s02.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S02"
+  },
+  {
+   "start": 13.0,
+   "file": "clips/ep13_s03.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S03",
+   "speed": 0.7
+  },
+  {
+   "start": 18.0,
+   "file": "clips/ep13_s04.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S04"
+  },
+  {
+   "start": 23.0,
+   "file": "clips/ep13_s05.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S05"
+  },
+  {
+   "start": 28.0,
+   "file": "clips/ep13_s06.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S06"
+  },
+  {
+   "start": 33.0,
+   "file": "clips/ep13_s07.mp4",
+   "from": 0,
+   "dur": 4,
+   "note": "S07"
+  },
+  {
+   "start": 37.0,
+   "file": "../ep01/clips/ep01_v05.mp4",
+   "from": 0,
+   "dur": 11.2,
+   "note": "치키 달리기 (1화, 노래 후렴)",
+   "speed": 0.89
+  },
+  {
+   "start": 48.2,
+   "file": "clips/ep13_s09.mp4",
+   "from": 0,
+   "dur": 11.8,
+   "note": "S09 (노래 1절)",
+   "speed": 0.85
+  },
+  {
+   "start": 60.0,
+   "file": "clips/ep13_s10.mp4",
+   "from": 0,
+   "dur": 8.6,
+   "note": "S10 (노래 2절)"
+  },
+  {
+   "start": 68.6,
+   "file": "clips/ep13_s11.mp4",
+   "from": 0,
+   "dur": 12.7,
+   "note": "S11 (노래 3절)",
+   "speed": 0.79
+  },
+  {
+   "start": 81.3,
+   "file": "clips/ep13_s12.mp4",
+   "from": 0,
+   "dur": 10.4,
+   "note": "S12 (노래 4절)",
+   "speed": 0.96
+  },
+  {
+   "start": 91.7,
+   "file": "clips/ep13_s13.mp4",
+   "from": 0,
+   "dur": 12.3,
+   "note": "S13 (노래 후렴)",
+   "speed": 0.81
+  },
+  {
+   "start": 104.0,
+   "file": "clips/ep13_s14.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S14"
+  },
+  {
+   "start": 109.0,
+   "file": "clips/ep13_s15.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S15"
+  },
+  {
+   "start": 119.0,
+   "file": "clips/ep13_s16.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S16"
+  },
+  {
+   "start": 129.0,
+   "file": "clips/ep13_s17.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S17"
+  },
+  {
+   "start": 139.0,
+   "file": "clips/ep13_s18.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S18"
+  },
+  {
+   "start": 149.0,
+   "file": "../ep04/clips/ep04_s20.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "엔딩 춤 (4화)"
+  },
+  {
+   "start": 159.0,
+   "file": "../ep05/clips/ep05_s18.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+   "speed": 1.0
+  }
+ ],
+ "lines": [
+  {
+   "at": 5.0,
+   "audio": "audio/ko/01_bau.wav",
+   "who": "바우 할아버지",
+   "text": "오늘은 건강 검진 날!"
+  },
+  {
+   "at": 14.0,
+   "audio": "audio/ko/02_roro.wav",
+   "who": "로로",
+   "text": "무서워..."
+  },
+  {
+   "at": 18.8,
+   "audio": "audio/ko/03_bau.wav",
+   "who": "바우 할아버지",
+   "text": "괜찮아, 하나도 안 아파."
+  },
+  {
+   "at": 24.0,
+   "audio": "audio/ko/04_chiqui.wav",
+   "who": "치키",
+   "text": "내가 먼저 할래!"
+  },
+  {
+   "at": 29.0,
+   "audio": "audio/ko/05_roro.wav",
+   "who": "로로",
+   "text": "나는... 나중에."
+  },
+  {
+   "at": 33.8,
+   "audio": "audio/ko/06_all.wav",
+   "who": "모두",
+   "text": "로로야, 같이 하자!"
+  },
+  {
+   "at": 104.5,
+   "audio": "audio/ko/07_narr.wav",
+   "who": "내레이션",
+   "text": "로로는 무엇을 받았을까?"
+  },
+  {
+   "at": 110.5,
+   "audio": "audio/ko/08_roro.wav",
+   "who": "로로",
+   "text": "용감한 별이다!"
+  },
+  {
+   "at": 113.5,
+   "audio": "audio/ko/12_all.wav",
+   "who": "모두",
+   "text": "와아~"
+  },
+  {
+   "at": 120.0,
+   "audio": "audio/ko/09_bau.wav",
+   "who": "바우 할아버지",
+   "text": "아프면 꼭 말해 주렴."
+  },
+  {
+   "at": 130.0,
+   "audio": "audio/ko/10_all.wav",
+   "who": "모두",
+   "text": "우리 모두 용감한 별!"
+  },
+  {
+   "at": 140.5,
+   "audio": "audio/ko/11_all.wav",
+   "who": "모두",
+   "text": "건강해!"
+  },
+  {
+   "at": 166.6,
+   "audio": "audio/ko/13_chiqui.wav",
+   "who": "치키",
+   "text": "안녕!"
+  }
+ ],
+ "music": [
+  {
+   "file": "../ep01/audio/songs/opening.wav",
+   "at": 0.2,
+   "from": 17.9,
+   "dur": 2.1,
+   "volume": 0.9,
+   "fade_out": 0.25,
+   "note": "치키치키 출발! (로고 인트로)"
+  },
+  {
+   "file": "../ep01/audio/songs/bgm.wav",
+   "at": 3.0,
+   "from": 0,
+   "dur": 34.6,
+   "volume": 0.3,
+   "fade_in": 1,
+   "fade_out": 1.5,
+   "note": "배경음악"
+  },
+  {
+   "file": "audio/songs/checkup_song.wav",
+   "at": 37.0,
+   "from": 0,
+   "dur": 67.0,
+   "volume": 0.9,
+   "fade_out": 1,
+   "note": "노래"
+  },
+  {
+   "file": "../ep01/audio/songs/bgm.wav",
+   "at": 104.0,
+   "from": 0,
+   "dur": 45.4,
+   "volume": 0.3,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "note": "배경음악"
+  },
+  {
+   "file": "../ep01/audio/songs/ending.wav",
+   "at": 149.4,
+   "from": 0,
+   "dur": 19.56,
+   "volume": 0.9,
+   "note": "엔딩 주제가"
+  }
+ ],
+ "captions": [
+  {
+   "at": 38.4,
+   "end": 41.2,
+   "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+  },
+  {
+   "at": 41.2,
+   "end": 44.0,
+   "text": "아~ 해 보세요! (아~!)"
+  },
+  {
+   "at": 44.0,
+   "end": 46.5,
+   "text": "하나도 안 무서워"
+  },
+  {
+   "at": 46.5,
+   "end": 48.5,
+   "text": "치키치키 튼튼!"
+  },
+  {
+   "at": 48.5,
+   "end": 52.1,
+   "text": "키 재기 쭈욱쭈욱"
+  },
+  {
+   "at": 52.1,
+   "end": 54.0,
+   "text": "토롱이 제일 커"
+  },
+  {
+   "at": 54.0,
+   "end": 59.7,
+   "text": "쭉쭉 컸네 (와!)"
+  },
+  {
+   "at": 60.3,
+   "end": 62.8,
+   "text": "콩닥콩닥 청진기"
+  },
+  {
+   "at": 62.8,
+   "end": 65.1,
+   "text": "치키 마음 소리"
+  },
+  {
+   "at": 65.1,
+   "end": 68.3,
+   "text": "콩닥콩닥 (콩닥!)"
+  },
+  {
+   "at": 68.9,
+   "end": 73.4,
+   "text": "입을 크게 아~"
+  },
+  {
+   "at": 73.4,
+   "end": 76.2,
+   "text": "피오도 아~"
+  },
+  {
+   "at": 76.2,
+   "end": 81.0,
+   "text": "아~ 잘했어요 (아~!)"
+  },
+  {
+   "at": 81.6,
+   "end": 84.7,
+   "text": "로로 차례 두근두근"
+  },
+  {
+   "at": 84.7,
+   "end": 87.5,
+   "text": "눈을 꼭 감고 (할 수 있어!)"
+  },
+  {
+   "at": 87.5,
+   "end": 91.4,
+   "text": "하나도 안 아파 (짝짝!)"
+  },
+  {
+   "at": 92.0,
+   "end": 95.5,
+   "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+  },
+  {
+   "at": 95.5,
+   "end": 97.8,
+   "text": "아~ 해 보세요! (아~!)"
+  },
+  {
+   "at": 97.8,
+   "end": 100.8,
+   "text": "하나도 안 무서워"
+  },
+  {
+   "at": 100.8,
+   "end": 103.7,
+   "text": "치키치키 튼튼!"
+  },
+  {
+   "at": 149.4,
+   "end": 152.8,
+   "text": "오늘도 재밌었지? (응!)"
+  },
+  {
+   "at": 152.8,
+   "end": 155.8,
+   "text": "바우 할아버지도 (허허!)"
+  },
+  {
+   "at": 155.8,
+   "end": 160.8,
+   "text": "안녕! 바이바이! 아디오스!"
+  },
+  {
+   "at": 160.8,
+   "end": 164.9,
+   "text": "내일 또 만나요, 크앙!"
+  }
+ ],
+ "sfx_suggestions": []
+}

@@ -15,3 +15,4 @@
 - 안 온 그림: S15(로로 노란 별 스티커 보여 주기), S16(할아버지 가슴에 손).
 - 2차(2026-11-21) 합격: S15 _vtANLRrJk4(로로 가슴에 노란 별, 하나만), S16 EJ8-b_421NM(할아버지 가운, 가슴에 손). **13화 그림 16장 모두 완료.** 다음: 영상.
 - 영상(2026-11-21, 1초 간격) 16개 합격: S02 _X6zC9WiHtE, S03 lPqmgsDWyY4(**앞 3.5초만** — 4초부터 로로 머리 양옆에 귀 같은 뿔이 생김), S04 _QXLzWoO7ks, S05 vFhlA6uS1DA, S06 ggNo6QNbg78, S07 1MEL8b6mh7Y, S09 SaHc5jaP17c, S10 z6znW0ugZQk, S11 TEVqA6znUSQ, S12 ltQDUsnfLps, S13 kkW6vIHB_og, S14 Ts3dUB340Kw, S15 spthWMOLW8M, S16 o5CcOv6MLBA, S17 YzV66vHaN_o(별 주황·노랑·초록·하늘색·보라), S18 rmpgW62HaaU. 남은 것: 노래, 음성, 조립.
+- (2026-12-01) 새 3초 로고 인트로 + 마지막 인사 5화 S18 + 가사 자막 시간 large-v3-turbo로 다시 맞춤 → `output/ep13_ko_v2_hq.mp4` (2:49).
