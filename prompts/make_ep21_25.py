@@ -256,7 +256,7 @@ EPS["ep25"] = dict(
  verses=[("노란 방울 달랑","크앙! 로로가 달랑","반짝반짝 (반짝!)"),("하얀 별은 맨 위에","쭈욱~ 토롱이 쏙","반짝반짝 (반짝!)"),
          ("하늘색 방울 대롱","슝~ 피오가 대롱","반짝반짝 (반짝!)"),("다 같이 불을 켜요","하나 둘 셋! (셋!)","반짝반짝 (반짝!)")],
  chorus="반짝반짝 크리스마스",
- chorus_lines=["쿵쿵 쾅! 쿵쿵 쾅!", "반짝반짝 크리스마스 (반짝!)", "다 같이 트리 꾸며요", "치키치키 메리!"],
+ chorus_lines=["쿵쿵 쾅! 쿵쿵 쾅!", "반짝반짝 크리스마스 (반짝!)", "다 같이 트리 꾸며요", "치키치키 크리스마스!"],
  scenes=scenes([
   ("와, 트리다!", "C", SNOWV + f"{D['C']} wearing an ORANGE scarf looks at {XTREE}, with no decorations yet, amazed.", "", False,
    "Chiqui looks up at the tree and claps; snowflakes fall gently."),
