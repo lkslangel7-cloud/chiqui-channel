@@ -53,6 +53,8 @@ def main(ep_dir: str, out: str, no_subs: bool = False, order: str = "edit_order.
         sp = v.get("speed", 1)  # 0.5면 반 속도로 늘려 쓴다 (짧게 나온 클립)
         args += ["-ss", str(v["from"]), "-t", str(round(v["dur"] * sp, 3)), "-i", str(src)]
         slow = f"setpts=PTS/{sp}," if sp != 1 else ""
+        if v.get("reverse"):  # (2026-12-02) 거꾸로 재생 (앞 장면 마지막 프레임에서 자연스럽게 되돌아가기)
+            slow = "reverse," + slow
         if v.get("pingpong"):  # 앞으로 갔다가 거꾸로 돌아와 길이를 두 배로 (끝이 처음 장면으로 돌아옴)
             half = round(v["dur"] / 2 * sp, 3)  # speed와 같이 쓰면 앞부분만 느리게
             args[-3] = str(half)  # 입력 길이를 절반만

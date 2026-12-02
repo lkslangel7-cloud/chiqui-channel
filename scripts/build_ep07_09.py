@@ -58,6 +58,34 @@ def build(ep, title, song, songlen, sec, intro, intro_lines, post, post_lines, o
     print(ep, total, len(C) - len(OPENCAP) - len(ENDCAP), "lyric captions of", len(ly))
 
 
+def song_trim(ep, start):
+    """(2026-12-02, 19화) 노래 앞 반주가 길면 노래 파일을 start초부터 쓴다 (받아쓰기 시간은 start를 뺀 값으로 build에 넣는다)."""
+    p = R / ep / "edit_order.json"; d = json.loads(p.read_text(encoding="utf-8"))
+    m = next(x for x in d["music"] if x.get("note") == "노래"); m["from"] = start
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+
+def own_ending(ep, clips):
+    """(2026-12-02, 사용자: 영상 마지막 어색한 것) 겨울·실내 화는 여름 들판 엔딩(4화 춤·5화 인사) 대신 그 화 장면으로. clips = [(파일, 길이, {옵션}), ...] 합 20초."""
+    p = R / ep / "edit_order.json"; d = json.loads(p.read_text(encoding="utf-8"))
+    i = next(i for i, x in enumerate(d["video"]) if x["file"].endswith("ep04_s20.mp4"))
+    t = d["video"][i]["start"]; new = []
+    for f, du, kw in clips:
+        new.append(dict(start=round(t, 2), file=f, **{"from": 0}, dur=du, note="엔딩 (" + f.split("/")[-1] + ")", **kw)); t += du
+    d["video"][i:] = new
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+
+def own_chorus(ep, clips):
+    """(2026-12-02) 겨울 화는 노래 첫 후렴의 1화 달리기·2화 출발(여름 들판·무지개) 대신 그 화 장면 뒷부분으로. clips = [(파일, from, 길이), ...] 합 = 첫 구간 길이."""
+    p = R / ep / "edit_order.json"; d = json.loads(p.read_text(encoding="utf-8"))
+    idx = [i for i, x in enumerate(d["video"]) if x["file"].endswith(("ep01_v05.mp4", "ep02_s08.mp4"))]
+    t = d["video"][idx[0]]["start"]; total = sum(x["dur"] for x in (d["video"][i] for i in idx))
+    assert abs(sum(c[2] for c in clips) - total) < 0.05, (sum(c[2] for c in clips), total)
+    new = []
+    for f, fr, du in clips:
+        new.append(dict(start=round(t, 2), file=f, **{"from": fr}, dur=du, note="노래 후렴 (그 화 장면)")); t += du
+    d["video"][idx[0]:idx[-1] + 1] = new
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+
 def split_run(ep):
     """노래 앞 첫 구간이 15초를 넘으면 1화 달리기 반 + 2화 다 같이 출발 반으로 나눈다 (14화와 같음)."""
     p = R / ep / "edit_order.json"; d = json.loads(p.read_text(encoding="utf-8"))

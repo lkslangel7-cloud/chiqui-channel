@@ -1,0 +1,402 @@
+{
+ "title": "19화 첫눈이 와요! (짧은 인트로)",
+ "length": 165.0,
+ "draft": "완성",
+ "video": [
+  {
+   "start": 0.0,
+   "file": "../../branding/sting3_ko.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "note": "치키 타운 로고 인트로 3.0초"
+  },
+  {
+   "start": 3.0,
+   "file": "clips/ep19_s02.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S02"
+  },
+  {
+   "start": 13.0,
+   "file": "clips/ep19_s03.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S03"
+  },
+  {
+   "start": 18.0,
+   "file": "clips/ep19_s04.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S04"
+  },
+  {
+   "start": 23.0,
+   "file": "clips/ep19_s05.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S05"
+  },
+  {
+   "start": 28.0,
+   "file": "clips/ep19_s06.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S06"
+  },
+  {
+   "start": 33.0,
+   "file": "clips/ep19_s07.mp4",
+   "from": 0,
+   "dur": 4,
+   "note": "S07"
+  },
+  {
+   "start": 37.0,
+   "file": "clips/ep19_s07.mp4",
+   "from": 4.0,
+   "dur": 6.0,
+   "note": "노래 후렴 (그 화 장면)"
+  },
+  {
+   "start": 43.0,
+   "file": "clips/ep19_s04.mp4",
+   "from": 5.0,
+   "dur": 5.0,
+   "note": "노래 후렴 (그 화 장면)"
+  },
+  {
+   "start": 48.0,
+   "file": "clips/ep19_s06.mp4",
+   "from": 5.0,
+   "dur": 4.0,
+   "note": "노래 후렴 (그 화 장면)"
+  },
+  {
+   "start": 52.0,
+   "file": "clips/ep19_s09.mp4",
+   "from": 0,
+   "dur": 9.2,
+   "note": "S09 (노래 1절)"
+  },
+  {
+   "start": 61.2,
+   "file": "clips/ep19_s10.mp4",
+   "from": 0,
+   "dur": 7.1,
+   "note": "S10 (노래 2절)"
+  },
+  {
+   "start": 68.3,
+   "file": "clips/ep19_s11.mp4",
+   "from": 0,
+   "dur": 7.0,
+   "note": "S11 (노래 3절)"
+  },
+  {
+   "start": 75.3,
+   "file": "clips/ep19_s12.mp4",
+   "from": 0,
+   "dur": 8.4,
+   "note": "S12 (노래 4절)"
+  },
+  {
+   "start": 83.7,
+   "file": "clips/ep19_s13.mp4",
+   "from": 0,
+   "dur": 16.3,
+   "note": "S13 (노래 후렴)",
+   "speed": 0.61
+  },
+  {
+   "start": 100.0,
+   "file": "clips/ep19_s14.mp4",
+   "from": 0,
+   "dur": 5,
+   "note": "S14"
+  },
+  {
+   "start": 105.0,
+   "file": "clips/ep19_s15.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S15"
+  },
+  {
+   "start": 115.0,
+   "file": "clips/ep19_s16.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S16"
+  },
+  {
+   "start": 125.0,
+   "file": "clips/ep19_s17.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S17"
+  },
+  {
+   "start": 135.0,
+   "file": "clips/ep19_s18.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "S18"
+  },
+  {
+   "start": 145.0,
+   "file": "clips/ep19_s18.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "엔딩 (ep19_s18.mp4)",
+   "reverse": true
+  },
+  {
+   "start": 155.0,
+   "file": "clips/ep19_s18.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "엔딩 (ep19_s18.mp4)"
+  }
+ ],
+ "lines": [
+  {
+   "at": 4.0,
+   "audio": "audio/ko/01_chiqui.wav",
+   "who": "치키",
+   "text": "어? 하얀 게 내려요!"
+  },
+  {
+   "at": 14.0,
+   "audio": "audio/ko/02_narr.wav",
+   "who": "내레이션",
+   "text": "첫눈이에요!"
+  },
+  {
+   "at": 19.0,
+   "audio": "audio/ko/03_all.wav",
+   "who": "모두",
+   "text": "와아~"
+  },
+  {
+   "at": 24.0,
+   "audio": "audio/ko/04_bau.wav",
+   "who": "바우 할아버지",
+   "text": "따뜻하게 입자."
+  },
+  {
+   "at": 29.0,
+   "audio": "audio/ko/05_chiqui.wav",
+   "who": "치키",
+   "text": "목도리 두르고!"
+  },
+  {
+   "at": 33.5,
+   "audio": "audio/ko/06_all.wav",
+   "who": "모두",
+   "text": "눈사람 만들자!"
+  },
+  {
+   "at": 100.5,
+   "audio": "audio/ko/07_narr.wav",
+   "who": "내레이션",
+   "text": "눈사람에게 무엇이 필요할까?"
+  },
+  {
+   "at": 106.3,
+   "audio": "audio/ko/08_chiqui.wav",
+   "who": "치키",
+   "text": "주황 당근 코!"
+  },
+  {
+   "at": 116.0,
+   "audio": "audio/ko/09_bau.wav",
+   "who": "바우 할아버지",
+   "text": "눈은 작은 얼음 꽃이란다."
+  },
+  {
+   "at": 126.0,
+   "audio": "audio/ko/10_all.wav",
+   "who": "모두",
+   "text": "아이 추워!"
+  },
+  {
+   "at": 162.6,
+   "audio": "audio/ko/11_chiqui.wav",
+   "who": "치키",
+   "text": "안녕!"
+  }
+ ],
+ "music": [
+  {
+   "file": "../ep01/audio/songs/opening.wav",
+   "at": 0.2,
+   "from": 17.9,
+   "dur": 2.1,
+   "volume": 0.9,
+   "fade_out": 0.25,
+   "note": "치키치키 출발! (로고 인트로)"
+  },
+  {
+   "file": "../ep01/audio/songs/bgm.wav",
+   "at": 3.0,
+   "from": 0,
+   "dur": 34.6,
+   "volume": 0.3,
+   "fade_in": 1,
+   "fade_out": 1.5,
+   "note": "배경음악"
+  },
+  {
+   "file": "audio/songs/snow_song.wav",
+   "at": 37.0,
+   "from": 7.0,
+   "dur": 63.0,
+   "volume": 0.9,
+   "fade_out": 1,
+   "note": "노래"
+  },
+  {
+   "file": "../ep01/audio/songs/bgm.wav",
+   "at": 100.0,
+   "from": 0,
+   "dur": 45.4,
+   "volume": 0.3,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "note": "배경음악"
+  },
+  {
+   "file": "../ep01/audio/songs/ending.wav",
+   "at": 145.4,
+   "from": 0,
+   "dur": 19.56,
+   "volume": 0.9,
+   "note": "엔딩 주제가"
+  }
+ ],
+ "captions": [
+  {
+   "at": 38.8,
+   "end": 41.5,
+   "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+  },
+  {
+   "at": 41.5,
+   "end": 46.0,
+   "text": "하얀 눈이 펄펄 (펄펄!)"
+  },
+  {
+   "at": 46.0,
+   "end": 49.4,
+   "text": "친구들아 같이 놀자"
+  },
+  {
+   "at": 49.4,
+   "end": 52.2,
+   "text": "치키치키 눈 놀이!"
+  },
+  {
+   "at": 52.2,
+   "end": 55.7,
+   "text": "하얀 눈이 펄펄"
+  },
+  {
+   "at": 55.7,
+   "end": 57.1,
+   "text": "크앙! 로로가"
+  },
+  {
+   "at": 57.1,
+   "end": 60.9,
+   "text": "눈을 데굴데굴 (데굴!)"
+  },
+  {
+   "at": 61.5,
+   "end": 63.4,
+   "text": "눈덩이 하나 둘"
+  },
+  {
+   "at": 63.4,
+   "end": 64.9,
+   "text": "쭈욱~ 토롱이"
+  },
+  {
+   "at": 64.9,
+   "end": 68.0,
+   "text": "높이 올려 (영차!)"
+  },
+  {
+   "at": 68.6,
+   "end": 71.1,
+   "text": "동글동글 까만 눈"
+  },
+  {
+   "at": 71.1,
+   "end": 72.7,
+   "text": "슝~ 피오가"
+  },
+  {
+   "at": 72.7,
+   "end": 75.0,
+   "text": "콕콕 붙여 (콕!)"
+  },
+  {
+   "at": 75.6,
+   "end": 79.0,
+   "text": "무엇이 필요할까?"
+  },
+  {
+   "at": 79.0,
+   "end": 81.3,
+   "text": "두리번 두리번 (어디 있지?)"
+  },
+  {
+   "at": 81.3,
+   "end": 83.4,
+   "text": "동글동글 코 (코!)"
+  },
+  {
+   "at": 84.0,
+   "end": 88.2,
+   "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+  },
+  {
+   "at": 88.2,
+   "end": 92.4,
+   "text": "하얀 눈이 펄펄 (펄펄!)"
+  },
+  {
+   "at": 92.4,
+   "end": 95.9,
+   "text": "친구들아 같이 놀자"
+  },
+  {
+   "at": 95.9,
+   "end": 99.7,
+   "text": "치키치키 눈 놀이!"
+  },
+  {
+   "at": 145.4,
+   "end": 148.8,
+   "text": "오늘도 재밌었지? (응!)"
+  },
+  {
+   "at": 148.8,
+   "end": 151.8,
+   "text": "바우 할아버지도 (허허!)"
+  },
+  {
+   "at": 151.8,
+   "end": 156.8,
+   "text": "안녕! 바이바이! 아디오스!"
+  },
+  {
+   "at": 156.8,
+   "end": 160.9,
+   "text": "내일 또 만나요, 크앙!"
+  }
+ ],
+ "sfx_suggestions": []
+}

@@ -21,3 +21,4 @@
 - (사용자 판단) S06 uWb4irl6UG4 불합격으로 바꿈: 미끄럼틀이 안 보여 "미끄럼틀 앞에 한 줄로" 장면이 안 됨. 합격 그림 Lr1kfYaLAY4를 시작 그림으로 다시.
 - 1차(2026-11-22, 1초 간격·합격 그림과 첫 장면 비교·미끄럼틀 비교·움직임 측정) 15개 합격: S02 2BNZ7ybjQmQ, S03 M2XMzAvDDvc, S04 HTSfNNCEXt8, S05 PQ2_dAIjFCc, S06 sg-Bd0fB0Ho, S07 WjcTzCmYPBc, S10 _sB8ZOqpl3s, S11 89RZ_75A9h0, S12 DtuzbJ8qCdU, S13 t2vqGFEkqFE, S14 uy6ineLQOZY, S15 bipn_Zi5BvY, S16 MKfDT2F40JI, S17 SC1cyvULA8Y, S18 _2iSRBBQW_4. 미끄럼틀 모두 왼쪽 계단·오른쪽 주황. S10·S12는 카메라가 미끄러지는 친구를 따라 내려감(자연스러움), S15는 조금 가까이서 시작, S16은 바우 얼굴 가까이(뒤에 같은 주황 미끄럼틀). 남은 영상: S09 치키 슝~.
 - S09 DscrrBbsK_U 합격(2026-11-22): 미끄럼틀 위에서 가까이 시작해 카메라가 치키를 따라 내려감(S10·S12와 같은 느낌), 왼쪽 계단·오른쪽 주황 미끄럼틀·밧줄 난간 그대로. **18화 영상 16컷 모두 완료(파일 16개).** 남은 것: 노래, 음성, 조립.
+- (2026-12-02) 노래 받음·대사 음성 만듦(elevenlabs_v4)·3초 로고 인트로로 고화질 조립 → `output/ep18_ko_v1_hq.mp4` + .srt, 썸네일, upload_info.md. 자막·음성은 완성 영상을 다시 받아써서 줄마다 대조함.
