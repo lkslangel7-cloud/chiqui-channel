@@ -43,6 +43,11 @@ if want("ep17"):
    (0.5, "07_narr.wav", "내레이션", "우리도 같이 호~ 해 볼까?"), (6.0, "08_chiqui.wav", "치키", "주황 반창고다!"),
    (16.0, "09_bau.wav", "바우 할아버지", "다치면 꼭 어른에게 말하렴."), (26.0, "10_all.wav", "모두", "천천히, 조심조심!")])
   own_chorus("ep17", [("clips/ep17_s07.mp4", 4.0, 6.0), ("clips/ep17_s06.mp4", 5.0, 4.7)])  # 다친 치키가 후렴에서 신나게 달리면 이상함 → 친구들이 다가옴·아파하는 치키
+  # (2026-12-03, 사용자: 치키는 계속 화면 오른쪽 무릎을 다쳤는데 1:28 할아버지 호~ 장면만 왼쪽) S13 좌우 뒤집기, 자리 이어지게 S12도
+  _p = R / "ep17/edit_order.json"; _d = json.loads(_p.read_text(encoding="utf-8"))
+  for _v in _d["video"]:
+      if _v["file"].endswith(("ep17_s12.mp4", "ep17_s13.mp4")): _v["hflip"] = True
+  _p.write_text(json.dumps(_d, ensure_ascii=False, indent=2), encoding="utf-8")
   new_farewell("ep17")
 
 # 18화 내 차례 네 차례! (노래 69.6초 중 58초: 후렴 0.4, 1절 9.3, 2절 18.7, 3절 28.1, 4절 37.0, 후렴 46.3~55.0)
