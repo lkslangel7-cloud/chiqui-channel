@@ -78,8 +78,17 @@
    "start": 64.8,
    "file": "clips/ep18_s11.mp4",
    "from": 0,
-   "dur": 9.0,
-   "note": "S11 (노래 3절)"
+   "dur": 4.5,
+   "note": "S11 출발 (다리 6개 구간 뺌)",
+   "speed": 0.578
+  },
+  {
+   "start": 69.3,
+   "file": "clips/ep18_s11.mp4",
+   "from": 7.4,
+   "dur": 4.5,
+   "note": "S11 도착",
+   "speed": 0.578
   },
   {
    "start": 73.8,

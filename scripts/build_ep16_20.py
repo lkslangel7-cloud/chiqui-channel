@@ -55,6 +55,12 @@ if want("ep18"):
   [("14", 5, {}), ("15", 10, {}), ("16", 10, {}), ("17", 10, {}), ("18", 10, {})],
   [(0.5, "07_narr.wav", "내레이션", "마지막은 누구 차례일까?"), (5.6, "08_all.wav", "모두", "할아버지!"),
    (16.0, "09_bau.wav", "바우 할아버지", "차례를 지키면 모두 신나지!"), (26.0, "10_all.wav", "모두", "한 번 더!")])
+  # (2026-12-03, 사용자: 1분쯤 토롱 다리 6개) S11 클립 3.2~7.2초(미끄럼틀 중간)에 목 밑 앞발 2개가 더 보임 → 0~2.6초(출발) + 7.4~10초(도착)만 천천히 이어 씀
+  _p = R / "ep18/edit_order.json"; _d = json.loads(_p.read_text(encoding="utf-8"))
+  _i = next(i for i, x in enumerate(_d["video"]) if x["file"].endswith("ep18_s11.mp4")); _v = _d["video"][_i]; _h = round(_v["dur"] / 2, 2)
+  _d["video"][_i:_i + 1] = [dict(_v, dur=_h, speed=round(2.6 / _h, 3), note="S11 출발 (다리 6개 구간 뺌)"),
+                            dict(_v, start=round(_v["start"] + _h, 2), **{"from": 7.4}, dur=round(_v["dur"] - _h, 2), speed=round(2.6 / (_v["dur"] - _h), 3), note="S11 도착")]
+  _p.write_text(json.dumps(_d, ensure_ascii=False, indent=2), encoding="utf-8")
   new_farewell("ep18")
 
 # 19화 첫눈이 와요! (노래 70.0초 — 앞 반주 8.8초라 7.0초부터 63초 사용. 아래 시간은 7.0을 뺀 값: 후렴 1.8, 1절 15.2, 2절 24.5, 3절 31.6, 4절 38.6, 후렴 47.0~61.6)
