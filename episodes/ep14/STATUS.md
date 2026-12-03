@@ -18,3 +18,4 @@
 - 영상(2026-11-21, 1초 간격) 15개 합격: S02 FC3Ucnchpac, S03 PZpFIgZeJT4, S04 Zzu-VvHvAao, S05 kB38kZhrodk, S06 vHSfIw5snbM, S07 CTnfdjQrLb4, S09 CM18XPZFoNE, S10 MHJ7LZV635I, S11 gEfS9tqLOTY, S12 63tTUwCyAc8(촛불 4, 8초에 불 켜짐), S13 aGWRbmoxIV8, S14 80s3IhFi9LY, S16 OjeR0LZfdA4, S17 HZb6zymm5VY(촛불 4 → 후~ 꺼짐), S18 WeMieavCF7g(촛불 4). 남은 영상: S15(생일 축하해, 그림 WszaJVihnFM).
 - S15 ne_7ekns4o8 합격(촛불 4 그대로, 7초부터 치키·할아버지 포옹). **14화 영상 모두 완료.** 남은 것: 노래, 음성, 조립.
 - (2026-11-27) **완성**: output/ep14_ko_v1_hq.mp4 (3:15, 2560×1440, 오류 0) + .srt. 노래 앞 18.5초는 1화 달리기+2화 출발로 나눔, S17은 0.7배(후~ 뒤에 촛불 꺼짐). 썸네일 S17(치키 후~ 촛불 4) — S15는 바우 앞발 듦, S18은 토롱 앞발 듦이라 제외. upload_info.md.
+- (2026-12-03) 3초 로고 인트로 + 마지막 인사 5화 S18 + 가사 자막 시간 다시 맞춤(2·3절 1~1.7초 늦었음) + 노래 첫 후렴을 S07·S05·S06 뒷부분으로(가사 '치키 몰래 살금살금'인데 치키가 달리던 장면) → `output/ep14_ko_v2_hq.mp4` (2:58).
