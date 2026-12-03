@@ -139,3 +139,4 @@
 - **노래**: 사용자가 Suno로 만든다. 페이지 https://claude.ai/artifact/ATXutdQWtRgVx4TyPNWxDJ (`episodes/songs_es/`, `python3 -I prompts/build_song_page.py episodes/songs_es`). 한국어 곡과 장르·bpm·목소리 같게. 오프닝(1~10화 20초 + 11화~ 로고 인트로 끝 줄)·엔딩 포함 17곡.
 - **맞추는 방법(계획)**: 스페인어 노래를 받아쓰기로 후렴·1~4절 시작을 재서, 구간마다 한국어 곡 구간 길이에 맞게 늘이고 줄인다(atempo). 대사는 같은 시각에 놓는다. 결과는 영상과 같은 길이의 소리 파일(wav/m4a) + es.srt.
 - **대사 음성**: 같은 목소리(voices.json, ElevenLabs v4는 스페인어도 됨). 1~15화 고유 줄 173개, 생성 214번 ≈ 49크레딧.
+- (12-03) **1화 스페인어 대사 16줄 완료** `episodes/ep01/audio/es/*.wav` (파일 이름 = 한국어 audio/ko와 같음, 모두 = 치키+로로 60ms amix). 받아쓰기 대조 모두 맞음(20_bau "Jo, jo"는 j가 약한 h라 받아쓰기가 Oh로 들음 — 소리 구간 3개로 확인). 17_all은 다음 대사 자리에 걸려 atempo 1.15.
