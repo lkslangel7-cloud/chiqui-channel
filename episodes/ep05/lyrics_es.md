@@ -22,7 +22,7 @@ Todavía no (¿Dónde?)
 [Verse 3]
 Sobre las nubes, fiu, fiu, fiu
 Pío lo encontró
-¡Allá está! (¡Guau!)
+¡Ahí está! (¡Oooh!)
 
 [Verse 4]
 Chiqui quiere verlo

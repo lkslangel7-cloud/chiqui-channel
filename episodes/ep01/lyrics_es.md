@@ -12,7 +12,7 @@ Amigos, vamos juntos
 [Verse 1]
 Detrás de la roca, redondito
 ¡Graaa! Roro lo encontró
-Un huevito, y dos (¡Dos!)
+Un huevito, dos huevitos (¡Dos!)
 
 [Verse 2]
 En el árbol, redondito

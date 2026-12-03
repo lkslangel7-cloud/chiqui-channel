@@ -12,7 +12,7 @@ Amigos, vamos juntos
 [Verse 1]
 Sobre la roca, flota, flota
 ¡Graaa! Roro lo encontró
-Amarillo, amarillo (¡Amarillo!)
+Amarillo, globo amarillo (¡Amarillo!)
 
 [Verse 2]
 Sobre el árbol, flota, flota

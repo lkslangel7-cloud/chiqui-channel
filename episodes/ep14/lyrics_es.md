@@ -26,7 +26,7 @@ Flores celestes, un montón
 
 [Verse 4]
 Pastel naranja, cuatro velas
-Uno, dos, tres, cuatro (¡Cuatro!)
+Una, dos, tres, cuatro (¡Cuatro!)
 ¡Pastel listo! (¡Tachán!)
 
 [Chorus]

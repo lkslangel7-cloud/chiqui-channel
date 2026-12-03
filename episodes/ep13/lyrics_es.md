@@ -12,7 +12,7 @@ No da nada de miedo
 [Verse 1]
 A medirnos, estiiira
 Torong es el más alto
-¡Qué grande! (¡Guau!)
+¡Qué grande! (¡Oooh!)
 
 [Verse 2]
 Pum, pum, el estetoscopio
