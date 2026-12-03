@@ -1,0 +1,591 @@
+<title>치키 스페인어 노래</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+/* Layout: 한 열 작업 목록. 위에 고정 문구, 장면 번호 바로가기, 장면마다 그림·영상 프롬프트 카드 */
+:root {
+  --bg: #fbf7f0; --surface: #ffffff; --ink: #2b2620; --muted: #76695a;
+  --line: #eadfce; --accent: #e8711c; --accent-ink: #ffffff; --code: #f6efe3;
+  --display: "Jua", "Noto Sans KR", system-ui, sans-serif;
+  --body: "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #1d1a16; --surface: #27231e; --ink: #f2ebe0; --muted: #b3a593;
+  --line: #3a342c; --accent: #f08a3c; --accent-ink: #1d1a16; --code: #2f2a24; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #1d1a16; --surface: #27231e; --ink: #f2ebe0; --muted: #b3a593;
+  --line: #3a342c; --accent: #f08a3c; --accent-ink: #1d1a16; --code: #2f2a24; color-scheme: dark; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.6; }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px; }
+h1 { font-family: var(--display); font-weight: 400; font-size: 2rem; margin: 0; text-wrap: balance; }
+.lead { margin: 0; color: var(--muted); }
+.steps { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+.fixed { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 14px; }
+.fixed h2, .scene h2 { font-family: var(--display); font-weight: 400; margin: 0; font-size: 1.25rem; }
+nav.jump { display: flex; flex-wrap: wrap; gap: 6px; position: sticky; top: env(safe-area-inset-top, 0px); background: var(--bg); padding-block: 8px; z-index: 5; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+nav.jump a { min-width: 2.4em; text-align: center; padding: 4px 8px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-variant-numeric: tabular-nums; font-size: .9rem; }
+nav.jump a:hover, nav.jump a:focus-visible { border-color: var(--accent); outline: none; }
+.scene { display: grid; gap: 10px; padding-block: 16px; border-top: 1px solid var(--line); scroll-margin-top: 56px; }
+.scene-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+.sid { font-family: var(--mono); color: var(--accent); font-size: .95rem; }
+.time { margin-left: auto; color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
+.ref { margin: 0; font-size: .95rem; }
+.label, .kind { font-size: .78rem; letter-spacing: .04em; color: var(--muted); margin-right: 6px; }
+.prompt { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; min-width: 0; }
+.prompt-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px 8px 12px; border-bottom: 1px solid var(--line); }
+pre { margin: 0; padding: 12px; white-space: pre-wrap; word-break: break-word; font-family: var(--mono); font-size: .82rem; line-height: 1.55; background: var(--code); color: var(--ink); }
+button.copy { font: inherit; font-size: .85rem; font-weight: 600; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+button.copy:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+button.copy.done { background: transparent; color: var(--accent); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+h1 { word-break: keep-all; }
+.note { margin: 0; font-size: .95rem; color: var(--muted); }
+.steps b { color: var(--ink); }
+.opts { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.opts th, .opts td { text-align: left; padding: 8px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+.opts th { color: var(--muted); font-weight: 600; font-size: .8rem; }
+.opts td:first-child { white-space: nowrap; font-family: var(--mono); font-size: .85rem; }
+</style>
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <h1>스페인어 노래 17곡 (Suno)</h1>
+    <p class="lead">스페인어 오디오 트랙용이에요. 한국어 곡과 <b>장르·빠르기·목소리를 똑같이</b> 맞췄어요(그래야 영상 장면과 박자가 맞아요). 가사 줄 수도 한국어와 같아요. 오프닝·엔딩부터 만들어 주세요.</p>
+  </header>
+  <section class="fixed">
+    <h2>쓰는 순서</h2>
+    <ol class="steps">
+      <li>Suno에서 <b>Create</b> → <b>Custom</b> 모드를 켠다.</li>
+      <li>Lyrics 칸에 가사, Styles 칸에 스타일, Title 칸에 제목을 붙여 넣는다.</li>
+      <li><b>More Options</b>는 아래 표처럼 맞춘다.</li>
+      <li>한 번에 2곡씩 나와요. 발음이 또렷하고 밝은 쪽을 고른다.</li>
+      <li>받은 WAV는 몇 화 곡인지 알려 주며 올려 주세요. 길이는 제가 한국어 곡 구간에 맞춰 늘이고 줄여요.</li>
+      <li>유튜브 수익 창출을 하려면 Suno <b>유료 플랜(Pro 이상)</b>으로 만든 곡이어야 해요. 무료 플랜 곡은 상업적으로 쓸 수 없어요.</li>
+    </ol>
+    <table class="opts"><thead><tr><th>설정</th><th>값</th></tr></thead><tbody>
+      <tr><td>Vocal Gender</td><td>노래마다 아래에 적어 둠 (곡마다 다름)</td></tr>
+      <tr><td>Duration</td><td><b>Custom</b> — 오프닝·엔딩 20초, 화별 노래 65~70초.</td></tr>
+      <tr><td>Max Mode</td><td><b>Off</b></td></tr>
+      <tr><td>Weirdness</td><td><b>20%</b> (낮을수록 무난하고 동요다운 곡)</td></tr>
+      <tr><td>Style Influence</td><td><b>80%</b> (스타일 문구를 잘 따르게)</td></tr>
+      <tr><td>Variety</td><td><b>Normal</b> 그대로</td></tr>
+      <tr><td>Personalize</td><td><b>Off</b> (4곡 소리를 똑같이 맞추려고)</td></tr>
+    </tbody></table>
+  </section>
+  <nav class="jump" aria-label="곡 바로가기"><a href="#op">오프닝</a><a href="#ed">엔딩</a><a href="#e01">1화</a><a href="#e02">2화</a><a href="#e03">3화</a><a href="#e04">4화</a><a href="#e05">5화</a><a href="#e06">6화</a><a href="#e07">7화</a><a href="#e08">8화</a><a href="#e09">9화</a><a href="#e10">10화</a><a href="#e11">11화</a><a href="#e12">12화</a><a href="#e13">13화</a><a href="#e14">14화</a><a href="#e15">15화</a></nav>
+  <article class="scene" id="op"><header class="scene-head"><h2>Chiqui Town (Apertura)</h2><span class="time">1~10화 오프닝 20초 · 11화부터 끝 줄 &#x27;¡Chiqui Chiqui, vamos!&#x27;만 로고 인트로에</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="op-t">복사</button></div><pre id="op-t">Chiqui Town (Apertura)</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="op-l">복사</button></div><pre id="op-l">[Intro]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+
+[Verse]
+Tres cuernitos, Chiqui (¡Chiqui!)
+¡Graaa, graaa!, Roro (¡Roro!)
+Cuello largo, Torong (¡Torong!)
+Vuela, vuela, Pio (¡Pio!)
+Con sus lentes, Abuelo Bau (¡Jo, jo!)
+Amigos dinosaurios
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="op-s">복사</button></div><pre id="op-s">short 20-second kids TV show theme jingle, bright and bouncy, 100 bpm, kids choir shouting the names back, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="ed"><header class="scene-head"><h2>¡Hasta mañana! (Final)</h2><span class="time">매회 엔딩 20초</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="ed-t">복사</button></div><pre id="ed-t">¡Hasta mañana! (Final)</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="ed-l">복사</button></div><pre id="ed-l">[Ending]
+¿Hoy nos divertimos? (¡Sí!)
+Y el Abuelo Bau (¡Jo, jo!)
+¡Hola! ¡Bye bye! ¡Adiós!
+¡Hasta mañana, graaa!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="ed-s">복사</button></div><pre id="ed-s">short 15-second goodbye jingle, gentle and warm, 92 bpm, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e01"><header class="scene-head"><h2>¿Dónde están los huevos?</h2><span class="time">1화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e01-t">복사</button></div><pre id="e01-t">¿Dónde están los huevos?</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e01-l">복사</button></div><pre id="e01-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están los huevos? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, redondito
+¡Graaa! Roro lo encontró
+Un huevito, y dos (¡Dos!)
+
+[Verse 2]
+En el árbol, redondito
+¡Estiiira! Torong lo encontró
+Son dos, y son tres (¡Tres!)
+
+[Verse 3]
+En la loma, redondito
+¡Fiuuu! Pio lo encontró
+Son tres, y son cuatro (¡Cuatro!)
+
+[Verse 4]
+Bajo una hoja, redondito
+¡Tachán! Chiqui lo encontró
+Son cuatro, y son cinco (¡Cinco!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Los huevos encontramos! (¡Encontramos!)
+Amigos, ¡muchas gracias!
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e01-s">복사</button></div><pre id="e01-s">toddler sing-along nursery song, slow easy tempo 92 bpm, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, call-and-response with short pauses for kids to echo, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e02"><header class="scene-head"><h2>¿Dónde está el globo?</h2><span class="time">2화 노래 · 한국어 곡이 영상에서 60초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e02-t">복사</button></div><pre id="e02-t">¿Dónde está el globo?</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e02-l">복사</button></div><pre id="e02-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el globo? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Sobre la roca, flota, flota
+¡Graaa! Roro lo encontró
+Amarillo, amarillo (¡Amarillo!)
+
+[Verse 2]
+Sobre el árbol, flota, flota
+¡Estiiira! Torong lo encontró
+Verde, verde, globo verde (¡Verde!)
+
+[Verse 3]
+Sobre la nube, flota, flota
+¡Fiuuu! Pio lo encontró
+Azul, azul, globo azul (¡Azul!)
+
+[Verse 4]
+¿Y el globo de Chiqui?
+Mira, mira (¿Dónde está?)
+Rojo, rojo, globo rojo (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el globo? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e02-s">복사</button></div><pre id="e02-s">call-and-response with short pauses for kids to echo, slow easy tempo 96 bpm, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e03"><header class="scene-head"><h2>¿Dónde está el cepillo?</h2><span class="time">3화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e03-t">복사</button></div><pre id="e03-t">¿Dónde está el cepillo?</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e03-l">복사</button></div><pre id="e03-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el cepillo? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, brilla, brilla
+¡Graaa! Roro lo encontró
+El vaso amarillo (¡Vaso!)
+
+[Verse 2]
+En el árbol, brilla, brilla
+¡Estiiira! Torong lo encontró
+La pasta verde (¡Pasta!)
+
+[Verse 3]
+En la nube, brilla, brilla
+¡Fiuuu! Pio lo encontró
+La toalla azul (¡Toalla!)
+
+[Verse 4]
+¿Y el cepillo de Chiqui?
+Mira, mira (¿Dónde está?)
+Mi cepillo, mi cepillo (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el cepillo? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e03-s">복사</button></div><pre id="e03-s">call-and-response with short pauses for kids to echo, slow easy tempo 96 bpm, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e04"><header class="scene-head"><h2>¿Dónde están mis amigos?</h2><span class="time">4화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e04-t">복사</button></div><pre id="e04-t">¿Dónde están mis amigos?</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e04-l">복사</button></div><pre id="e04-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están mis amigos? (¿Dónde están?)
+Uno, dos, tres, cuatro, cinco
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, despacito
+¡Graaa! La cola de Roro
+¡Roro, te encontré! (¡Te encontré!)
+
+[Verse 2]
+Tras el árbol, despacito
+¡Estiiira! El cuello de Torong
+¡Torong, te encontré! (¡Te encontré!)
+
+[Verse 3]
+Entre las flores, despacito
+Shhh, Pio es chiquito
+¡Pio, te encontré! (¡Te encontré!)
+
+[Verse 4]
+¿Y el Abuelo dónde está?
+Tras el arbusto (¡Jo, jo!)
+¡Te vemos, Abuelo! (¡Te encontré!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están mis amigos? (¡Todos aquí!)
+Uno, dos, tres, cuatro, cinco
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e04-s">복사</button></div><pre id="e04-s">call-and-response with short pauses for kids to echo, slow easy tempo 96 bpm, playful tiptoe hide-and-seek feeling, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e05"><header class="scene-head"><h2>¿Dónde está el arcoíris?</h2><span class="time">5화 노래 · 한국어 곡이 영상에서 60초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e05-t">복사</button></div><pre id="e05-t">¿Dónde está el arcoíris?</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e05-l">복사</button></div><pre id="e05-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el arcoíris? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+En el charco, chap, chap, chap
+¡Graaa! Roro se ríe
+¡Qué feliz! (¡Ja, ja!)
+
+[Verse 2]
+Sobre el árbol, estiiira
+Torong mira y mira
+Todavía no (¿Dónde?)
+
+[Verse 3]
+Sobre las nubes, fiu, fiu, fiu
+Pio lo encontró
+¡Allá está! (¡Guau!)
+
+[Verse 4]
+Chiqui quiere verlo
+Salta, salta (no lo veo)
+Un poco triste (¡Ay!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el arcoíris? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e05-s">복사</button></div><pre id="e05-s">call-and-response with short pauses for kids to echo, slow easy tempo 96 bpm, hopeful and bright after-the-rain feeling, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e06"><header class="scene-head"><h2>¿Dónde está el jabón?</h2><span class="time">6화 노래 · 한국어 곡이 영상에서 58초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e06-t">복사</button></div><pre id="e06-t">¿Dónde está el jabón?</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e06-l">복사</button></div><pre id="e06-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el jabón? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, burbujitas
+¡Graaa! Roro lo encontró
+Jabón amarillo (¡Jabón!)
+
+[Verse 2]
+En el árbol, burbujitas
+¡Estiiira! Torong lo encontró
+Jabón verde (¡Jabón!)
+
+[Verse 3]
+En la nube, burbujitas
+¡Fiuuu! Pio lo encontró
+Jabón azul (¡Jabón!)
+
+[Verse 4]
+¿Y el jabón de Chiqui?
+Mira, mira (¿Dónde está?)
+Naranja, mi jabón (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el jabón? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e06-s">복사</button></div><pre id="e06-s">bouncy ska-pop hand-washing song, 112 bpm, offbeat guitar skank, trumpet stabs, bubbly synth pops, scrubbing shaker, splashy fun, bright female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e07"><header class="scene-head"><h2>¿Dónde están las manzanas?</h2><span class="time">7화 노래 · 한국어 곡이 영상에서 54초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e07-t">복사</button></div><pre id="e07-t">¿Dónde están las manzanas?</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e07-l">복사</button></div><pre id="e07-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están las manzanas? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Rama baja, redondita
+¡Graaa! Roro las tomó
+Una, dos (¡Dos!)
+
+[Verse 2]
+Rama alta, redondita
+¡Estiiira! Torong las tomó
+Tres, cuatro (¡Cuatro!)
+
+[Verse 3]
+En la punta, redondita
+¡Fiuuu! Pio las tomó
+Cinco, seis (¡Seis!)
+
+[Verse 4]
+Un saltito, redondita
+¡Tachán! Chiqui las tomó
+Siete, ocho (¡Ocho!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están las manzanas? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e07-s">복사</button></div><pre id="e07-s">groovy disco-pop, 110 bpm, funky bass line, wah guitar, four-on-the-floor kick, handclaps, sparkly strings, friendly male lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key</pre></div><p class="note">More Options → <b>Vocal Gender: Male</b></p></article><article class="scene" id="e08"><header class="scene-head"><h2>¿De quién son las huellas?</h2><span class="time">8화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e08-t">복사</button></div><pre id="e08-t">¿De quién son las huellas?</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e08-l">복사</button></div><pre id="e08-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿De quién son las huellas? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tip, tap, tres deditos
+¡Graaa! Huellas de Roro
+¡Son iguales! (¡Iguales!)
+
+[Verse 2]
+Pum, pum, patas grandes
+¡Estiiira! Huellas de Torong
+¡Son iguales! (¡Iguales!)
+
+[Verse 3]
+Tic, tic, patitas chiquitas
+¡Fiuuu! Huellas de Pio
+¡Son iguales! (¡Iguales!)
+
+[Verse 4]
+¿Y las huellas de Chiqui?
+Mira, mira (¿Dónde están?)
+Mis huellitas (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿De quién son las huellas? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e08-s">복사</button></div><pre id="e08-s">sneaky detective tiptoe song, 96 bpm, walking pizzicato double bass, muted trumpet, vibraphone, finger snaps, curious and playful, whispery-then-bright male lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key</pre></div><p class="note">More Options → <b>Vocal Gender: Male</b></p></article><article class="scene" id="e09"><header class="scene-head"><h2>Lunita, ¿dónde estás?</h2><span class="time">9화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e09-t">복사</button></div><pre id="e09-t">Lunita, ¿dónde estás?</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e09-l">복사</button></div><pre id="e09-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Lunita, ¿dónde estás? (¿Dónde estás?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, brilla, brilla
+¡Graaa! Roro lo encontró
+Una luciérnaga (¡Brilla!)
+
+[Verse 2]
+En el árbol, brilla, brilla
+¡Estiiira! Torong la encontró
+Una estrellita (¡Brilla!)
+
+[Verse 3]
+En la nube, brilla, brilla
+¡Fiuuu! Pio la encontró
+Otra estrellita (¡Brilla!)
+
+[Verse 4]
+Lunita, ¿dónde estás?
+Mira, mira (¿Dónde está?)
+¿Tras la nube escondida? (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Lunita, ¿dónde estás? (¿Dónde estás?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e09-s">복사</button></div><pre id="e09-s">soft dreamy lullaby, 72 bpm, music box, harp, warm pad, gentle humming, sleepy and peaceful, very soft female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e10"><header class="scene-head"><h2>¡Cada juguete a su lugar!</h2><span class="time">10화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e10-t">복사</button></div><pre id="e10-t">¡Cada juguete a su lugar!</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e10-l">복사</button></div><pre id="e10-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Cada juguete a su lugar! (¡A su lugar!)
+Amigos, ordenemos
+¡Chiqui Chiqui, a ordenar!
+
+[Verse 1]
+La pelota rueda, rueda
+¡Graaa! Roro la guardó
+En la caja amarilla (¡Adentro!)
+
+[Verse 2]
+Bloques altos, uno a uno
+¡Estiiira! Torong los guardó
+En la caja verde (¡Adentro!)
+
+[Verse 3]
+El avión hace fiu, fiu
+¡Fiuuu! Pio lo guardó
+En la caja azul (¡Adentro!)
+
+[Verse 4]
+El carrito de Chiqui, brum
+¿Y mi caja? (¿Dónde está?)
+Naranja, mi caja (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Cada juguete a su lugar! (¡A su lugar!)
+Amigos, ordenemos
+¡Chiqui Chiqui, a ordenar!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e10-s">복사</button></div><pre id="e10-s">upbeat toy-robot electro-pop cleanup song, 118 bpm, bouncy synth bass, toy robot bleeps, claps, kids chanting, energetic female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e11"><header class="scene-head"><h2>¡Come de todo!</h2><span class="time">11화 노래 · 한국어 곡이 영상에서 52초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e11-t">복사</button></div><pre id="e11-t">¡Come de todo!</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e11-l">복사</button></div><pre id="e11-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Come de todo! (¡Ñam, ñam!)
+Un bocado y otro más
+¡Chiqui Chiqui, ñam ñam!
+
+[Verse 1]
+Maíz amarillo, toc, toc, toc
+¡Graaa! Roro dice ¡ñam!
+Maíz, ñam ñam (¡Ñam ñam!)
+
+[Verse 2]
+Brócoli verde, arbolito
+¡Estiiira! Torong, ¡ñam!
+Brócoli, ñam ñam (¡Ñam ñam!)
+
+[Verse 3]
+Arándanos azules, pin, pin, pin
+¡Fiuuu! Pio, ¡pic!
+Arándanos, ñam ñam (¡Ñam ñam!)
+
+[Verse 4]
+¿Chiqui también probará?
+No sé, no sé (¡Tú puedes!)
+Solo un bocado (¡Ñam!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Come de todo! (¡Ñam, ñam!)
+Un bocado y otro más
+¡Chiqui Chiqui, ñam ñam!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e11-s">복사</button></div><pre id="e11-s">playful polka, 116 bpm, oom-pah tuba and accordion, kazoo, bouncy woodblock, cheeky munching fun, bright female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e12"><header class="scene-head"><h2>¡Gimnasia dino!</h2><span class="time">12화 노래 · 한국어 곡이 영상에서 66초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e12-t">복사</button></div><pre id="e12-t">¡Gimnasia dino!</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e12-l">복사</button></div><pre id="e12-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Gimnasia dino! (¡A empezar!)
+Uno, dos, tres, cuatro
+¡Chiqui Chiqui, gimnasia!
+
+[Verse 1]
+La cabeza, sí, sí, sí
+Como Chiqui, tres cuernitos
+Sí, sí, sí (¡Sí!)
+
+[Verse 2]
+La colita, mueve, mueve
+¡Graaa! Como Roro
+Mueve, mueve (¡Mueve!)
+
+[Verse 3]
+El cuello, estira, estira
+Como Torong, larguito
+Estira, estira (¡Estira!)
+
+[Verse 4]
+Los brazos, aletea
+¡Fiuuu! Como Pio
+Aletea, aletea (¡Aletea!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Gimnasia dino! (¡A empezar!)
+Uno, dos, tres, cuatro
+¡Chiqui Chiqui, gimnasia!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e12-s">복사</button></div><pre id="e12-s">energetic marching-band action song, 120 bpm, brass band, snare marching drum, coach whistle, stomping kick drum, cheerful male coach voice leading, kids shouting the counts, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key</pre></div><p class="note">More Options → <b>Vocal Gender: Male</b></p></article><article class="scene" id="e13"><header class="scene-head"><h2>¡Di aaah!</h2><span class="time">13화 노래 · 한국어 곡이 영상에서 67초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e13-t">복사</button></div><pre id="e13-t">¡Di aaah!</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e13-l">복사</button></div><pre id="e13-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Di aaah! (¡Aaah!)
+No da nada de miedo
+¡Chiqui Chiqui, fuerte!
+
+[Verse 1]
+A medirnos, estiiira
+Torong es el más alto
+¡Qué grande! (¡Guau!)
+
+[Verse 2]
+Pum, pum, el estetoscopio
+El corazón de Chiqui
+Pum, pum (¡Pum!)
+
+[Verse 3]
+Boca grande, aaah
+Pio también, aaah
+¡Muy bien, aaah! (¡Aaah!)
+
+[Verse 4]
+Turno de Roro, pum, pum
+Cierra los ojos (¡Tú puedes!)
+No duele nada (¡Plas, plas!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Di aaah! (¡Aaah!)
+No da nada de miedo
+¡Chiqui Chiqui, fuerte!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e13-s">복사</button></div><pre id="e13-s">gentle reassuring acoustic folk, 88 bpm, fingerpicked acoustic guitar, soft piano, music box, light shaker, calm soothing female lead, brave and cozy, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e14"><header class="scene-head"><h2>¡El cumpleaños sorpresa de Chiqui!</h2><span class="time">14화 노래 · 한국어 곡이 영상에서 72초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e14-t">복사</button></div><pre id="e14-t">¡El cumpleaños sorpresa de Chiqui!</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e14-l">복사</button></div><pre id="e14-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Shhh! Una sorpresa (¡Shhh!)
+Sin que Chiqui lo sepa
+¡Chiqui Chiqui, cumpleaños!
+
+[Verse 1]
+Globo amarillo, fuu, fuu
+¡Graaa! Roro lo infla
+¡Globo listo! (¡Pum, pum!)
+
+[Verse 2]
+Bandera verde, alto, alto
+¡Estiiira! Torong, ¡zas!
+¡Bandera lista! (¡Zas!)
+
+[Verse 3]
+Flores celestes, un montón
+¡Fiuuu! Pio las pone
+¡Flores listas! (¡Listo!)
+
+[Verse 4]
+Pastel naranja, cuatro velas
+Uno, dos, tres, cuatro (¡Cuatro!)
+¡Pastel listo! (¡Tachán!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Shhh! Una sorpresa (¡Shhh!)
+Sin que Chiqui lo sepa
+¡Chiqui Chiqui, cumpleaños!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e14-s">복사</button></div><pre id="e14-s">surprise party song: verses whispered tiptoe with pizzicato strings and soft xylophone at 100 bpm, chorus bursts into a happy party groove with handbells, party horns and claps, sparkly female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article><article class="scene" id="e15"><header class="scene-head"><h2>¡Chucu chucu, tren de dinos!</h2><span class="time">15화 노래 · 한국어 곡이 영상에서 60초 쓰임 → 비슷한 길이로</span></header><div class="prompt"><div class="prompt-head"><span class="kind">Title (제목)</span><button type="button" class="copy" data-target="e15-t">복사</button></div><pre id="e15-t">¡Chucu chucu, tren de dinos!</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Lyrics (가사)</span><button type="button" class="copy" data-target="e15-l">복사</button></div><pre id="e15-l">[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Chucu chucu, tren de dinos (¡Chucu chucu!)
+Amigos, ¡a subir!
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Estación de la roca
+¡Graaa! Sube Roro
+Al vagón amarillo (¡Adentro!)
+
+[Verse 2]
+Estación del gran árbol
+¡Estiiira! Sube Torong
+Al vagón verde (¡Adentro!)
+
+[Verse 3]
+Estación de las nubes
+¡Fiuuu! Sube Pio
+Al vagón azul (¡Adentro!)
+
+[Verse 4]
+¡Ay! ¡Un túnel!
+Torong tiene el cuello largo (¿Qué hacemos?)
+¡Agacha la cabeza! (¡Agacha!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Chucu chucu, tren de dinos (¡Chucu chucu!)
+Amigos, ¡a subir!
+¡Chiqui Chiqui, vamos!
+
+[End]</pre></div><div class="prompt"><div class="prompt-head"><span class="kind">Styles (스타일)</span><button type="button" class="copy" data-target="e15-s">복사</button></div><pre id="e15-s">bright upbeat Western kids pop-rock train song, 116 bpm, steady four-on-the-floor beat with a light train-shuffle hi-hat, strummed acoustic guitar, bouncy electric bass, glockenspiel, handclaps, one cheerful toy train whistle &#x27;choo choo&#x27;, cheerful clear female lead with a bright kids choir, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key. NOT trot, NOT Korean trot or enka style, no ppongjjak two-beat, no polka, no vibrato, no pitch bends or sliding notes, no harmonica, no accordion, no brass oompah</pre></div><p class="note">More Options → <b>Vocal Gender: Female</b></p></article>
+</div>
+<script>
+document.addEventListener('click', function (ev) {
+  var btn = ev.target.closest('button.copy');
+  if (!btn) return;
+  var el = document.getElementById(btn.dataset.target);
+  var text = el.textContent;
+  function done() { btn.textContent = '복사됨'; btn.classList.add('done');
+    setTimeout(function () { btn.textContent = '복사'; btn.classList.remove('done'); }, 1600); }
+  function fallback() { var r = document.createRange(); r.selectNodeContents(el);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = '선택됨 · 길게 눌러 복사'; }
+  try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+});
+</script>

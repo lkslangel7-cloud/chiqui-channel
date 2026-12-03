@@ -1,0 +1,776 @@
+# 스페인어 노래 17곡 (Suno)
+
+Suno → Create → Custom. 칸마다 그대로 붙여 넣는다.
+
+More Options: Vocal Gender Female / Duration Custom(오프닝·엔딩 20초, 알 찾기·배경음악 60초) / Max Mode Off / Weirdness 20% / Style Influence 80% / Variety Normal / Personalize Off
+
+## Chiqui Town (Apertura)
+
+- 자리: 1~10화 오프닝 20초 · 11화부터 끝 줄 '¡Chiqui Chiqui, vamos!'만 로고 인트로에
+- Title: Chiqui Town (Apertura)
+
+
+Styles:
+```
+short 20-second kids TV show theme jingle, bright and bouncy, 100 bpm, kids choir shouting the names back, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy
+```
+
+Lyrics:
+```
+[Intro]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+
+[Verse]
+Tres cuernitos, Chiqui (¡Chiqui!)
+¡Graaa, graaa!, Roro (¡Roro!)
+Cuello largo, Torong (¡Torong!)
+Vuela, vuela, Pio (¡Pio!)
+Con sus lentes, Abuelo Bau (¡Jo, jo!)
+Amigos dinosaurios
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¡Hasta mañana! (Final)
+
+- 자리: 매회 엔딩 20초
+- Title: ¡Hasta mañana! (Final)
+
+
+Styles:
+```
+short 15-second goodbye jingle, gentle and warm, 92 bpm, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy
+```
+
+Lyrics:
+```
+[Ending]
+¿Hoy nos divertimos? (¡Sí!)
+Y el Abuelo Bau (¡Jo, jo!)
+¡Hola! ¡Bye bye! ¡Adiós!
+¡Hasta mañana, graaa!
+
+[End]
+```
+
+## ¿Dónde están los huevos?
+
+- 자리: 1화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로
+- Title: ¿Dónde están los huevos?
+
+
+Styles:
+```
+toddler sing-along nursery song, slow easy tempo 92 bpm, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, call-and-response with short pauses for kids to echo, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están los huevos? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, redondito
+¡Graaa! Roro lo encontró
+Un huevito, y dos (¡Dos!)
+
+[Verse 2]
+En el árbol, redondito
+¡Estiiira! Torong lo encontró
+Son dos, y son tres (¡Tres!)
+
+[Verse 3]
+En la loma, redondito
+¡Fiuuu! Pio lo encontró
+Son tres, y son cuatro (¡Cuatro!)
+
+[Verse 4]
+Bajo una hoja, redondito
+¡Tachán! Chiqui lo encontró
+Son cuatro, y son cinco (¡Cinco!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Los huevos encontramos! (¡Encontramos!)
+Amigos, ¡muchas gracias!
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¿Dónde está el globo?
+
+- 자리: 2화 노래 · 한국어 곡이 영상에서 60초 쓰임 → 비슷한 길이로
+- Title: ¿Dónde está el globo?
+
+
+Styles:
+```
+call-and-response with short pauses for kids to echo, slow easy tempo 96 bpm, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el globo? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Sobre la roca, flota, flota
+¡Graaa! Roro lo encontró
+Amarillo, amarillo (¡Amarillo!)
+
+[Verse 2]
+Sobre el árbol, flota, flota
+¡Estiiira! Torong lo encontró
+Verde, verde, globo verde (¡Verde!)
+
+[Verse 3]
+Sobre la nube, flota, flota
+¡Fiuuu! Pio lo encontró
+Azul, azul, globo azul (¡Azul!)
+
+[Verse 4]
+¿Y el globo de Chiqui?
+Mira, mira (¿Dónde está?)
+Rojo, rojo, globo rojo (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el globo? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¿Dónde está el cepillo?
+
+- 자리: 3화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로
+- Title: ¿Dónde está el cepillo?
+
+
+Styles:
+```
+call-and-response with short pauses for kids to echo, slow easy tempo 96 bpm, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el cepillo? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, brilla, brilla
+¡Graaa! Roro lo encontró
+El vaso amarillo (¡Vaso!)
+
+[Verse 2]
+En el árbol, brilla, brilla
+¡Estiiira! Torong lo encontró
+La pasta verde (¡Pasta!)
+
+[Verse 3]
+En la nube, brilla, brilla
+¡Fiuuu! Pio lo encontró
+La toalla azul (¡Toalla!)
+
+[Verse 4]
+¿Y el cepillo de Chiqui?
+Mira, mira (¿Dónde está?)
+Mi cepillo, mi cepillo (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el cepillo? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¿Dónde están mis amigos?
+
+- 자리: 4화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로
+- Title: ¿Dónde están mis amigos?
+
+
+Styles:
+```
+call-and-response with short pauses for kids to echo, slow easy tempo 96 bpm, playful tiptoe hide-and-seek feeling, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están mis amigos? (¿Dónde están?)
+Uno, dos, tres, cuatro, cinco
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, despacito
+¡Graaa! La cola de Roro
+¡Roro, te encontré! (¡Te encontré!)
+
+[Verse 2]
+Tras el árbol, despacito
+¡Estiiira! El cuello de Torong
+¡Torong, te encontré! (¡Te encontré!)
+
+[Verse 3]
+Entre las flores, despacito
+Shhh, Pio es chiquito
+¡Pio, te encontré! (¡Te encontré!)
+
+[Verse 4]
+¿Y el Abuelo dónde está?
+Tras el arbusto (¡Jo, jo!)
+¡Te vemos, Abuelo! (¡Te encontré!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están mis amigos? (¡Todos aquí!)
+Uno, dos, tres, cuatro, cinco
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¿Dónde está el arcoíris?
+
+- 자리: 5화 노래 · 한국어 곡이 영상에서 60초 쓰임 → 비슷한 길이로
+- Title: ¿Dónde está el arcoíris?
+
+
+Styles:
+```
+call-and-response with short pauses for kids to echo, slow easy tempo 96 bpm, hopeful and bright after-the-rain feeling, toddler sing-along nursery song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple melody with small note range, warm female lead with kids choir, ukulele, marimba, glockenspiel, soft handclaps, gentle dinosaur stomp drum, major key, cheerful and cozy
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el arcoíris? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+En el charco, chap, chap, chap
+¡Graaa! Roro se ríe
+¡Qué feliz! (¡Ja, ja!)
+
+[Verse 2]
+Sobre el árbol, estiiira
+Torong mira y mira
+Todavía no (¿Dónde?)
+
+[Verse 3]
+Sobre las nubes, fiu, fiu, fiu
+Pio lo encontró
+¡Allá está! (¡Guau!)
+
+[Verse 4]
+Chiqui quiere verlo
+Salta, salta (no lo veo)
+Un poco triste (¡Ay!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el arcoíris? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¿Dónde está el jabón?
+
+- 자리: 6화 노래 · 한국어 곡이 영상에서 58초 쓰임 → 비슷한 길이로
+- Title: ¿Dónde está el jabón?
+
+
+Styles:
+```
+bouncy ska-pop hand-washing song, 112 bpm, offbeat guitar skank, trumpet stabs, bubbly synth pops, scrubbing shaker, splashy fun, bright female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el jabón? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, burbujitas
+¡Graaa! Roro lo encontró
+Jabón amarillo (¡Jabón!)
+
+[Verse 2]
+En el árbol, burbujitas
+¡Estiiira! Torong lo encontró
+Jabón verde (¡Jabón!)
+
+[Verse 3]
+En la nube, burbujitas
+¡Fiuuu! Pio lo encontró
+Jabón azul (¡Jabón!)
+
+[Verse 4]
+¿Y el jabón de Chiqui?
+Mira, mira (¿Dónde está?)
+Naranja, mi jabón (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde está el jabón? (¿Dónde está?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¿Dónde están las manzanas?
+
+- 자리: 7화 노래 · 한국어 곡이 영상에서 54초 쓰임 → 비슷한 길이로
+- Title: ¿Dónde están las manzanas?
+
+
+Styles:
+```
+groovy disco-pop, 110 bpm, funky bass line, wah guitar, four-on-the-floor kick, handclaps, sparkly strings, friendly male lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están las manzanas? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Rama baja, redondita
+¡Graaa! Roro las tomó
+Una, dos (¡Dos!)
+
+[Verse 2]
+Rama alta, redondita
+¡Estiiira! Torong las tomó
+Tres, cuatro (¡Cuatro!)
+
+[Verse 3]
+En la punta, redondita
+¡Fiuuu! Pio las tomó
+Cinco, seis (¡Seis!)
+
+[Verse 4]
+Un saltito, redondita
+¡Tachán! Chiqui las tomó
+Siete, ocho (¡Ocho!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿Dónde están las manzanas? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¿De quién son las huellas?
+
+- 자리: 8화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로
+- Title: ¿De quién son las huellas?
+
+
+Styles:
+```
+sneaky detective tiptoe song, 96 bpm, walking pizzicato double bass, muted trumpet, vibraphone, finger snaps, curious and playful, whispery-then-bright male lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿De quién son las huellas? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tip, tap, tres deditos
+¡Graaa! Huellas de Roro
+¡Son iguales! (¡Iguales!)
+
+[Verse 2]
+Pum, pum, patas grandes
+¡Estiiira! Huellas de Torong
+¡Son iguales! (¡Iguales!)
+
+[Verse 3]
+Tic, tic, patitas chiquitas
+¡Fiuuu! Huellas de Pio
+¡Son iguales! (¡Iguales!)
+
+[Verse 4]
+¿Y las huellas de Chiqui?
+Mira, mira (¿Dónde están?)
+Mis huellitas (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¿De quién son las huellas? (¿Dónde están?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## Lunita, ¿dónde estás?
+
+- 자리: 9화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로
+- Title: Lunita, ¿dónde estás?
+
+
+Styles:
+```
+soft dreamy lullaby, 72 bpm, music box, harp, warm pad, gentle humming, sleepy and peaceful, very soft female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Lunita, ¿dónde estás? (¿Dónde estás?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Tras la roca, brilla, brilla
+¡Graaa! Roro lo encontró
+Una luciérnaga (¡Brilla!)
+
+[Verse 2]
+En el árbol, brilla, brilla
+¡Estiiira! Torong la encontró
+Una estrellita (¡Brilla!)
+
+[Verse 3]
+En la nube, brilla, brilla
+¡Fiuuu! Pio la encontró
+Otra estrellita (¡Brilla!)
+
+[Verse 4]
+Lunita, ¿dónde estás?
+Mira, mira (¿Dónde está?)
+¿Tras la nube escondida? (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Lunita, ¿dónde estás? (¿Dónde estás?)
+Amigos, vamos juntos
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¡Cada juguete a su lugar!
+
+- 자리: 10화 노래 · 한국어 곡이 영상에서 62초 쓰임 → 비슷한 길이로
+- Title: ¡Cada juguete a su lugar!
+
+
+Styles:
+```
+upbeat toy-robot electro-pop cleanup song, 118 bpm, bouncy synth bass, toy robot bleeps, claps, kids chanting, energetic female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Cada juguete a su lugar! (¡A su lugar!)
+Amigos, ordenemos
+¡Chiqui Chiqui, a ordenar!
+
+[Verse 1]
+La pelota rueda, rueda
+¡Graaa! Roro la guardó
+En la caja amarilla (¡Adentro!)
+
+[Verse 2]
+Bloques altos, uno a uno
+¡Estiiira! Torong los guardó
+En la caja verde (¡Adentro!)
+
+[Verse 3]
+El avión hace fiu, fiu
+¡Fiuuu! Pio lo guardó
+En la caja azul (¡Adentro!)
+
+[Verse 4]
+El carrito de Chiqui, brum
+¿Y mi caja? (¿Dónde está?)
+Naranja, mi caja (¿Dónde?)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Cada juguete a su lugar! (¡A su lugar!)
+Amigos, ordenemos
+¡Chiqui Chiqui, a ordenar!
+
+[End]
+```
+
+## ¡Come de todo!
+
+- 자리: 11화 노래 · 한국어 곡이 영상에서 52초 쓰임 → 비슷한 길이로
+- Title: ¡Come de todo!
+
+
+Styles:
+```
+playful polka, 116 bpm, oom-pah tuba and accordion, kazoo, bouncy woodblock, cheeky munching fun, bright female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Come de todo! (¡Ñam, ñam!)
+Un bocado y otro más
+¡Chiqui Chiqui, ñam ñam!
+
+[Verse 1]
+Maíz amarillo, toc, toc, toc
+¡Graaa! Roro dice ¡ñam!
+Maíz, ñam ñam (¡Ñam ñam!)
+
+[Verse 2]
+Brócoli verde, arbolito
+¡Estiiira! Torong, ¡ñam!
+Brócoli, ñam ñam (¡Ñam ñam!)
+
+[Verse 3]
+Arándanos azules, pin, pin, pin
+¡Fiuuu! Pio, ¡pic!
+Arándanos, ñam ñam (¡Ñam ñam!)
+
+[Verse 4]
+¿Chiqui también probará?
+No sé, no sé (¡Tú puedes!)
+Solo un bocado (¡Ñam!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Come de todo! (¡Ñam, ñam!)
+Un bocado y otro más
+¡Chiqui Chiqui, ñam ñam!
+
+[End]
+```
+
+## ¡Gimnasia dino!
+
+- 자리: 12화 노래 · 한국어 곡이 영상에서 66초 쓰임 → 비슷한 길이로
+- Title: ¡Gimnasia dino!
+
+
+Styles:
+```
+energetic marching-band action song, 120 bpm, brass band, snare marching drum, coach whistle, stomping kick drum, cheerful male coach voice leading, kids shouting the counts, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Gimnasia dino! (¡A empezar!)
+Uno, dos, tres, cuatro
+¡Chiqui Chiqui, gimnasia!
+
+[Verse 1]
+La cabeza, sí, sí, sí
+Como Chiqui, tres cuernitos
+Sí, sí, sí (¡Sí!)
+
+[Verse 2]
+La colita, mueve, mueve
+¡Graaa! Como Roro
+Mueve, mueve (¡Mueve!)
+
+[Verse 3]
+El cuello, estira, estira
+Como Torong, larguito
+Estira, estira (¡Estira!)
+
+[Verse 4]
+Los brazos, aletea
+¡Fiuuu! Como Pio
+Aletea, aletea (¡Aletea!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Gimnasia dino! (¡A empezar!)
+Uno, dos, tres, cuatro
+¡Chiqui Chiqui, gimnasia!
+
+[End]
+```
+
+## ¡Di aaah!
+
+- 자리: 13화 노래 · 한국어 곡이 영상에서 67초 쓰임 → 비슷한 길이로
+- Title: ¡Di aaah!
+
+
+Styles:
+```
+gentle reassuring acoustic folk, 88 bpm, fingerpicked acoustic guitar, soft piano, music box, light shaker, calm soothing female lead, brave and cozy, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Di aaah! (¡Aaah!)
+No da nada de miedo
+¡Chiqui Chiqui, fuerte!
+
+[Verse 1]
+A medirnos, estiiira
+Torong es el más alto
+¡Qué grande! (¡Guau!)
+
+[Verse 2]
+Pum, pum, el estetoscopio
+El corazón de Chiqui
+Pum, pum (¡Pum!)
+
+[Verse 3]
+Boca grande, aaah
+Pio también, aaah
+¡Muy bien, aaah! (¡Aaah!)
+
+[Verse 4]
+Turno de Roro, pum, pum
+Cierra los ojos (¡Tú puedes!)
+No duele nada (¡Plas, plas!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Di aaah! (¡Aaah!)
+No da nada de miedo
+¡Chiqui Chiqui, fuerte!
+
+[End]
+```
+
+## ¡El cumpleaños sorpresa de Chiqui!
+
+- 자리: 14화 노래 · 한국어 곡이 영상에서 72초 쓰임 → 비슷한 길이로
+- Title: ¡El cumpleaños sorpresa de Chiqui!
+
+
+Styles:
+```
+surprise party song: verses whispered tiptoe with pizzicato strings and soft xylophone at 100 bpm, chorus bursts into a happy party groove with handbells, party horns and claps, sparkly female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Shhh! Una sorpresa (¡Shhh!)
+Sin que Chiqui lo sepa
+¡Chiqui Chiqui, cumpleaños!
+
+[Verse 1]
+Globo amarillo, fuu, fuu
+¡Graaa! Roro lo infla
+¡Globo listo! (¡Pum, pum!)
+
+[Verse 2]
+Bandera verde, alto, alto
+¡Estiiira! Torong, ¡zas!
+¡Bandera lista! (¡Zas!)
+
+[Verse 3]
+Flores celestes, un montón
+¡Fiuuu! Pio las pone
+¡Flores listas! (¡Listo!)
+
+[Verse 4]
+Pastel naranja, cuatro velas
+Uno, dos, tres, cuatro (¡Cuatro!)
+¡Pastel listo! (¡Tachán!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Shhh! Una sorpresa (¡Shhh!)
+Sin que Chiqui lo sepa
+¡Chiqui Chiqui, cumpleaños!
+
+[End]
+```
+
+## ¡Chucu chucu, tren de dinos!
+
+- 자리: 15화 노래 · 한국어 곡이 영상에서 60초 쓰임 → 비슷한 길이로
+- Title: ¡Chucu chucu, tren de dinos!
+
+
+Styles:
+```
+bright upbeat Western kids pop-rock train song, 116 bpm, steady four-on-the-floor beat with a light train-shuffle hi-hat, strummed acoustic guitar, bouncy electric bass, glockenspiel, handclaps, one cheerful toy train whistle 'choo choo', cheerful clear female lead with a bright kids choir, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key. NOT trot, NOT Korean trot or enka style, no ppongjjak two-beat, no polka, no vibrato, no pitch bends or sliding notes, no harmonica, no accordion, no brass oompah
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Chucu chucu, tren de dinos (¡Chucu chucu!)
+Amigos, ¡a subir!
+¡Chiqui Chiqui, vamos!
+
+[Verse 1]
+Estación de la roca
+¡Graaa! Sube Roro
+Al vagón amarillo (¡Adentro!)
+
+[Verse 2]
+Estación del gran árbol
+¡Estiiira! Sube Torong
+Al vagón verde (¡Adentro!)
+
+[Verse 3]
+Estación de las nubes
+¡Fiuuu! Sube Pio
+Al vagón azul (¡Adentro!)
+
+[Verse 4]
+¡Ay! ¡Un túnel!
+Torong tiene el cuello largo (¿Qué hacemos?)
+¡Agacha la cabeza! (¡Agacha!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Chucu chucu, tren de dinos (¡Chucu chucu!)
+Amigos, ¡a subir!
+¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
