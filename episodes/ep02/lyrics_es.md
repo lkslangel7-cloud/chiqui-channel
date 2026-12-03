@@ -21,7 +21,7 @@ Verde, verde, globo verde (¡Verde!)
 
 [Verse 3]
 Sobre la nube, flota, flota
-¡Fiuuu! Pio lo encontró
+¡Fiuuu! Pío lo encontró
 Azul, azul, globo azul (¡Azul!)
 
 [Verse 4]

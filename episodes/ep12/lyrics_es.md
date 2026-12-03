@@ -25,8 +25,8 @@ Como Torong, larguito
 Estira, estira (¡Estira!)
 
 [Verse 4]
-Los brazos, aletea
-¡Fiuuu! Como Pio
+Brazos arriba, aletea
+¡Fiuuu! Como Pío
 Aletea, aletea (¡Aletea!)
 
 [Chorus]

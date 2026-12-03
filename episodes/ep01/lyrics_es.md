@@ -10,7 +10,7 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, redondito
+Detrás de la roca, redondito
 ¡Graaa! Roro lo encontró
 Un huevito, y dos (¡Dos!)
 
@@ -21,7 +21,7 @@ Son dos, y son tres (¡Tres!)
 
 [Verse 3]
 En la loma, redondito
-¡Fiuuu! Pio lo encontró
+¡Fiuuu! Pío lo encontró
 Son tres, y son cuatro (¡Cuatro!)
 
 [Verse 4]
@@ -31,7 +31,7 @@ Son cuatro, y son cinco (¡Cinco!)
 
 [Chorus]
 ¡Pum, pum, pam! ¡Pum, pum, pam!
-¡Los huevos encontramos! (¡Encontramos!)
+¡Ya los encontramos! (¡Ya está!)
 Amigos, ¡muchas gracias!
 ¡Chiqui Chiqui, vamos!
 

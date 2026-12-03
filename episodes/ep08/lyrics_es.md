@@ -21,7 +21,7 @@ Pum, pum, patas grandes
 
 [Verse 3]
 Tic, tic, patitas chiquitas
-¡Fiuuu! Huellas de Pio
+¡Fiuuu! Huellas de Pío
 ¡Son iguales! (¡Iguales!)
 
 [Verse 4]

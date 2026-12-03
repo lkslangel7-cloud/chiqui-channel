@@ -21,7 +21,7 @@ Todavía no (¿Dónde?)
 
 [Verse 3]
 Sobre las nubes, fiu, fiu, fiu
-Pio lo encontró
+Pío lo encontró
 ¡Allá está! (¡Guau!)
 
 [Verse 4]

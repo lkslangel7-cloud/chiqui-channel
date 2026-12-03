@@ -10,18 +10,18 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, brilla, brilla
+Detrás de la roca, brilla, brilla
 ¡Graaa! Roro lo encontró
 El vaso amarillo (¡Vaso!)
 
 [Verse 2]
 En el árbol, brilla, brilla
-¡Estiiira! Torong lo encontró
-La pasta verde (¡Pasta!)
+¡Estiiira! Torong la encontró
+Pasta dental verde (¡Pasta!)
 
 [Verse 3]
 En la nube, brilla, brilla
-¡Fiuuu! Pio lo encontró
+¡Fiuuu! Pío la encontró
 La toalla azul (¡Toalla!)
 
 [Verse 4]

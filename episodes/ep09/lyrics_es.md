@@ -10,8 +10,8 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, brilla, brilla
-¡Graaa! Roro lo encontró
+Detrás de la roca, brilla, brilla
+¡Graaa! Roro la encontró
 Una luciérnaga (¡Brilla!)
 
 [Verse 2]
@@ -21,13 +21,13 @@ Una estrellita (¡Brilla!)
 
 [Verse 3]
 En la nube, brilla, brilla
-¡Fiuuu! Pio la encontró
+¡Fiuuu! Pío la encontró
 Otra estrellita (¡Brilla!)
 
 [Verse 4]
 Lunita, ¿dónde estás?
 Mira, mira (¿Dónde está?)
-¿Tras la nube escondida? (¿Dónde?)
+¿Se escondió en la nube? (¿Dónde?)
 
 [Chorus]
 ¡Pum, pum, pam! ¡Pum, pum, pam!

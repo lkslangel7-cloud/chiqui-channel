@@ -134,7 +134,8 @@
 
 - **방식**: 이미 올린 한국어 영상(1~14화, 15화부터 차례로)에 유튜브 「오디오 트랙 추가」로 스페인어 소리 + 스페인어 자막(SRT)을 붙인다. 영상은 그대로라 화면에 한국어 자막이 남는다(사용자가 이 방식으로 정함). 별도 스페인어 채널·별도 영상은 안 만든다.
 - **확인됨**: 1~15화 지금 순서표(1~10화 edit_order.json, 11화~ edit_order_sting.json)가 올린 영상의 SRT와 줄·시간이 모두 같다 → 스페인어 소리를 같은 시간표로 만들면 맞는다.
-- **번역·가사**: `prompts/spanish.json` (노래 가사는 한국어와 줄 수·순서 같음 = 자막 20줄 그대로, 대사는 edit_order의 audio 파일 이름별). 화별 `episodes/epXX/lyrics_es.md`.
+- **대조표(사용자 교차 확인용)**: `docs/spanish_crosscheck.xlsx` — 화·구분·영상 시각·한국어·스페인어·메모 칸. spanish.json을 고치면 다시 만든다.
+- **번역·가사**: `prompts/spanish.json` (12-03 독립 검토 21곳 반영, 피오는 두 음절로 읽히게 Pío) (노래 가사는 한국어와 줄 수·순서 같음 = 자막 20줄 그대로, 대사는 edit_order의 audio 파일 이름별). 화별 `episodes/epXX/lyrics_es.md`.
 - **노래**: 사용자가 Suno로 만든다. 페이지 https://claude.ai/artifact/ATXutdQWtRgVx4TyPNWxDJ (`episodes/songs_es/`, `python3 -I prompts/build_song_page.py episodes/songs_es`). 한국어 곡과 장르·bpm·목소리 같게. 오프닝(1~10화 20초 + 11화~ 로고 인트로 끝 줄)·엔딩 포함 17곡.
 - **맞추는 방법(계획)**: 스페인어 노래를 받아쓰기로 후렴·1~4절 시작을 재서, 구간마다 한국어 곡 구간 길이에 맞게 늘이고 줄인다(atempo). 대사는 같은 시각에 놓는다. 결과는 영상과 같은 길이의 소리 파일(wav/m4a) + es.srt.
 - **대사 음성**: 같은 목소리(voices.json, ElevenLabs v4는 스페인어도 됨). 1~15화 고유 줄 173개, 생성 214번 ≈ 49크레딧.

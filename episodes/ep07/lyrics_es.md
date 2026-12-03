@@ -10,23 +10,23 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Rama baja, redondita
-¡Graaa! Roro las tomó
+Rama baja, redonditas
+¡Graaa! Roro las cortó
 Una, dos (¡Dos!)
 
 [Verse 2]
-Rama alta, redondita
-¡Estiiira! Torong las tomó
+Rama alta, redonditas
+¡Estiiira! Torong las cortó
 Tres, cuatro (¡Cuatro!)
 
 [Verse 3]
-En la punta, redondita
-¡Fiuuu! Pio las tomó
+En la punta, redonditas
+¡Fiuuu! Pío las cortó
 Cinco, seis (¡Seis!)
 
 [Verse 4]
-Un saltito, redondita
-¡Tachán! Chiqui las tomó
+Un saltito, redonditas
+¡Tachán! Chiqui las cortó
 Siete, ocho (¡Ocho!)
 
 [Chorus]

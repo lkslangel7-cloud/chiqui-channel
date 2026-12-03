@@ -10,19 +10,19 @@ Uno, dos, tres, cuatro, cinco
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, despacito
+Detrás de la roca, despacito
 ¡Graaa! La cola de Roro
 ¡Roro, te encontré! (¡Te encontré!)
 
 [Verse 2]
-Tras el árbol, despacito
+Detrás del árbol, despacito
 ¡Estiiira! El cuello de Torong
 ¡Torong, te encontré! (¡Te encontré!)
 
 [Verse 3]
 Entre las flores, despacito
-Shhh, Pio es chiquito
-¡Pio, te encontré! (¡Te encontré!)
+Shhh, Pío es chiquito
+¡Pío, te encontré! (¡Te encontré!)
 
 [Verse 4]
 ¿Y el Abuelo dónde está?

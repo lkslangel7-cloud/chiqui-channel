@@ -21,7 +21,7 @@ Brócoli, ñam ñam (¡Ñam ñam!)
 
 [Verse 3]
 Arándanos azules, pin, pin, pin
-¡Fiuuu! Pio, ¡pic!
+¡Fiuuu! Pío, ¡pic!
 Arándanos, ñam ñam (¡Ñam ñam!)
 
 [Verse 4]

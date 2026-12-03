@@ -21,7 +21,7 @@ En la caja verde (¡Adentro!)
 
 [Verse 3]
 El avión hace fiu, fiu
-¡Fiuuu! Pio lo guardó
+¡Fiuuu! Pío lo guardó
 En la caja azul (¡Adentro!)
 
 [Verse 4]

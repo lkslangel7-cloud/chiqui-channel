@@ -21,12 +21,12 @@ Al vagón verde (¡Adentro!)
 
 [Verse 3]
 Estación de las nubes
-¡Fiuuu! Sube Pio
+¡Fiuuu! Sube Pío
 Al vagón azul (¡Adentro!)
 
 [Verse 4]
 ¡Ay! ¡Un túnel!
-Torong tiene el cuello largo (¿Qué hacemos?)
+Cuello largo, Torong (¿Qué hacemos?)
 ¡Agacha la cabeza! (¡Agacha!)
 
 [Chorus]

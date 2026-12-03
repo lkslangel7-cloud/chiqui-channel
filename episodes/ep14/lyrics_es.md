@@ -12,7 +12,7 @@ Sin que Chiqui lo sepa
 [Verse 1]
 Globo amarillo, fuu, fuu
 ¡Graaa! Roro lo infla
-¡Globo listo! (¡Pum, pum!)
+¡Globo listo! (¡Fuu, fuu!)
 
 [Verse 2]
 Bandera verde, alto, alto
@@ -21,7 +21,7 @@ Bandera verde, alto, alto
 
 [Verse 3]
 Flores celestes, un montón
-¡Fiuuu! Pio las pone
+¡Fiuuu! Pío las pone
 ¡Flores listas! (¡Listo!)
 
 [Verse 4]

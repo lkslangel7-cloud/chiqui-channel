@@ -21,7 +21,7 @@ Pum, pum (¡Pum!)
 
 [Verse 3]
 Boca grande, aaah
-Pio también, aaah
+Pío también, aaah
 ¡Muy bien, aaah! (¡Aaah!)
 
 [Verse 4]

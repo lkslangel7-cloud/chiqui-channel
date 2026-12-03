@@ -10,7 +10,7 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, burbujitas
+Detrás de la roca, burbujitas
 ¡Graaa! Roro lo encontró
 Jabón amarillo (¡Jabón!)
 
@@ -21,7 +21,7 @@ Jabón verde (¡Jabón!)
 
 [Verse 3]
 En la nube, burbujitas
-¡Fiuuu! Pio lo encontró
+¡Fiuuu! Pío lo encontró
 Jabón azul (¡Jabón!)
 
 [Verse 4]

@@ -24,7 +24,7 @@ Lyrics:
 Tres cuernitos, Chiqui (¡Chiqui!)
 ¡Graaa, graaa!, Roro (¡Roro!)
 Cuello largo, Torong (¡Torong!)
-Vuela, vuela, Pio (¡Pio!)
+Vuela, vuela, Pío (¡Pío!)
 Con sus lentes, Abuelo Bau (¡Jo, jo!)
 Amigos dinosaurios
 ¡Chiqui Chiqui, vamos!
@@ -48,7 +48,7 @@ Lyrics:
 [Ending]
 ¿Hoy nos divertimos? (¡Sí!)
 Y el Abuelo Bau (¡Jo, jo!)
-¡Hola! ¡Bye bye! ¡Adiós!
+¡Chao! ¡Bye bye! ¡Adiós!
 ¡Hasta mañana, graaa!
 
 [End]
@@ -74,7 +74,7 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, redondito
+Detrás de la roca, redondito
 ¡Graaa! Roro lo encontró
 Un huevito, y dos (¡Dos!)
 
@@ -85,7 +85,7 @@ Son dos, y son tres (¡Tres!)
 
 [Verse 3]
 En la loma, redondito
-¡Fiuuu! Pio lo encontró
+¡Fiuuu! Pío lo encontró
 Son tres, y son cuatro (¡Cuatro!)
 
 [Verse 4]
@@ -95,7 +95,7 @@ Son cuatro, y son cinco (¡Cinco!)
 
 [Chorus]
 ¡Pum, pum, pam! ¡Pum, pum, pam!
-¡Los huevos encontramos! (¡Encontramos!)
+¡Ya los encontramos! (¡Ya está!)
 Amigos, ¡muchas gracias!
 ¡Chiqui Chiqui, vamos!
 
@@ -133,7 +133,7 @@ Verde, verde, globo verde (¡Verde!)
 
 [Verse 3]
 Sobre la nube, flota, flota
-¡Fiuuu! Pio lo encontró
+¡Fiuuu! Pío lo encontró
 Azul, azul, globo azul (¡Azul!)
 
 [Verse 4]
@@ -170,18 +170,18 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, brilla, brilla
+Detrás de la roca, brilla, brilla
 ¡Graaa! Roro lo encontró
 El vaso amarillo (¡Vaso!)
 
 [Verse 2]
 En el árbol, brilla, brilla
-¡Estiiira! Torong lo encontró
-La pasta verde (¡Pasta!)
+¡Estiiira! Torong la encontró
+Pasta dental verde (¡Pasta!)
 
 [Verse 3]
 En la nube, brilla, brilla
-¡Fiuuu! Pio lo encontró
+¡Fiuuu! Pío la encontró
 La toalla azul (¡Toalla!)
 
 [Verse 4]
@@ -218,19 +218,19 @@ Uno, dos, tres, cuatro, cinco
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, despacito
+Detrás de la roca, despacito
 ¡Graaa! La cola de Roro
 ¡Roro, te encontré! (¡Te encontré!)
 
 [Verse 2]
-Tras el árbol, despacito
+Detrás del árbol, despacito
 ¡Estiiira! El cuello de Torong
 ¡Torong, te encontré! (¡Te encontré!)
 
 [Verse 3]
 Entre las flores, despacito
-Shhh, Pio es chiquito
-¡Pio, te encontré! (¡Te encontré!)
+Shhh, Pío es chiquito
+¡Pío, te encontré! (¡Te encontré!)
 
 [Verse 4]
 ¿Y el Abuelo dónde está?
@@ -277,7 +277,7 @@ Todavía no (¿Dónde?)
 
 [Verse 3]
 Sobre las nubes, fiu, fiu, fiu
-Pio lo encontró
+Pío lo encontró
 ¡Allá está! (¡Guau!)
 
 [Verse 4]
@@ -314,7 +314,7 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, burbujitas
+Detrás de la roca, burbujitas
 ¡Graaa! Roro lo encontró
 Jabón amarillo (¡Jabón!)
 
@@ -325,7 +325,7 @@ Jabón verde (¡Jabón!)
 
 [Verse 3]
 En la nube, burbujitas
-¡Fiuuu! Pio lo encontró
+¡Fiuuu! Pío lo encontró
 Jabón azul (¡Jabón!)
 
 [Verse 4]
@@ -362,23 +362,23 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Rama baja, redondita
-¡Graaa! Roro las tomó
+Rama baja, redonditas
+¡Graaa! Roro las cortó
 Una, dos (¡Dos!)
 
 [Verse 2]
-Rama alta, redondita
-¡Estiiira! Torong las tomó
+Rama alta, redonditas
+¡Estiiira! Torong las cortó
 Tres, cuatro (¡Cuatro!)
 
 [Verse 3]
-En la punta, redondita
-¡Fiuuu! Pio las tomó
+En la punta, redonditas
+¡Fiuuu! Pío las cortó
 Cinco, seis (¡Seis!)
 
 [Verse 4]
-Un saltito, redondita
-¡Tachán! Chiqui las tomó
+Un saltito, redonditas
+¡Tachán! Chiqui las cortó
 Siete, ocho (¡Ocho!)
 
 [Chorus]
@@ -421,7 +421,7 @@ Pum, pum, patas grandes
 
 [Verse 3]
 Tic, tic, patitas chiquitas
-¡Fiuuu! Huellas de Pio
+¡Fiuuu! Huellas de Pío
 ¡Son iguales! (¡Iguales!)
 
 [Verse 4]
@@ -458,8 +458,8 @@ Amigos, vamos juntos
 ¡Chiqui Chiqui, vamos!
 
 [Verse 1]
-Tras la roca, brilla, brilla
-¡Graaa! Roro lo encontró
+Detrás de la roca, brilla, brilla
+¡Graaa! Roro la encontró
 Una luciérnaga (¡Brilla!)
 
 [Verse 2]
@@ -469,13 +469,13 @@ Una estrellita (¡Brilla!)
 
 [Verse 3]
 En la nube, brilla, brilla
-¡Fiuuu! Pio la encontró
+¡Fiuuu! Pío la encontró
 Otra estrellita (¡Brilla!)
 
 [Verse 4]
 Lunita, ¿dónde estás?
 Mira, mira (¿Dónde está?)
-¿Tras la nube escondida? (¿Dónde?)
+¿Se escondió en la nube? (¿Dónde?)
 
 [Chorus]
 ¡Pum, pum, pam! ¡Pum, pum, pam!
@@ -517,7 +517,7 @@ En la caja verde (¡Adentro!)
 
 [Verse 3]
 El avión hace fiu, fiu
-¡Fiuuu! Pio lo guardó
+¡Fiuuu! Pío lo guardó
 En la caja azul (¡Adentro!)
 
 [Verse 4]
@@ -565,7 +565,7 @@ Brócoli, ñam ñam (¡Ñam ñam!)
 
 [Verse 3]
 Arándanos azules, pin, pin, pin
-¡Fiuuu! Pio, ¡pic!
+¡Fiuuu! Pío, ¡pic!
 Arándanos, ñam ñam (¡Ñam ñam!)
 
 [Verse 4]
@@ -617,8 +617,8 @@ Como Torong, larguito
 Estira, estira (¡Estira!)
 
 [Verse 4]
-Los brazos, aletea
-¡Fiuuu! Como Pio
+Brazos arriba, aletea
+¡Fiuuu! Como Pío
 Aletea, aletea (¡Aletea!)
 
 [Chorus]
@@ -661,7 +661,7 @@ Pum, pum (¡Pum!)
 
 [Verse 3]
 Boca grande, aaah
-Pio también, aaah
+Pío también, aaah
 ¡Muy bien, aaah! (¡Aaah!)
 
 [Verse 4]
@@ -700,7 +700,7 @@ Sin que Chiqui lo sepa
 [Verse 1]
 Globo amarillo, fuu, fuu
 ¡Graaa! Roro lo infla
-¡Globo listo! (¡Pum, pum!)
+¡Globo listo! (¡Fuu, fuu!)
 
 [Verse 2]
 Bandera verde, alto, alto
@@ -709,7 +709,7 @@ Bandera verde, alto, alto
 
 [Verse 3]
 Flores celestes, un montón
-¡Fiuuu! Pio las pone
+¡Fiuuu! Pío las pone
 ¡Flores listas! (¡Listo!)
 
 [Verse 4]
@@ -757,12 +757,12 @@ Al vagón verde (¡Adentro!)
 
 [Verse 3]
 Estación de las nubes
-¡Fiuuu! Sube Pio
+¡Fiuuu! Sube Pío
 Al vagón azul (¡Adentro!)
 
 [Verse 4]
 ¡Ay! ¡Un túnel!
-Torong tiene el cuello largo (¿Qué hacemos?)
+Cuello largo, Torong (¿Qué hacemos?)
 ¡Agacha la cabeza! (¡Agacha!)
 
 [Chorus]
