@@ -63,8 +63,9 @@ if want("ep18"):
   # (2026-12-03, 사용자: 1분쯤 토롱 다리 6개) S11 클립 3.2~7.2초(미끄럼틀 중간)에 목 밑 앞발 2개가 더 보임 → 0~2.6초(출발) + 7.4~10초(도착)만 천천히 이어 씀
   _p = R / "ep18/edit_order.json"; _d = json.loads(_p.read_text(encoding="utf-8"))
   _i = next(i for i, x in enumerate(_d["video"]) if x["file"].endswith("ep18_s11.mp4")); _v = _d["video"][_i]; _h = round(_v["dur"] / 2, 2)
-  _d["video"][_i:_i + 1] = [dict(_v, dur=_h, speed=round(2.6 / _h, 3), note="S11 출발 (다리 6개 구간 뺌)"),
-                            dict(_v, start=round(_v["start"] + _h, 2), **{"from": 7.4}, dur=round(_v["dur"] - _h, 2), speed=round(2.6 / (_v["dur"] - _h), 3), note="S11 도착")]
+  # (2026-12-03, 사용자: 그래도 6개) 미끄럼틀 위 2초 뒤와 바닥 도착 장면도 앞발이 겹쳐 5~6개로 보임 → S11은 꼭대기에 선 0~2.0초만, 뒤는 S07(줄 선 친구들, 토롱 네 발 또렷) 뒷부분
+  _d["video"][_i:_i + 1] = [dict(_v, dur=_h, speed=round(2.0 / _h, 3), note="S11 꼭대기 (다리 4개 구간만)"),
+                            dict(_v, start=round(_v["start"] + _h, 2), file="clips/ep18_s07.mp4", **{"from": 4.5}, dur=round(_v["dur"] - _h, 2), note="S07 줄 선 친구들 (네 차례야)")]
   _p.write_text(json.dumps(_d, ensure_ascii=False, indent=2), encoding="utf-8")
   new_farewell("ep18")
 

@@ -100,16 +100,15 @@
       "file": "clips/ep18_s11.mp4",
       "from": 0,
       "dur": 4.5,
-      "note": "S11 출발 (다리 6개 구간 뺌)",
-      "speed": 0.578
+      "note": "S11 꼭대기 (다리 4개 구간만)",
+      "speed": 0.444
     },
     {
       "start": 86.3,
-      "file": "clips/ep18_s11.mp4",
-      "from": 7.4,
+      "file": "clips/ep18_s07.mp4",
+      "from": 4.5,
       "dur": 4.5,
-      "note": "S11 도착",
-      "speed": 0.578
+      "note": "S07 줄 선 친구들 (네 차례야)"
     },
     {
       "start": 90.8,
