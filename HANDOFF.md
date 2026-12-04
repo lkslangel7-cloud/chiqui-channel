@@ -149,3 +149,9 @@
 - `.claude/skills/arena/` (github.com/Jakeschincariol/arena-skill, MIT, 파이썬 표준 라이브러리만, 인터넷·외부 실행 없음, `.arena/`에만 씀 — .gitignore에 넣음). 자체 테스트 27개 통과.
 - 같은 과제를 N개 하위 에이전트가 다른 전략으로 풀고 서로 공격·방어·심판해 하나만 남김. 기본 100명=595번 호출(매우 큼), `--quick` 16명=91번, `--agents 2`=7번. 쓰기 전에 규모를 사용자에게 말한다.
 - 설치한 대화에서는 스킬 목록에 안 잡혀 SKILL.md 순서대로 손으로 2명 시험 실행(성공, 1화 스페인어 제목). 다음 대화부터 `/arena`로 보인다.
+
+## 11~15화 모음집 (2026-12-04)
+
+- `output/compilation_story_ep11_15_hq.mp4`(12:18, 708MB)·`compilation_songs_ep11_15_hq.mp4`(5:40) 완성. 순서표 `episodes/compilations/story_ep11_15.json`·`songs_ep11_15.json`, 업로드 정보 `upload_info_11_15.md`, 썸네일 `thumbnail_*_11_15.png`.
+- **이야기 모음 원본은 사용자에게 아직 못 보냄**(파일 보내기 한도 400MB). 사용자가 데스크톱 앱이 있는 컴퓨터에서 다시 달라고 함 → 화질 그대로(다시 압축하지 말 것) 그 컴퓨터 폴더로 옮겨 준다.
+- mp4는 git에 없으니 새 컨테이너면 다시 만든다: `python3 -I tools/restore_media.py ep11 ep12 ep13 ep14 ep15` → 화마다 `python3 scripts/assemble_episode.py episodes/epXX output/<videos.json의 file>.mp4 --order=edit_order_sting.json` (한 번에 하나) → `python3 -I scripts/make_compilation.py episodes/compilations/story_ep11_15.json output/compilation_story_ep11_15_hq.mp4`. (11화 v5는 12-04에 이렇게 다시 만들어 올린 판과 자막이 똑같음을 확인.)
