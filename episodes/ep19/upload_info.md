@@ -1,6 +1,6 @@
 # 19화 업로드 정보 (치키 타운)
 
-파일: `output/ep19_ko_v1_hq.mp4` (2:45, 2560×1440 고화질, 화면 자막, 3초 치키 윙크 로고로 시작) + 유튜브 자막 파일 `output/ep19_ko_v1_hq.srt`
+파일(16화부터 업로드용, 화면 자막 없음): `output/ep19_ko_v1_hq_nosubs.mp4` + 한국어 자막 `output/ep19_ko_v1_hq.srt` (화면 자막 판 `output/ep19_ko_v1_hq.mp4`) (2:45, 2560×1440 고화질, 화면 자막, 3초 치키 윙크 로고로 시작) + 유튜브 자막 파일 `output/ep19_ko_v1_hq.srt`
 
 ## 제목
 
