@@ -1,4 +1,4 @@
-# 스페인어 노래 17곡 (Suno)
+# 스페인어 노래 (Suno)
 
 Suno → Create → Custom. 칸마다 그대로 붙여 넣는다.
 
@@ -770,6 +770,246 @@ Cuello largo, Torong (¿Qué hacemos?)
 Chucu chucu, tren de dinos (¡Chucu chucu!)
 Amigos, ¡a subir!
 ¡Chiqui Chiqui, vamos!
+
+[End]
+```
+
+## ¡A bañarnos, burbujitas!
+
+- 자리: 16화(폴더 ep16) 노래
+- Title: ¡A bañarnos, burbujitas!
+
+
+Styles:
+```
+bubbly bossa-nova bath song, 100 bpm, steel drum, nylon guitar, shakers, soft bubble pop sounds, splashy and relaxed, light airy female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+A bañarnos, burbujitas (¡Burbujitas!)
+De la cabeza a los pies
+¡Chiqui Chiqui, limpio!
+
+[Verse 1]
+La cabeza, frota, frota
+Brillan sus cuernitos
+Burbujitas (¡Burbujas!)
+
+[Verse 2]
+La colita, frota, frota
+¡Graaa! La cola de Roro
+Burbujitas (¡Burbujas!)
+
+[Verse 3]
+El cuello, estira y frota
+Largo cuello, Torong
+Burbujitas (¡Burbujas!)
+
+[Verse 4]
+Las alas, frota, frota
+¡Fiuuu! Las alas de Pío
+Burbujitas (¡Burbujas!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+A bañarnos, burbujitas (¡Burbujitas!)
+De la cabeza a los pies
+¡Chiqui Chiqui, limpio!
+
+[End]
+```
+
+## ¡Ay! ¿Estás bien?
+
+- 자리: 17화(폴더 ep17) 노래
+- Title: ¡Ay! ¿Estás bien?
+
+
+Styles:
+```
+tender comforting ballad, 80 bpm, soft piano and warm strings, gentle humming, slow and caring, soft female lead, ends hopeful and bright, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Ay! ¿Estás bien? (¿Estás bien?)
+Tus amigos están aquí
+¡Chiqui Chiqui, ánimo!
+
+[Verse 1]
+Ay, ay, mi rodilla
+¡Graaa! Llega Roro
+Palmadita (¡Palmadita!)
+
+[Verse 2]
+Ay, ay, una lágrima
+¡Estiiira! Llega Torong
+Ya pasó, ya pasó (¡Ya pasó!)
+
+[Verse 3]
+Ay, ay, me duele
+¡Fiuuu! Llega Pío
+Te soplo, fuu (¡Fuu!)
+
+[Verse 4]
+Una curita naranja
+Ya estoy bien (¡Ya pasó!)
+Vuelve la sonrisa (¡Ja, ja!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+¡Ay! ¿Estás bien? (¿Estás bien?)
+Tus amigos están aquí
+¡Chiqui Chiqui, ánimo!
+
+[End]
+```
+
+## ¡Mi turno, tu turno!
+
+- 자리: 18화(폴더 ep18) 노래
+- Title: ¡Mi turno, tu turno!
+
+
+Styles:
+```
+playful clap-and-chant song, 104 bpm, finger snaps, handclaps, funky bass, slide whistle 'whee' on every slide, kids choir chanting, cheeky female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Mi turno, tu turno (¡Por turnos!)
+Todos en una fila
+¡Chiqui Chiqui, fiuuu!
+
+[Verse 1]
+Uno, Chiqui, fiuuu
+Por el tobogán
+Ya terminé (¡Listo!)
+
+[Verse 2]
+Dos, Roro, fiuuu
+¡Graaa! Qué divertido
+Ahora te toca (¡Te toca!)
+
+[Verse 3]
+Tres, Torong, fiuuu
+¡Estiiira! Cuello largo
+Ahora te toca (¡Te toca!)
+
+[Verse 4]
+Cuatro, Pío, fiuuu
+Abre sus alitas
+Ahora te toca (¡Te toca!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Mi turno, tu turno (¡Por turnos!)
+Todos en una fila
+¡Chiqui Chiqui, fiuuu!
+
+[End]
+```
+
+## ¡Cae la primera nieve!
+
+- 자리: 19화(폴더 ep19) 노래
+- Title: ¡Cae la primera nieve!
+
+
+Styles:
+```
+twinkly winter waltz in 3/4 time, 92 bpm, sleigh bells, celesta, glockenspiel, soft strings, snowy and magical, sweet female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Cae la nieve blanca (¡Blanca!)
+Amigos, a jugar
+¡Chiqui Chiqui, a la nieve!
+
+[Verse 1]
+Cae la nieve blanca
+¡Graaa! Roro
+Rueda la bola (¡Rueda!)
+
+[Verse 2]
+Una bola, dos bolas
+¡Estiiira! Torong
+La sube alto (¡Arriba!)
+
+[Verse 3]
+Ojitos negros redonditos
+¡Fiuuu! Pío
+Los pone, toc, toc (¡Toc!)
+
+[Verse 4]
+¿Qué le falta?
+Mira, mira (¿Dónde está?)
+Una nariz (¡Nariz!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Cae la nieve blanca (¡Blanca!)
+Amigos, a jugar
+¡Chiqui Chiqui, a la nieve!
+
+[End]
+```
+
+## ¡Brilla, brilla, Navidad!
+
+- 자리: 20화(폴더 ep25) 노래
+- Title: ¡Brilla, brilla, Navidad!
+
+
+Styles:
+```
+cozy Motown-style Christmas pop, 110 bpm, tambourine, sleigh bells, glockenspiel, warm piano, soulful horns, kids choir, joyful female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key
+```
+
+Lyrics:
+```
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Brilla, brilla, Navidad (¡Brilla!)
+Adornemos el árbol
+¡Chiqui Chiqui, Navidad!
+
+[Verse 1]
+Esfera amarilla, cuelga
+¡Graaa! Roro la cuelga
+Brilla, brilla (¡Brilla!)
+
+[Verse 2]
+La estrella blanca arriba
+¡Estiiira! Torong la pone
+Brilla, brilla (¡Brilla!)
+
+[Verse 3]
+Esfera celeste, cuelga
+¡Fiuuu! Pío la cuelga
+Brilla, brilla (¡Brilla!)
+
+[Verse 4]
+Prendemos las luces
+¡Uno, dos, tres! (¡Tres!)
+Brilla, brilla (¡Brilla!)
+
+[Chorus]
+¡Pum, pum, pam! ¡Pum, pum, pam!
+Brilla, brilla, Navidad (¡Brilla!)
+Adornemos el árbol
+¡Chiqui Chiqui, Navidad!
 
 [End]
 ```

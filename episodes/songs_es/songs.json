@@ -1,6 +1,6 @@
 {
  "title": "치키 스페인어 노래",
- "h1": "스페인어 노래 17곡 (Suno)",
+ "h1": "스페인어 노래 (Suno)",
  "lead": "스페인어 오디오 트랙용이에요. 한국어 곡과 <b>장르·빠르기·목소리를 똑같이</b> 맞췄어요(그래야 영상 장면과 박자가 맞아요). 가사 줄 수도 한국어와 같아요. 오프닝·엔딩부터 만들어 주세요.",
  "note": "받은 WAV는 몇 화 곡인지 알려 주며 올려 주세요. 길이는 제가 한국어 곡 구간에 맞춰 늘이고 줄여요.",
  "duration": "<b>Custom</b> — 오프닝·엔딩 20초, 화별 노래 65~70초.",
@@ -173,6 +173,56 @@
    "inst": false,
    "style": "bright upbeat Western kids pop-rock train song, 116 bpm, steady four-on-the-floor beat with a light train-shuffle hi-hat, strummed acoustic guitar, bouncy electric bass, glockenspiel, handclaps, one cheerful toy train whistle 'choo choo', cheerful clear female lead with a bright kids choir, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key. NOT trot, NOT Korean trot or enka style, no ppongjjak two-beat, no polka, no vibrato, no pitch bends or sliding notes, no harmonica, no accordion, no brass oompah",
    "lyrics": "[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nChucu chucu, tren de dinos (¡Chucu chucu!)\nAmigos, ¡a subir!\n¡Chiqui Chiqui, vamos!\n\n[Verse 1]\nEstación de la roca\n¡Graaa! Sube Roro\nAl vagón amarillo (¡Adentro!)\n\n[Verse 2]\nEstación del gran árbol\n¡Estiiira! Sube Torong\nAl vagón verde (¡Adentro!)\n\n[Verse 3]\nEstación de las nubes\n¡Fiuuu! Sube Pío\nAl vagón azul (¡Adentro!)\n\n[Verse 4]\n¡Ay! ¡Un túnel!\nCuello largo, Torong (¿Qué hacemos?)\n¡Agacha la cabeza! (¡Agacha!)\n\n[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nChucu chucu, tren de dinos (¡Chucu chucu!)\nAmigos, ¡a subir!\n¡Chiqui Chiqui, vamos!\n\n[End]",
+   "vocal": "Female"
+  },
+  {
+   "id": "e16",
+   "title": "¡A bañarnos, burbujitas!",
+   "short": "16화",
+   "where": "16화(폴더 ep16) 노래",
+   "inst": false,
+   "style": "bubbly bossa-nova bath song, 100 bpm, steel drum, nylon guitar, shakers, soft bubble pop sounds, splashy and relaxed, light airy female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key",
+   "lyrics": "[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nA bañarnos, burbujitas (¡Burbujitas!)\nDe la cabeza a los pies\n¡Chiqui Chiqui, limpio!\n\n[Verse 1]\nLa cabeza, frota, frota\nBrillan sus cuernitos\nBurbujitas (¡Burbujas!)\n\n[Verse 2]\nLa colita, frota, frota\n¡Graaa! La cola de Roro\nBurbujitas (¡Burbujas!)\n\n[Verse 3]\nEl cuello, estira y frota\nLargo cuello, Torong\nBurbujitas (¡Burbujas!)\n\n[Verse 4]\nLas alas, frota, frota\n¡Fiuuu! Las alas de Pío\nBurbujitas (¡Burbujas!)\n\n[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nA bañarnos, burbujitas (¡Burbujitas!)\nDe la cabeza a los pies\n¡Chiqui Chiqui, limpio!\n\n[End]",
+   "vocal": "Female"
+  },
+  {
+   "id": "e17",
+   "title": "¡Ay! ¿Estás bien?",
+   "short": "17화",
+   "where": "17화(폴더 ep17) 노래",
+   "inst": false,
+   "style": "tender comforting ballad, 80 bpm, soft piano and warm strings, gentle humming, slow and caring, soft female lead, ends hopeful and bright, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key",
+   "lyrics": "[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\n¡Ay! ¿Estás bien? (¿Estás bien?)\nTus amigos están aquí\n¡Chiqui Chiqui, ánimo!\n\n[Verse 1]\nAy, ay, mi rodilla\n¡Graaa! Llega Roro\nPalmadita (¡Palmadita!)\n\n[Verse 2]\nAy, ay, una lágrima\n¡Estiiira! Llega Torong\nYa pasó, ya pasó (¡Ya pasó!)\n\n[Verse 3]\nAy, ay, me duele\n¡Fiuuu! Llega Pío\nTe soplo, fuu (¡Fuu!)\n\n[Verse 4]\nUna curita naranja\nYa estoy bien (¡Ya pasó!)\nVuelve la sonrisa (¡Ja, ja!)\n\n[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\n¡Ay! ¿Estás bien? (¿Estás bien?)\nTus amigos están aquí\n¡Chiqui Chiqui, ánimo!\n\n[End]",
+   "vocal": "Female"
+  },
+  {
+   "id": "e18",
+   "title": "¡Mi turno, tu turno!",
+   "short": "18화",
+   "where": "18화(폴더 ep18) 노래",
+   "inst": false,
+   "style": "playful clap-and-chant song, 104 bpm, finger snaps, handclaps, funky bass, slide whistle 'whee' on every slide, kids choir chanting, cheeky female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key",
+   "lyrics": "[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nMi turno, tu turno (¡Por turnos!)\nTodos en una fila\n¡Chiqui Chiqui, fiuuu!\n\n[Verse 1]\nUno, Chiqui, fiuuu\nPor el tobogán\nYa terminé (¡Listo!)\n\n[Verse 2]\nDos, Roro, fiuuu\n¡Graaa! Qué divertido\nAhora te toca (¡Te toca!)\n\n[Verse 3]\nTres, Torong, fiuuu\n¡Estiiira! Cuello largo\nAhora te toca (¡Te toca!)\n\n[Verse 4]\nCuatro, Pío, fiuuu\nAbre sus alitas\nAhora te toca (¡Te toca!)\n\n[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nMi turno, tu turno (¡Por turnos!)\nTodos en una fila\n¡Chiqui Chiqui, fiuuu!\n\n[End]",
+   "vocal": "Female"
+  },
+  {
+   "id": "e19",
+   "title": "¡Cae la primera nieve!",
+   "short": "19화",
+   "where": "19화(폴더 ep19) 노래",
+   "inst": false,
+   "style": "twinkly winter waltz in 3/4 time, 92 bpm, sleigh bells, celesta, glockenspiel, soft strings, snowy and magical, sweet female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key",
+   "lyrics": "[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nCae la nieve blanca (¡Blanca!)\nAmigos, a jugar\n¡Chiqui Chiqui, a la nieve!\n\n[Verse 1]\nCae la nieve blanca\n¡Graaa! Roro\nRueda la bola (¡Rueda!)\n\n[Verse 2]\nUna bola, dos bolas\n¡Estiiira! Torong\nLa sube alto (¡Arriba!)\n\n[Verse 3]\nOjitos negros redonditos\n¡Fiuuu! Pío\nLos pone, toc, toc (¡Toc!)\n\n[Verse 4]\n¿Qué le falta?\nMira, mira (¿Dónde está?)\nUna nariz (¡Nariz!)\n\n[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nCae la nieve blanca (¡Blanca!)\nAmigos, a jugar\n¡Chiqui Chiqui, a la nieve!\n\n[End]",
+   "vocal": "Female"
+  },
+  {
+   "id": "e25",
+   "title": "¡Brilla, brilla, Navidad!",
+   "short": "20화",
+   "where": "20화(폴더 ep25) 노래",
+   "inst": false,
+   "style": "cozy Motown-style Christmas pop, 110 bpm, tambourine, sleigh bells, glockenspiel, warm piano, soulful horns, kids choir, joyful female lead, toddler sing-along kids song, Latin American Spanish lyrics, clear slow Spanish pronunciation, simple catchy melody with small note range, kids choir echoes the short shouts in brackets, major key",
+   "lyrics": "[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nBrilla, brilla, Navidad (¡Brilla!)\nAdornemos el árbol\n¡Chiqui Chiqui, Navidad!\n\n[Verse 1]\nEsfera amarilla, cuelga\n¡Graaa! Roro la cuelga\nBrilla, brilla (¡Brilla!)\n\n[Verse 2]\nLa estrella blanca arriba\n¡Estiiira! Torong la pone\nBrilla, brilla (¡Brilla!)\n\n[Verse 3]\nEsfera celeste, cuelga\n¡Fiuuu! Pío la cuelga\nBrilla, brilla (¡Brilla!)\n\n[Verse 4]\nPrendemos las luces\n¡Uno, dos, tres! (¡Tres!)\nBrilla, brilla (¡Brilla!)\n\n[Chorus]\n¡Pum, pum, pam! ¡Pum, pum, pam!\nBrilla, brilla, Navidad (¡Brilla!)\nAdornemos el árbol\n¡Chiqui Chiqui, Navidad!\n\n[End]",
    "vocal": "Female"
   }
  ]

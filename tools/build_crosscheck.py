@@ -16,17 +16,17 @@ ws.append(['화','구분','파트/역할','영상 시각','한국어','스페인
 ko1=open('episodes/ep01/lyrics_ko.md',encoding='utf-8').read().split('```')
 for name,ko,es in [('오프닝',ko1[1],sp['songs']['opening']),('엔딩',ko1[5],sp['songs']['ending'])]:
     for (pk,k),(pe,e) in zip(sec(ko),sec(es)): ws.append(['공통',f'노래 · {name}',pk,'',k,e,''])
-for n in range(1,16):
+for n in list(range(1,20))+[25]:
     ep=f'ep{n:02d}'; d=f'episodes/{ep}'
     ko=open(f'{d}/lyrics_ko.md',encoding='utf-8').read().split('```'); kob=ko[3] if n==1 else ko[1]
-    o=json.load(open(f"{d}/{'edit_order_sting.json' if n>=11 else 'edit_order.json'}",encoding='utf-8'))
+    o=json.load(open(f"{d}/{'edit_order_sting.json' if n>=11 else 'edit_order.json'}",encoding='utf-8')); no=20 if n==25 else n
     lo=20 if n<=10 else 3
     caps=[c for c in o['captions'] if lo<=c['at']<o['length']-25]
     ks,es=sec(kob),sec(sp['songs'][ep]); assert len(ks)==len(es)==20==len(caps),(ep,len(caps))
-    rows=[(caps[i]['at'],[f'{n}화',f'노래 · {sp["titles"][ep]}',pk,f"{int(caps[i]['at']//60)}:{caps[i]['at']%60:04.1f}",k,e,'']) for i,((pk,k),(pe,e)) in enumerate(zip(ks,es))]
+    rows=[(caps[i]['at'],[f'{no}화',f'노래 · {sp["titles"][ep]}',pk,f"{int(caps[i]['at']//60)}:{caps[i]['at']%60:04.1f}",k,e,'']) for i,((pk,k),(pe,e)) in enumerate(zip(ks,es))]
     for l in o['lines']:
         key=l['audio'].split('/')[-1][:-4]; t=l['at']
-        rows.append((t,[f'{n}화','대사',WHO.get(key.split('_')[1],key),f'{int(t//60)}:{t%60:04.1f}',l['text'],sp['lines'][ep][key],'']))
+        rows.append((t,[f'{no}화','대사',WHO.get(key.split('_')[1],key),f'{int(t//60)}:{t%60:04.1f}',l['text'],sp['lines'][ep][key],'']))
     for _,r in sorted(rows,key=lambda x:x[0]): ws.append(r)
 for c in ws[1]: c.font=Font(bold=True,color='FFFFFF'); c.fill=PatternFill('solid',fgColor='E8772E')
 for col,w in zip('ABCDEFG',[6,24,14,9,38,44,24]): ws.column_dimensions[col].width=w

@@ -155,3 +155,9 @@
 - `output/compilation_story_ep11_15_hq.mp4`(12:18, 708MB)·`compilation_songs_ep11_15_hq.mp4`(5:40) 완성. 순서표 `episodes/compilations/story_ep11_15.json`·`songs_ep11_15.json`, 업로드 정보 `upload_info_11_15.md`, 썸네일 `thumbnail_*_11_15.png`.
 - **이야기 모음 원본은 사용자에게 아직 못 보냄**(파일 보내기 한도 400MB). 사용자가 데스크톱 앱이 있는 컴퓨터에서 다시 달라고 함 → 화질 그대로(다시 압축하지 말 것) 그 컴퓨터 폴더로 옮겨 준다.
 - mp4는 git에 없으니 새 컨테이너면 다시 만든다: `python3 -I tools/restore_media.py ep11 ep12 ep13 ep14 ep15` → 화마다 `python3 scripts/assemble_episode.py episodes/epXX output/<videos.json의 file>.mp4 --order=edit_order_sting.json` (한 번에 하나) → `python3 -I scripts/make_compilation.py episodes/compilations/story_ep11_15.json output/compilation_story_ep11_15_hq.mp4`. (11화 v5는 12-04에 이렇게 다시 만들어 올린 판과 자막이 똑같음을 확인.)
+
+## 16화부터: 자막 없는 판 + 스페인어 (2026-12-04, 사용자 결정)
+
+- 15화까지 올린 영상은 한국어 자막이 박혀 있어 그대로 둔다. **16화부터 올리는 영상은 화면 자막 없는 판**(`output/epXX_ko_vN_hq_nosubs.mp4`, `assemble_episode.py ... --no-subs --order=edit_order_sting.json`) + 한국어 SRT로 올리고, 스페인어 오디오 트랙·스페인어 SRT를 같은 영상에 붙인다.
+- 16~20화(ep16·17·18·19·25) 번역 `prompts/spanish.json`, 독립 검토 10곳 반영(16 01_chiqui 복수, 04_narr "calientitas" → "agüita tibia"(중남미 이중 뜻), 20 바우 "jo, jo" → "je, je"(산타 웃음과 헷갈림) 등). 노래 페이지에 16~20화 추가. 대조표 `docs/spanish_crosscheck.xlsx`(1~20화, 685줄, `python3 -I tools/build_crosscheck.py`).
+- 남은 것: 16~20화 스페인어 대사 음성 70번 생성 ≈ 16크레딧(사용자 확인 필요), 스페인어 노래(엔딩 + 16~20화, Suno 크레딧 필요).
