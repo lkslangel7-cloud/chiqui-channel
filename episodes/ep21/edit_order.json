@@ -208,12 +208,6 @@
       "text": "구조대 출동!"
     },
     {
-      "at": 41.0,
-      "audio": "audio/ko/04_all.wav",
-      "who": "모두",
-      "text": "삐뽀삐뽀!"
-    },
-    {
       "at": 46.0,
       "audio": "audio/ko/05_bau.wav",
       "who": "바우 할아버지",

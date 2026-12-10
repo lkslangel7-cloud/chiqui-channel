@@ -37,7 +37,6 @@
 | 0:04.0 | `audio/ko/01_narr.wav` | 내레이션 | 슝슝, 연이 날아요. |
 | 0:14.0 | `audio/ko/02_narr.wav` | 내레이션 | 앗! 연이 걸렸어요. |
 | 0:19.0 | `audio/ko/03_chiqui.wav` | 치키 | 구조대 출동! |
-| 0:24.0 | `audio/ko/04_all.wav` | 모두 | 삐뽀삐뽀! |
 | 0:29.0 | `audio/ko/05_bau.wav` | 바우 할아버지 | 조심조심 출발! |
 | 1:40.0 | `audio/ko/06_narr.wav` | 내레이션 | 누가 연에 닿을까? |
 | 1:45.1 | `audio/ko/07_torong.wav` | 토롱 | 내가 해 볼게! |

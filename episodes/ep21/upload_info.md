@@ -1,6 +1,6 @@
 # 22화 업로드 정보 (치키 타운)
 
-파일(16화부터 업로드용, 화면 자막 없음): `output/ep21_ko_v2_hq_nosubs.mp4` + 한국어 자막 `output/ep21_ko_v2_hq.srt` (화면 자막 판 `output/ep21_ko_v2_hq.mp4`) (2:48, 2560×1440 고화질, 3초 치키 윙크 로고로 시작)
+파일(16화부터 업로드용, 화면 자막 없음): `output/ep21_ko_v3_hq_nosubs.mp4` + 한국어 자막 `output/ep21_ko_v3_hq.srt` (화면 자막 판 `output/ep21_ko_v3_hq.mp4`) (2:48, 2560×1440 고화질, 3초 치키 윙크 로고로 시작)
 
 ## 제목
 
