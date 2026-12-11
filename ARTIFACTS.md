@@ -104,3 +104,4 @@
 | 56~60 | https://claude.ai/artifact/MgRU9YSWgKeALaQAyGAWqt |
 
 방송 번호와 폴더 번호가 다른 화는 `episodes/upload_order.json`을 본다(ep25 → 20화 등).
+- (2026-12-11) 모음집 제목·썸네일 바꾸기 표: https://claude.ai/artifact/CGEq7ysHeAW42V2iQLPU8Q (1~15화 모음집 6개, 새 썸네일 thumbnail2_*, scripts/make_comp_thumb.py)
