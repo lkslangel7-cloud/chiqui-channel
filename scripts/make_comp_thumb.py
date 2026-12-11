@@ -1,0 +1,107 @@
+"""모음집 썸네일 (2026-12-11, 사용자: 아기상어·뽀로로 모음 썸네일 느낌).
+얼굴이 크게 보이게 장면을 확대 + 굵은 색 테두리 + 아래 왼쪽 주제 상자 + 위 오른쪽 별 시간 + 위 왼쪽 채널 로고.
+사용법: python3 -I scripts/make_comp_thumb.py   (아래 JOBS를 모두 만든다)
+"""
+import math
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageFile
+
+ImageFile.LOAD_TRUNCATED_IMAGES = True
+R = Path(__file__).resolve().parent.parent
+F = str(R / "remotion/public/fonts/Jua.ttf")
+W, H = 1280, 720
+C = R / "episodes/compilations"
+
+# (출력, 장면 그림, 확대 중심 x·y(0~1), 확대 배율, 주제 글자, 시간, 테두리 색, 상자 색, 글자 색)
+JOBS = [
+    ("thumbnail2_story_01_05.png", "episodes/ep01/images/thumb_frame.png", (0.40, 0.48), 1.30, "숫자·색깔", "12분", (255, 140, 40), (255, 226, 60), (40, 140, 60)),
+    ("thumbnail2_songs_01_05.png", "episodes/ep05/images/web/S14_V3R*", (0.42, 0.42), 1.40, "숫자·색깔 동요", "6분", (90, 170, 240), (255, 226, 60), (230, 90, 30)),
+    ("thumbnail2_story_06_10.png", "episodes/ep06/images/web/S03_*", (0.40, 0.42), 1.40, "손 씻기·정리", "12분", (70, 180, 90), (255, 226, 60), (40, 120, 200)),
+    ("thumbnail2_songs_06_10.png", "episodes/ep06/images/web/S16_*", (0.42, 0.45), 1.35, "손 씻기 동요", "6분", (160, 110, 220), (255, 226, 60), (140, 70, 200)),
+    ("thumbnail2_story_11_15.png", "episodes/ep11/images/web/S14_*", (0.48, 0.42), 1.40, "골고루 먹기", "12분", (255, 120, 90), (255, 226, 60), (40, 140, 60)),
+    ("thumbnail2_songs_11_15.png", "episodes/ep12/images/web/S05_*", (0.47, 0.38), 1.55, "체조·기차 동요", "6분", (40, 170, 200), (255, 226, 60), (230, 90, 30)),
+]
+
+
+def scene(path, center, zoom):
+    p = sorted(R.glob(path))[0] if "*" in path else R / path
+    im = Image.open(p).convert("RGB")
+    s = max(W / im.width, H / im.height) * zoom
+    im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    x = min(max(round(im.width * center[0] - W / 2), 0), im.width - W)
+    y = min(max(round(im.height * center[1] - H / 2), 0), im.height - H)
+    return im.crop((x, y, x + W, y + H)).convert("RGBA")
+
+
+def shadow(im, box, r, off=(6, 10), blur=10, a=150):
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((box[0] + off[0], box[1] + off[1], box[2] + off[0], box[3] + off[1]), radius=r, fill=(40, 25, 10, a))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(blur)))
+
+
+def star(cx, cy, ro, ri, n=5):
+    pts = []
+    for i in range(n * 2):
+        a = -math.pi / 2 + i * math.pi / n
+        rr = ro if i % 2 == 0 else ri
+        pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    return pts
+
+
+def make(out, src, center, zoom, label, dur, border, box, txt):
+    im = scene(src, center, zoom)
+    d = ImageDraw.Draw(im)
+    # 주제 상자 (아래 왼쪽)
+    size = 116
+    f = ImageFont.truetype(F, size)
+    while f.getlength(label.replace("·", " ")) > 760:
+        size -= 4
+        f = ImageFont.truetype(F, size)
+    parts = label.split("·")
+    dot = round(size * 0.42)  # 가운데 점 자리 (Jua 글꼴에 · 가 없어 직접 그린다)
+    tw = sum(f.getlength(t) for t in parts) + dot * (len(parts) - 1)
+    bx0, by1 = 34, H - 34
+    bx1, by0 = bx0 + tw + 76, by1 - size - 56
+    shadow(im, (bx0, by0, bx1, by1), 26)
+    d.rounded_rectangle((bx0, by0, bx1, by1), radius=26, fill=box + (255,), outline=(255, 255, 255, 255), width=7)
+    x = bx0 + 38
+    for i, t in enumerate(parts):
+        if i:
+            cx0, cy0, rr = x + dot / 2, by0 + 28 + size * 0.5, size * 0.09
+            d.ellipse((cx0 - rr - 3, cy0 - rr - 3, cx0 + rr + 3, cy0 + rr + 3), fill=(255, 255, 255))
+            d.ellipse((cx0 - rr, cy0 - rr, cx0 + rr, cy0 + rr), fill=txt)
+            x += dot
+        d.text((x, by0 + 22), t, font=f, fill=txt, stroke_width=4, stroke_fill=(255, 255, 255))
+        x += f.getlength(t)
+    # 시간 별 (위 오른쪽)
+    cx, cy = W - 120, 118
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).polygon(star(cx + 5, cy + 9, 108, 62), fill=(40, 25, 10, 150))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
+    d.polygon(star(cx, cy, 108, 62), fill=(255, 214, 40), outline=(255, 255, 255))
+    d.line(star(cx, cy, 108, 62) + [star(cx, cy, 108, 62)[0]], fill=(255, 255, 255), width=7, joint="curve")
+    fs = ImageFont.truetype(F, 64 if len(dur) <= 2 else 54)
+    d.text((cx - fs.getlength(dur) / 2, cy - 30), dur, font=fs, fill=(230, 80, 30), stroke_width=4, stroke_fill=(255, 255, 255))
+    # 채널 로고 (위 왼쪽): 치키 얼굴 동그라미 + 치키 타운
+    av = Image.open(R / "branding/avatar_1.png").convert("RGBA").resize((104, 104), Image.LANCZOS)
+    m = Image.new("L", av.size, 0)
+    ImageDraw.Draw(m).ellipse((0, 0, 103, 103), fill=255)
+    fl = ImageFont.truetype(F, 46)
+    lw = fl.getlength("치키 타운")
+    shadow(im, (40, 36, 40 + 104 + lw + 50, 140), 52, off=(4, 6), blur=6, a=110)
+    d.rounded_rectangle((40, 36, 40 + 104 + lw + 50, 140), radius=52, fill=(255, 255, 255, 240))
+    im.paste(av, (40, 36), m)
+    d.ellipse((40, 36, 144, 140), outline=(255, 140, 40), width=5)
+    d.text((40 + 104 + 20, 62), "치키 타운", font=fl, fill=(255, 120, 30))
+    # 굵은 색 테두리
+    fr = Image.new("RGBA", im.size, border + (255,))
+    hole = Image.new("L", im.size, 255)
+    ImageDraw.Draw(hole).rounded_rectangle((18, 18, W - 19, H - 19), radius=34, fill=0)
+    im.paste(fr, (0, 0), hole)
+    im.convert("RGB").save(C / out)
+    print("ok", out)
+
+
+if __name__ == "__main__":
+    for j in JOBS:
+        make(*j)
