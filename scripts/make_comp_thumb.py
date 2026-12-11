@@ -1,5 +1,5 @@
 """모음집 썸네일 (2026-12-11, 사용자: 아기상어·뽀로로 모음 썸네일 느낌).
-얼굴이 크게 보이게 장면을 확대 + 굵은 색 테두리 + 아래 왼쪽 주제 상자 + 위 오른쪽 별 시간 + 위 왼쪽 채널 로고.
+얼굴이 크게 보이게 장면을 확대 + 굵은 색 테두리 + 아래 왼쪽 주제 상자 + 위 오른쪽 치키 얼굴 시간 + 위 왼쪽 채널 로고.
 사용법: python3 -I scripts/make_comp_thumb.py   (아래 JOBS를 모두 만든다)
 """
 import math
@@ -11,6 +11,7 @@ R = Path(__file__).resolve().parent.parent
 F = str(R / "remotion/public/fonts/Jua.ttf")
 W, H = 1280, 720
 C = R / "episodes/compilations"
+HEAD_CUT = 0.62  # chiqui_cutout.png 위쪽 이만큼이 머리
 
 # (출력, 장면 그림, 확대 중심 x·y(0~1), 확대 배율, 주제 글자, 시간, 테두리 색, 상자 색, 글자 색)
 JOBS = [
@@ -73,26 +74,31 @@ def make(out, src, center, zoom, label, dur, border, box, txt):
             x += dot
         d.text((x, by0 + 22), t, font=f, fill=txt, stroke_width=4, stroke_fill=(255, 255, 255))
         x += f.getlength(t)
-    # 시간 별 (위 오른쪽)
-    cx, cy = W - 120, 118
+    # 시간 (위 오른쪽): 치키 얼굴 + 턱 아래 이름표 (2026-12-11 사용자: 별 대신 치키 얼굴)
+    head = Image.open(R / "branding/chiqui_cutout.png").convert("RGBA")
+    head = head.crop((0, 0, head.width, round(head.height * HEAD_CUT)))
+    hw = 230
+    head = head.resize((hw, round(head.height * hw / head.width)), Image.LANCZOS)
+    a = head.split()[-1]
+    ring = a.filter(ImageFilter.MaxFilter(15))
+    hx, hy = W - 34 - hw - 8, 28
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).polygon(star(cx + 5, cy + 9, 108, 62), fill=(40, 25, 10, 150))
+    sh.paste(Image.new("RGBA", head.size, (40, 25, 10, 150)), (hx + 5, hy + 9), ring)
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
-    d.polygon(star(cx, cy, 108, 62), fill=(255, 214, 40), outline=(255, 255, 255))
-    d.line(star(cx, cy, 108, 62) + [star(cx, cy, 108, 62)[0]], fill=(255, 255, 255), width=7, joint="curve")
-    fs = ImageFont.truetype(F, 64 if len(dur) <= 2 else 54)
-    d.text((cx - fs.getlength(dur) / 2, cy - 30), dur, font=fs, fill=(230, 80, 30), stroke_width=4, stroke_fill=(255, 255, 255))
-    # 채널 로고 (위 왼쪽): 치키 얼굴 동그라미 + 치키 타운
-    av = Image.open(R / "branding/avatar_1.png").convert("RGBA").resize((104, 104), Image.LANCZOS)
-    m = Image.new("L", av.size, 0)
-    ImageDraw.Draw(m).ellipse((0, 0, 103, 103), fill=255)
-    fl = ImageFont.truetype(F, 46)
+    im.paste(Image.new("RGBA", head.size, (255, 255, 255, 255)), (hx, hy), ring)
+    im.alpha_composite(head, (hx, hy))
+    fs = ImageFont.truetype(F, 56)
+    tw2 = fs.getlength(dur)
+    tx0, ty0 = hx + hw / 2 - tw2 / 2 - 24, hy + head.height - 12
+    shadow(im, (tx0, ty0, tx0 + tw2 + 48, ty0 + 76), 38, off=(4, 6), blur=6, a=120)
+    d.rounded_rectangle((tx0, ty0, tx0 + tw2 + 48, ty0 + 76), radius=38, fill=(255, 255, 255, 255), outline=(255, 140, 40, 255), width=6)
+    d.text((tx0 + 24, ty0 + 8), dur, font=fs, fill=(230, 80, 30))
+    # 채널 로고 (위 왼쪽): 치키 타운 글자 (얼굴은 오른쪽 위에 있으므로 글자만)
+    fl = ImageFont.truetype(F, 50)
     lw = fl.getlength("치키 타운")
-    shadow(im, (40, 36, 40 + 104 + lw + 50, 140), 52, off=(4, 6), blur=6, a=110)
-    d.rounded_rectangle((40, 36, 40 + 104 + lw + 50, 140), radius=52, fill=(255, 255, 255, 240))
-    im.paste(av, (40, 36), m)
-    d.ellipse((40, 36, 144, 140), outline=(255, 140, 40), width=5)
-    d.text((40 + 104 + 20, 62), "치키 타운", font=fl, fill=(255, 120, 30))
+    shadow(im, (40, 36, 40 + lw + 56, 126), 45, off=(4, 6), blur=6, a=110)
+    d.rounded_rectangle((40, 36, 40 + lw + 56, 126), radius=45, fill=(255, 140, 40, 255), outline=(255, 255, 255, 255), width=5)
+    d.text((40 + 28, 52), "치키 타운", font=fl, fill=(255, 255, 255))
     # 굵은 색 테두리
     fr = Image.new("RGBA", im.size, border + (255,))
     hole = Image.new("L", im.size, 255)
