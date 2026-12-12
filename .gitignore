@@ -15,3 +15,4 @@ output/shorts/*.mp4
 output/*_hq_nosubs.srt
 .arena/
 __pycache__/
+output/all20_parts/
