@@ -49,7 +49,7 @@ def star(cx, cy, ro, ri, n=5):
     return pts
 
 
-def make(out, src, center, zoom, label, dur, border, box, txt):
+def make(out, src, center, zoom, label, dur, border, box, txt, top=False):
     im = scene(src, center, zoom)
     d = ImageDraw.Draw(im)
     # 주제 상자 (아래 왼쪽)
@@ -63,6 +63,9 @@ def make(out, src, center, zoom, label, dur, border, box, txt):
     tw = sum(f.getlength(t) for t in parts) + dot * (len(parts) - 1)
     bx0, by1 = 34, H - 34
     bx1, by0 = bx0 + tw + 76, by1 - size - 56
+    if top:  # 키 큰 친구가 아래를 가릴 때: 로고 아래 하늘 쪽에
+        by0 = 150
+        by1 = by0 + size + 56
     shadow(im, (bx0, by0, bx1, by1), 26)
     d.rounded_rectangle((bx0, by0, bx1, by1), radius=26, fill=box + (255,), outline=(255, 255, 255, 255), width=7)
     x = bx0 + 38
