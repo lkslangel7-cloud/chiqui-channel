@@ -25,7 +25,7 @@ def cut(ep):
         f = R / f"episodes/ep{ep}/edit_order.json"
     m = json.load(open(f, encoding="utf-8"))["music"]
     start = round(m[0]["at"] + m[0]["dur"], 1) if m[0]["dur"] > 5 else 3.0  # 오프닝 노래 / 로고 3초 뒤
-    end = [x["at"] for x in m if "ending" in x["file"]][0]  # 엔딩 주제가 앞까지
+    end = round([x["at"] for x in m if "ending" in x["file"]][0] - 0.4, 1)  # 엔딩 주제가 앞까지 (엔딩 춤 영상이 0.4초 먼저 시작해서 그만큼 더 자름)
     return start, end
 
 
