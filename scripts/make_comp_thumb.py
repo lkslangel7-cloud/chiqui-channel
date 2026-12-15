@@ -52,31 +52,32 @@ def star(cx, cy, ro, ri, n=5):
 def make(out, src, center, zoom, label, dur, border, box, txt, top=False):
     im = scene(src, center, zoom)
     d = ImageDraw.Draw(im)
-    # 주제 상자 (아래 왼쪽)
-    size = 116
-    f = ImageFont.truetype(F, size)
-    while f.getlength(label.replace("·", " ")) > 760:
-        size -= 4
+    if label:  # 주제 상자 (아래 왼쪽). label=None이면 글자 없는 판 (2026-12-15 사용자: 썸네일 제목 없애 보기)
+        # 주제 상자 (아래 왼쪽)
+        size = 116
         f = ImageFont.truetype(F, size)
-    parts = label.split("·")
-    dot = round(size * 0.42)  # 가운데 점 자리 (Jua 글꼴에 · 가 없어 직접 그린다)
-    tw = sum(f.getlength(t) for t in parts) + dot * (len(parts) - 1)
-    bx0, by1 = 34, H - 34
-    bx1, by0 = bx0 + tw + 76, by1 - size - 56
-    if top:  # 키 큰 친구가 아래를 가릴 때: 로고 아래 하늘 쪽에
-        by0 = 150
-        by1 = by0 + size + 56
-    shadow(im, (bx0, by0, bx1, by1), 26)
-    d.rounded_rectangle((bx0, by0, bx1, by1), radius=26, fill=box + (255,), outline=(255, 255, 255, 255), width=7)
-    x = bx0 + 38
-    for i, t in enumerate(parts):
-        if i:
-            cx0, cy0, rr = x + dot / 2, by0 + 28 + size * 0.5, size * 0.09
-            d.ellipse((cx0 - rr - 3, cy0 - rr - 3, cx0 + rr + 3, cy0 + rr + 3), fill=(255, 255, 255))
-            d.ellipse((cx0 - rr, cy0 - rr, cx0 + rr, cy0 + rr), fill=txt)
-            x += dot
-        d.text((x, by0 + 22), t, font=f, fill=txt, stroke_width=4, stroke_fill=(255, 255, 255))
-        x += f.getlength(t)
+        while f.getlength(label.replace("·", " ")) > 760:
+            size -= 4
+            f = ImageFont.truetype(F, size)
+        parts = label.split("·")
+        dot = round(size * 0.42)  # 가운데 점 자리 (Jua 글꼴에 · 가 없어 직접 그린다)
+        tw = sum(f.getlength(t) for t in parts) + dot * (len(parts) - 1)
+        bx0, by1 = 34, H - 34
+        bx1, by0 = bx0 + tw + 76, by1 - size - 56
+        if top:  # 키 큰 친구가 아래를 가릴 때: 로고 아래 하늘 쪽에
+            by0 = 150
+            by1 = by0 + size + 56
+        shadow(im, (bx0, by0, bx1, by1), 26)
+        d.rounded_rectangle((bx0, by0, bx1, by1), radius=26, fill=box + (255,), outline=(255, 255, 255, 255), width=7)
+        x = bx0 + 38
+        for i, t in enumerate(parts):
+            if i:
+                cx0, cy0, rr = x + dot / 2, by0 + 28 + size * 0.5, size * 0.09
+                d.ellipse((cx0 - rr - 3, cy0 - rr - 3, cx0 + rr + 3, cy0 + rr + 3), fill=(255, 255, 255))
+                d.ellipse((cx0 - rr, cy0 - rr, cx0 + rr, cy0 + rr), fill=txt)
+                x += dot
+            d.text((x, by0 + 22), t, font=f, fill=txt, stroke_width=4, stroke_fill=(255, 255, 255))
+            x += f.getlength(t)
     # 시간 (위 오른쪽): 치키 얼굴 + 턱 아래 이름표 (2026-12-11 사용자: 별 대신 치키 얼굴)
     head = Image.open(R / "branding/chiqui_cutout.png").convert("RGBA")
     head = head.crop((0, 0, head.width, round(head.height * HEAD_CUT)))
@@ -112,5 +113,9 @@ def make(out, src, center, zoom, label, dur, border, box, txt, top=False):
 
 
 if __name__ == "__main__":
+    import sys
     for j in JOBS:
-        make(*j)
+        if "--notext" in sys.argv:  # 글자(주제 상자) 없는 판 → thumbnail3_
+            make(j[0].replace("thumbnail2_", "thumbnail3_"), j[1], j[2], j[3], None, *j[5:])
+        else:
+            make(*j)
