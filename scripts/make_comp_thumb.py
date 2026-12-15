@@ -113,9 +113,16 @@ def make(out, src, center, zoom, label, dur, border, box, txt, top=False):
 
 
 if __name__ == "__main__":
-    import sys
-    for j in JOBS:
-        if "--notext" in sys.argv:  # 글자(주제 상자) 없는 판 → thumbnail3_
-            make(j[0].replace("thumbnail2_", "thumbnail3_"), j[1], j[2], j[3], None, *j[5:])
+    import sys, glob
+    # 20편 전체 모음집 (A: 14화 생일 파티, 바우는 화면 밖 / B: 1화 공룡알)
+    ALL20 = [
+        ("all20/thumb_A.png", glob.glob(str(R / "episodes/ep14/images/web/S18_*"))[0], (0.95, 0.42), 1.36, "생일 파티", "47분", (255, 140, 40), (255, 226, 60), (40, 140, 60), True),
+        ("all20/thumb_B.png", str(R / "episodes/ep01/images/f62.png"), (0.50, 0.45), 1.22, "숫자·습관·놀이", "47분", (90, 170, 240), (255, 226, 60), (230, 90, 30), False),
+    ]
+    jobs = ALL20 if "--all20" in sys.argv else JOBS
+    for j in jobs:
+        if "--notext" in sys.argv:  # 글자(주제 상자) 없는 판 → thumbnail3_ / thumb_X_notext
+            out = j[0].replace("thumbnail2_", "thumbnail3_").replace(".png", "_notext.png" if j[0].startswith("all20/") else ".png")
+            make(out, j[1], j[2], j[3], None, *j[5:])
         else:
             make(*j)
