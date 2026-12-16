@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>따라 부르기 쉬운 가사 비교</title>
+<meta name="claude:search" content="어린이 동요 가사 두 판을 나란히 비교하는 페이지. 곡마다 지금 가사와 반복을 늘린 새 가사를 두 칸으로 보여 주고, 반복되는 줄은 색으로 칠하며, 반복 비율 막대와 Suno에 넣을 Style·Lyrics 복사 칸이 있다. 주황과 노랑의 밝은 장난감 색.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf2,#1d1712);--ink:light-dark(#2b1d10,#f6ead9);--or:#f07a1a;--ye:light-dark(#ffd23f,#7a5c00);--hit:light-dark(#ffe9a8,#4d3a07);--card:light-dark(#fff,#2a211a);--mute:light-dark(#7a6450,#bba58c);--gr:#3aa35b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Gowun Dodum",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--or);color:#fff;padding:36px 16px 30px}
+.w{max-width:1100px;margin:0 auto;padding:0 16px}
+h1{font:400 clamp(32px,6vw,50px)/1.08 Jua,sans-serif;margin:0 0 12px}
+header p{margin:0 0 6px;max-width:66ch;font-size:17px}
+.big{display:flex;gap:16px;flex-wrap:wrap;margin-top:20px}
+.big div{background:#fff;color:#2b1d10;border-radius:18px;padding:12px 18px}
+.big b{font:400 40px/1 Jua,sans-serif;display:block}.big .up b{color:var(--gr)}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:2px solid var(--ye);z-index:2}
+nav .w{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
+nav a{flex:none;font:400 17px Jua,sans-serif;color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:99px;background:var(--card);min-height:44px;display:flex;align-items:center}
+.rule{background:var(--ye);margin:24px auto;border-radius:20px;padding:16px 20px;color:var(--ink)}
+.rule h2{font:400 24px Jua,sans-serif;margin:0 0 6px}.rule ol{margin:0;padding-left:20px}
+.song{background:var(--card);border-radius:22px;padding:20px;margin:22px auto;box-shadow:0 2px 0 var(--ye)}
+.song h2{font:400 28px/1.15 Jua,sans-serif;margin:0 0 4px}
+.note{color:var(--mute);margin:0 0 12px}
+.bar{display:grid;grid-template-columns:4.5em minmax(0,1fr) 3em;align-items:center;gap:8px;margin:4px 0}
+.bar i{display:block;height:16px;border-radius:9px;background:#c9b8a5}.bar.new i{background:var(--or)}
+.bar b{font:400 18px Jua,sans-serif}.bars small{color:var(--mute);display:block;margin-top:4px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px}
+.col{border-radius:16px;padding:12px 14px;border:2px solid light-dark(#eadccb,#3d3026)}
+.col.n{border-color:var(--or)}
+.col h3{font:400 19px Jua,sans-serif;margin:0 0 6px}
+.col div{padding:1px 6px;border-radius:6px;font-size:17px}
+.col .hit{background:var(--hit)}
+.col .tag{font-size:13px;color:var(--mute);margin-top:10px;background:none}
+details{margin-top:14px}summary{cursor:pointer;font:400 18px Jua,sans-serif;min-height:44px;display:flex;align-items:center}
+pre{white-space:pre-wrap;background:light-dark(#f6efe5,#211a14);padding:10px;border-radius:10px;font-size:14px;overflow-x:auto}
+.lab{margin:8px 0 2px;font-weight:bold}
+button{font:400 16px Jua,sans-serif;background:var(--or);color:#fff;border:0;border-radius:12px;padding:10px 18px;min-height:44px;cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gr);outline-offset:2px}
+footer{color:var(--mute);padding:20px 16px 40px;font-size:14px}
+</style></head><body>
+<header><div class=w>
+<h1>따라 부르기 쉬운 가사, 23~27화 비교</h1>
+<p>23~27화 노래는 아직 Suno로 만들기 전이라 가사만 바꾸면 됩니다(크레딧 0). 영상 장면 순서와 내용은 그대로 두고 모양만 고쳤습니다.</p>
+<p>노란 칠은 한 곡 안에서 두 번 넘게 나오는 줄입니다. 칠한 곳이 많을수록 아이가 따라 하기 쉽습니다.</p>
+<div class=big><div><b>%AO%번</b>지금: 같은 줄을 한 곡에 부르는 횟수(평균 최다)</div><div class=up><b>%AN%번</b>새 가사</div></div>
+</div></header>
+<nav><div class=w>%NAV%</div></nav>
+<div class=w>
+<div class=rule><h2>바꾼 규칙 세 가지</h2><ol>
+<li>후렴은 같은 줄 세 번 + 끝맺음 한 줄. 「쿵쿵 쾅!」과 「치키치키 ○○!」은 시리즈 표시라 그대로.</li>
+<li>후렴을 두 번이 아니라 세 번 부름 (후렴 → 1·2절 → 후렴 → 3·4절 → 후렴).</li>
+<li>네 절 모두 같은 틀, 같은 글자 수. 바뀌는 건 색·친구 이름·숫자 한두 단어뿐. 빠른 곡은 100~108bpm으로 낮춤.</li>
+</ol></div>
+%CARDS%
+</div>
+<footer><div class=w>주의: 곡이 길어지면(후렴 1번 추가, 약 10~15초) 영상 조립 때 노래 구간 컷을 조금 늘리거나 반복해야 합니다. 멜로디가 정말 쉬워지는지는 Suno 결과를 들어 봐야 압니다 — 한 곡 먼저 시험 권장.</div></footer>
+<script>{document.addEventListener('click',async e=>{const b=e.target.closest('button[data-t]');if(!b)return;try{await navigator.clipboard.writeText(document.getElementById(b.dataset.t).textContent);b.textContent='복사됨!'}catch(x){b.textContent='복사 안 됨 — 글을 길게 눌러 복사'}setTimeout(()=>b.textContent=b.dataset.t.startsWith('s')?'Style 복사':'Lyrics 복사',1800)})}</script>
+</body></html>
