@@ -1,0 +1,500 @@
+{
+  "title": "23화 토닥토닥 모래성!",
+  "length": 208.7,
+  "draft": "완성",
+  "video": [
+    {
+      "start": 0,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "오프닝 (1화)"
+    },
+    {
+      "start": 3.5,
+      "file": "../ep01/clips/ep01_v03.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "오프닝 다섯 친구 (1화)"
+    },
+    {
+      "start": 13.5,
+      "file": "../ep01/clips/ep01_v04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "오프닝 점프 (1화)"
+    },
+    {
+      "start": 18.5,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 3.5,
+      "dur": 1.5,
+      "note": "오프닝 마을 (1화)"
+    },
+    {
+      "start": 20,
+      "file": "clips/ep22_s02.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S02"
+    },
+    {
+      "start": 30,
+      "file": "clips/ep22_s03.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S03"
+    },
+    {
+      "start": 35,
+      "file": "clips/ep22_s04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S04"
+    },
+    {
+      "start": 40,
+      "file": "clips/ep22_s05.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S05"
+    },
+    {
+      "start": 45,
+      "file": "clips/ep22_s06.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S06"
+    },
+    {
+      "start": 50,
+      "file": "clips/ep22_s07.mp4",
+      "from": 0,
+      "dur": 4,
+      "note": "S07"
+    },
+    {
+      "start": 54.0,
+      "file": "../ep01/clips/ep01_v05.mp4",
+      "from": 0,
+      "dur": 6.4,
+      "note": "치키 달리기 (1화, 노래 첫 후렴)"
+    },
+    {
+      "start": 60.4,
+      "file": "../ep02/clips/ep02_s08.mp4",
+      "from": 0,
+      "dur": 6.4,
+      "note": "다 같이 출발 (2화, 노래 첫 후렴)"
+    },
+    {
+      "start": 66.8,
+      "file": "clips/ep22_s09.mp4",
+      "from": 0,
+      "dur": 10.4,
+      "note": "S09 (노래 1절)",
+      "speed": 0.96
+    },
+    {
+      "start": 77.2,
+      "file": "clips/ep22_s10.mp4",
+      "from": 0,
+      "dur": 10.2,
+      "note": "S10 (노래 2절)",
+      "speed": 0.98
+    },
+    {
+      "start": 87.4,
+      "file": "clips/ep22_s02.mp4",
+      "from": 1.0,
+      "dur": 9.0,
+      "note": "S02 뒤 (노래 가운데 후렴)"
+    },
+    {
+      "start": 96.4,
+      "file": "clips/ep22_s03.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S03 뒤 (노래 가운데 후렴)"
+    },
+    {
+      "start": 101.4,
+      "file": "clips/ep22_s11.mp4",
+      "from": 0,
+      "dur": 10.3,
+      "note": "S11 (노래 3절)",
+      "speed": 0.97
+    },
+    {
+      "start": 111.7,
+      "file": "clips/ep22_s12.mp4",
+      "from": 0,
+      "dur": 10.0,
+      "note": "S12 (노래 4절)"
+    },
+    {
+      "start": 121.7,
+      "file": "clips/ep22_s04.mp4",
+      "from": 0,
+      "dur": 14.0,
+      "note": "S04 전체 0.72배 (노래 끝 후렴)",
+      "speed": 0.72
+    },
+    {
+      "start": 135.7,
+      "file": "clips/ep22_s13.mp4",
+      "from": 0,
+      "dur": 8,
+      "note": "S13"
+    },
+    {
+      "start": 143.7,
+      "file": "clips/ep22_s14.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S14"
+    },
+    {
+      "start": 148.7,
+      "file": "clips/ep22_s15.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S15"
+    },
+    {
+      "start": 158.7,
+      "file": "clips/ep22_s16.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S16"
+    },
+    {
+      "start": 168.7,
+      "file": "clips/ep22_s17.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S17"
+    },
+    {
+      "start": 178.7,
+      "file": "clips/ep22_s18.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S18"
+    },
+    {
+      "start": 188.7,
+      "file": "../ep04/clips/ep04_s20.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 춤 (4화)"
+    },
+    {
+      "start": 198.7,
+      "file": "../ep05/clips/ep05_s18.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+      "speed": 1.0
+    }
+  ],
+  "lines": [
+    {
+      "at": 21.0,
+      "audio": "audio/ko/01_all.wav",
+      "who": "모두",
+      "text": "바다다!"
+    },
+    {
+      "at": 31.0,
+      "audio": "audio/ko/02_bau.wav",
+      "who": "바우 할아버지",
+      "text": "모래 놀이 하자!"
+    },
+    {
+      "at": 36.0,
+      "audio": "audio/ko/03_all.wav",
+      "who": "모두",
+      "text": "좋아!"
+    },
+    {
+      "at": 41.0,
+      "audio": "audio/ko/04_chiqui.wav",
+      "who": "치키",
+      "text": "토닥토닥!"
+    },
+    {
+      "at": 50.5,
+      "audio": "audio/ko/05_all.wav",
+      "who": "모두",
+      "text": "모래성 완성!"
+    },
+    {
+      "at": 137.0,
+      "audio": "audio/ko/06_all.wav",
+      "who": "모두",
+      "text": "앗! 파도다!"
+    },
+    {
+      "at": 144.0,
+      "audio": "audio/ko/07_narr.wav",
+      "who": "내레이션",
+      "text": "모래성은 어떻게 됐을까?"
+    },
+    {
+      "at": 149.7,
+      "audio": "audio/ko/08_chiqui.wav",
+      "who": "치키",
+      "text": "괜찮아, 다시 하자!"
+    },
+    {
+      "at": 159.7,
+      "audio": "audio/ko/09_bau.wav",
+      "who": "바우 할아버지",
+      "text": "공룡 시대에도 조개가 살았단다!"
+    },
+    {
+      "at": 180.2,
+      "audio": "audio/ko/10_all.wav",
+      "who": "모두",
+      "text": "모래성 최고!"
+    },
+    {
+      "at": 206.3,
+      "audio": "audio/ko/11_chiqui.wav",
+      "who": "치키",
+      "text": "안녕!"
+    }
+  ],
+  "music": [
+    {
+      "file": "../ep01/audio/songs/opening.wav",
+      "at": 0,
+      "from": 0,
+      "dur": 20.36,
+      "volume": 0.9,
+      "fade_out": 0.5,
+      "note": "오프닝 주제가"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 20,
+      "from": 0,
+      "dur": 34.6,
+      "volume": 0.3,
+      "fade_in": 1,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "audio/songs/sandcastle_song.wav",
+      "at": 54.0,
+      "from": 1.5,
+      "dur": 81.7,
+      "volume": 0.9,
+      "fade_out": 1,
+      "note": "노래"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 135.7,
+      "from": 0,
+      "dur": 53.4,
+      "volume": 0.3,
+      "fade_in": 1.5,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "../ep01/audio/songs/ending.wav",
+      "at": 189.1,
+      "from": 0,
+      "dur": 19.56,
+      "volume": 0.9,
+      "note": "엔딩 주제가"
+    }
+  ],
+  "captions": [
+    {
+      "at": 0,
+      "end": 3.6,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 3.6,
+      "end": 6.0,
+      "text": "뿔이 셋 치키 (치키!)"
+    },
+    {
+      "at": 6.0,
+      "end": 8.3,
+      "text": "크앙 크앙 로로 (로로!)"
+    },
+    {
+      "at": 8.3,
+      "end": 10.8,
+      "text": "목이 쭈욱 토롱 (토롱!)"
+    },
+    {
+      "at": 10.8,
+      "end": 13.2,
+      "text": "하늘 슝슝 피오 (피오!)"
+    },
+    {
+      "at": 13.2,
+      "end": 15.3,
+      "text": "안경 쓴 바우 할아버지 (허허!)"
+    },
+    {
+      "at": 15.3,
+      "end": 17.9,
+      "text": "공룡 마을 친구들"
+    },
+    {
+      "at": 17.9,
+      "end": 20.3,
+      "text": "치키치키 출발!"
+    },
+    {
+      "at": 54.6,
+      "end": 57.7,
+      "text": "쿵쿵 쾅! 토닥토닥"
+    },
+    {
+      "at": 57.7,
+      "end": 61.0,
+      "text": "쿵쿵 쾅! 토닥토닥"
+    },
+    {
+      "at": 61.0,
+      "end": 64.3,
+      "text": "쿵쿵 쾅! 토닥토닥"
+    },
+    {
+      "at": 64.3,
+      "end": 67.1,
+      "text": "치키치키 모래성!"
+    },
+    {
+      "at": 67.1,
+      "end": 70.1,
+      "text": "노란 조개 콕콕"
+    },
+    {
+      "at": 70.1,
+      "end": 72.9,
+      "text": "로로가 콕콕 (크앙!)"
+    },
+    {
+      "at": 72.9,
+      "end": 76.9,
+      "text": "창문 한 개 (한 개!)"
+    },
+    {
+      "at": 77.5,
+      "end": 80.3,
+      "text": "초록 조개 콕콕"
+    },
+    {
+      "at": 80.3,
+      "end": 82.8,
+      "text": "토롱이 콕콕 (쭈욱~)"
+    },
+    {
+      "at": 82.8,
+      "end": 87.7,
+      "text": "창문 두 개 (두 개!)"
+    },
+    {
+      "at": 87.7,
+      "end": 91.7,
+      "text": "쿵쿵 쾅! 토닥토닥"
+    },
+    {
+      "at": 91.7,
+      "end": 95.2,
+      "text": "쿵쿵 쾅! 토닥토닥"
+    },
+    {
+      "at": 95.2,
+      "end": 98.7,
+      "text": "쿵쿵 쾅! 토닥토닥"
+    },
+    {
+      "at": 98.7,
+      "end": 101.1,
+      "text": "치키치키 모래성!"
+    },
+    {
+      "at": 101.7,
+      "end": 104.3,
+      "text": "파란 조개 콕콕"
+    },
+    {
+      "at": 104.3,
+      "end": 106.5,
+      "text": "피오가 콕콕 (슝~)"
+    },
+    {
+      "at": 106.5,
+      "end": 111.4,
+      "text": "창문 세 개 (세 개!)"
+    },
+    {
+      "at": 112.0,
+      "end": 114.6,
+      "text": "주황 조개 콕콕"
+    },
+    {
+      "at": 114.6,
+      "end": 117.0,
+      "text": "치키도 콕콕 (치키!)"
+    },
+    {
+      "at": 117.0,
+      "end": 121.4,
+      "text": "창문 네 개 (네 개!)"
+    },
+    {
+      "at": 122.0,
+      "end": 126.0,
+      "text": "쿵쿵 쾅! 토닥토닥"
+    },
+    {
+      "at": 126.0,
+      "end": 129.5,
+      "text": "쿵쿵 쾅! 토닥토닥"
+    },
+    {
+      "at": 129.5,
+      "end": 133.0,
+      "text": "쿵쿵 쾅! 토닥토닥"
+    },
+    {
+      "at": 133.0,
+      "end": 135.4,
+      "text": "치키치키 모래성!"
+    },
+    {
+      "at": 189.1,
+      "end": 192.5,
+      "text": "오늘도 재밌었지? (응!)"
+    },
+    {
+      "at": 192.5,
+      "end": 195.5,
+      "text": "바우 할아버지도 (허허!)"
+    },
+    {
+      "at": 195.5,
+      "end": 200.5,
+      "text": "안녕! 바이바이! 아디오스!"
+    },
+    {
+      "at": 200.5,
+      "end": 204.6,
+      "text": "내일 또 만나요, 크앙!"
+    }
+  ],
+  "sfx_suggestions": []
+}
