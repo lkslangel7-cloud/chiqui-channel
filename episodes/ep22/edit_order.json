@@ -144,7 +144,14 @@
       "start": 135.7,
       "file": "clips/ep22_s13.mp4",
       "from": 0,
-      "dur": 8,
+      "dur": 1.7,
+      "note": "S13 앞 (노래 끝 잔향, 파도가 1초에 들어옴)"
+    },
+    {
+      "start": 137.4,
+      "file": "clips/ep22_s13.mp4",
+      "from": 1.7,
+      "dur": 6.3,
       "note": "S13"
     },
     {
@@ -290,16 +297,16 @@
       "file": "audio/songs/sandcastle_song.wav",
       "at": 54.0,
       "from": 1.5,
-      "dur": 81.7,
+      "dur": 83.4,
       "volume": 0.9,
       "fade_out": 1,
       "note": "노래"
     },
     {
       "file": "../ep01/audio/songs/bgm.wav",
-      "at": 135.7,
+      "at": 137.4,
       "from": 0,
-      "dur": 53.4,
+      "dur": 51.7,
       "volume": 0.3,
       "fade_in": 1.5,
       "fade_out": 1.5,
@@ -472,7 +479,7 @@
     },
     {
       "at": 133.0,
-      "end": 135.4,
+      "end": 137.1,
       "text": "치키치키 모래성!"
     },
     {
