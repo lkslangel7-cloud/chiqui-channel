@@ -1,0 +1,485 @@
+{
+  "title": "25화 동글 네모 세모!",
+  "length": 194.9,
+  "draft": "완성",
+  "video": [
+    {
+      "start": 0,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "오프닝 (1화)"
+    },
+    {
+      "start": 3.5,
+      "file": "../ep01/clips/ep01_v03.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "오프닝 다섯 친구 (1화)"
+    },
+    {
+      "start": 13.5,
+      "file": "../ep01/clips/ep01_v04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "오프닝 점프 (1화)"
+    },
+    {
+      "start": 18.5,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 3.5,
+      "dur": 1.5,
+      "note": "오프닝 마을 (1화)"
+    },
+    {
+      "start": 20,
+      "file": "clips/ep24_s02.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S02"
+    },
+    {
+      "start": 30,
+      "file": "clips/ep24_s03.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S03"
+    },
+    {
+      "start": 35,
+      "file": "clips/ep24_s04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S04"
+    },
+    {
+      "start": 40,
+      "file": "clips/ep24_s05.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S05"
+    },
+    {
+      "start": 45,
+      "file": "clips/ep24_s06.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S06"
+    },
+    {
+      "start": 50,
+      "file": "clips/ep24_s07.mp4",
+      "from": 1.0,
+      "dur": 4,
+      "note": "S07"
+    },
+    {
+      "start": 54.0,
+      "file": "../ep01/clips/ep01_v05.mp4",
+      "from": 0,
+      "dur": 4.6,
+      "note": "치키 달리기 (1화, 노래 첫 후렴)"
+    },
+    {
+      "start": 58.6,
+      "file": "../ep02/clips/ep02_s08.mp4",
+      "from": 0,
+      "dur": 4.6,
+      "note": "다 같이 출발 (2화, 노래 첫 후렴)"
+    },
+    {
+      "start": 63.2,
+      "file": "clips/ep24_s09.mp4",
+      "from": 0,
+      "dur": 9.0,
+      "note": "S09 로로 노란 네모 (노래 1절)"
+    },
+    {
+      "start": 72.2,
+      "file": "clips/ep24_s10.mp4",
+      "from": 0,
+      "dur": 11.4,
+      "note": "S10 토롱 초록 네모 0.88배 (노래 2절)",
+      "speed": 0.88
+    },
+    {
+      "start": 83.6,
+      "file": "clips/ep24_s11.mp4",
+      "from": 0,
+      "dur": 10.5,
+      "note": "S11 피오 동그라미 0.96배 (노래 3절)",
+      "speed": 0.96
+    },
+    {
+      "start": 94.1,
+      "file": "clips/ep24_s12.mp4",
+      "from": 0,
+      "dur": 9.8,
+      "note": "S12 지붕 없는 집 (노래 4절)"
+    },
+    {
+      "start": 103.9,
+      "file": "clips/ep24_s04.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S04 뒤 (노래 끝 후렴)"
+    },
+    {
+      "start": 108.9,
+      "file": "clips/ep24_s06.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S06 뒤 (노래 끝 후렴)"
+    },
+    {
+      "start": 113.9,
+      "file": "clips/ep24_s07.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S07 뒤 치키 손 흔들기 (노래 끝 후렴)"
+    },
+    {
+      "start": 118.9,
+      "file": "clips/ep24_s13.mp4",
+      "from": 0,
+      "dur": 2.75,
+      "note": "S13 앞 (노래 끝 반주)"
+    },
+    {
+      "start": 121.65,
+      "file": "clips/ep24_s13.mp4",
+      "from": 2.75,
+      "dur": 7.25,
+      "note": "S13"
+    },
+    {
+      "start": 128.9,
+      "file": "clips/ep24_s14.mp4",
+      "from": 0,
+      "dur": 6,
+      "note": "S14"
+    },
+    {
+      "start": 134.9,
+      "file": "clips/ep24_s15.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S15"
+    },
+    {
+      "start": 144.9,
+      "file": "clips/ep24_s16.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S16"
+    },
+    {
+      "start": 154.9,
+      "file": "clips/ep24_s17.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S17"
+    },
+    {
+      "start": 164.9,
+      "file": "clips/ep24_s18.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S18"
+    },
+    {
+      "start": 174.9,
+      "file": "../ep04/clips/ep04_s20.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 춤 (4화)"
+    },
+    {
+      "start": 184.9,
+      "file": "../ep05/clips/ep05_s18.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+      "speed": 1.0
+    }
+  ],
+  "lines": [
+    {
+      "at": 21.5,
+      "audio": "audio/ko/01_chiqui.wav",
+      "who": "치키",
+      "text": "세모 모자!"
+    },
+    {
+      "at": 31.0,
+      "audio": "audio/ko/02_bau.wav",
+      "who": "바우 할아버지",
+      "text": "블록 놀이 하자!"
+    },
+    {
+      "at": 36.0,
+      "audio": "audio/ko/03_all.wav",
+      "who": "모두",
+      "text": "좋아!"
+    },
+    {
+      "at": 51.0,
+      "audio": "audio/ko/04_chiqui.wav",
+      "who": "치키",
+      "text": "집을 짓자!"
+    },
+    {
+      "at": 121.95,
+      "audio": "audio/ko/05_all.wav",
+      "who": "모두",
+      "text": "어? 세모가 없다!"
+    },
+    {
+      "at": 129.25,
+      "audio": "audio/ko/06_narr.wav",
+      "who": "내레이션",
+      "text": "세모는 어디 있을까?"
+    },
+    {
+      "at": 135.25,
+      "audio": "audio/ko/07_all.wav",
+      "who": "모두",
+      "text": "치키 머리 위에!"
+    },
+    {
+      "at": 137.65,
+      "audio": "audio/ko/08_all.wav",
+      "who": "모두",
+      "text": "하하하!"
+    },
+    {
+      "at": 145.45,
+      "audio": "audio/ko/09_bau.wav",
+      "who": "바우 할아버지",
+      "text": "치키 뿔은 세 개! 하나 둘 셋!"
+    },
+    {
+      "at": 166.15,
+      "audio": "audio/ko/10_all.wav",
+      "who": "모두",
+      "text": "우리 집 완성!"
+    },
+    {
+      "at": 192.5,
+      "audio": "audio/ko/11_chiqui.wav",
+      "who": "치키",
+      "text": "안녕!"
+    }
+  ],
+  "music": [
+    {
+      "file": "../ep01/audio/songs/opening.wav",
+      "at": 0,
+      "from": 0,
+      "dur": 20.36,
+      "volume": 0.9,
+      "fade_out": 0.5,
+      "note": "오프닝 주제가"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 20,
+      "from": 0,
+      "dur": 34.6,
+      "volume": 0.3,
+      "fade_in": 1,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "audio/songs/shapes_song.wav",
+      "at": 54.0,
+      "from": 2.4,
+      "dur": 67.65,
+      "volume": 0.9,
+      "fade_out": 1,
+      "note": "노래"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 121.65,
+      "from": 0,
+      "dur": 53.65,
+      "volume": 0.3,
+      "fade_in": 1.5,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "../ep01/audio/songs/ending.wav",
+      "at": 175.3,
+      "from": 0,
+      "dur": 19.56,
+      "volume": 0.9,
+      "note": "엔딩 주제가"
+    }
+  ],
+  "captions": [
+    {
+      "at": 0,
+      "end": 3.6,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 3.6,
+      "end": 6.0,
+      "text": "뿔이 셋 치키 (치키!)"
+    },
+    {
+      "at": 6.0,
+      "end": 8.3,
+      "text": "크앙 크앙 로로 (로로!)"
+    },
+    {
+      "at": 8.3,
+      "end": 10.8,
+      "text": "목이 쭈욱 토롱 (토롱!)"
+    },
+    {
+      "at": 10.8,
+      "end": 13.2,
+      "text": "하늘 슝슝 피오 (피오!)"
+    },
+    {
+      "at": 13.2,
+      "end": 15.3,
+      "text": "안경 쓴 바우 할아버지 (허허!)"
+    },
+    {
+      "at": 15.3,
+      "end": 17.9,
+      "text": "공룡 마을 친구들"
+    },
+    {
+      "at": 17.9,
+      "end": 20.3,
+      "text": "치키치키 출발!"
+    },
+    {
+      "at": 55.0,
+      "end": 56.4,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 56.4,
+      "end": 58.6,
+      "text": "동글 네모 세모 (모양!)"
+    },
+    {
+      "at": 58.6,
+      "end": 61.4,
+      "text": "모양 블록 쌓아요"
+    },
+    {
+      "at": 61.4,
+      "end": 63.4,
+      "text": "치키치키 뚝딱!"
+    },
+    {
+      "at": 63.4,
+      "end": 65.9,
+      "text": "네모 네모 벽"
+    },
+    {
+      "at": 65.9,
+      "end": 68.5,
+      "text": "크앙! 로로가 쿵"
+    },
+    {
+      "at": 68.5,
+      "end": 71.9,
+      "text": "노란 네모 (네모!)"
+    },
+    {
+      "at": 72.4,
+      "end": 76.0,
+      "text": "길쭉 네모 문"
+    },
+    {
+      "at": 76.0,
+      "end": 78.5,
+      "text": "쭈욱~ 토롱이 쏙"
+    },
+    {
+      "at": 78.5,
+      "end": 83.3,
+      "text": "초록 네모 (네모!)"
+    },
+    {
+      "at": 83.8,
+      "end": 86.4,
+      "text": "동글동글 창문"
+    },
+    {
+      "at": 86.4,
+      "end": 88.6,
+      "text": "슝~ 피오가 콕"
+    },
+    {
+      "at": 88.6,
+      "end": 93.8,
+      "text": "하늘색 동그라미 (동그라미!)"
+    },
+    {
+      "at": 94.3,
+      "end": 96.5,
+      "text": "뾰족 세모 지붕"
+    },
+    {
+      "at": 96.5,
+      "end": 99.5,
+      "text": "어디 있을까? (어디 있지?)"
+    },
+    {
+      "at": 99.5,
+      "end": 103.6,
+      "text": "세모 세모 (세모!)"
+    },
+    {
+      "at": 104.1,
+      "end": 107.0,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 107.0,
+      "end": 109.1,
+      "text": "동글 네모 세모 (모양!)"
+    },
+    {
+      "at": 109.1,
+      "end": 112.0,
+      "text": "모양 블록 쌓아요"
+    },
+    {
+      "at": 112.0,
+      "end": 121.4,
+      "text": "치키치키 뚝딱!"
+    },
+    {
+      "at": 175.3,
+      "end": 178.7,
+      "text": "오늘도 재밌었지? (응!)"
+    },
+    {
+      "at": 178.7,
+      "end": 181.7,
+      "text": "바우 할아버지도 (허허!)"
+    },
+    {
+      "at": 181.7,
+      "end": 186.7,
+      "text": "안녕! 바이바이! 아디오스!"
+    },
+    {
+      "at": 186.7,
+      "end": 190.8,
+      "text": "내일 또 만나요, 크앙!"
+    }
+  ],
+  "sfx_suggestions": []
+}
