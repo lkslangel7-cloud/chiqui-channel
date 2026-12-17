@@ -119,44 +119,32 @@
     },
     {
       "start": 103.9,
-      "file": "clips/ep24_s04.mp4",
-      "from": 5.0,
-      "dur": 5.0,
-      "note": "S04 뒤 (노래 끝 후렴)"
+      "file": "clips/ep24_s12.mp4",
+      "from": 0,
+      "dur": 9.8,
+      "note": "S12 거꾸로 (노래 끝 후렴, 4절 끝 프레임에서 이어짐)",
+      "reverse": true
     },
     {
-      "start": 108.9,
-      "file": "clips/ep24_s06.mp4",
-      "from": 5.0,
-      "dur": 5.0,
-      "note": "S06 뒤 (노래 끝 후렴)"
-    },
-    {
-      "start": 113.9,
-      "file": "clips/ep24_s07.mp4",
-      "from": 5.0,
-      "dur": 5.0,
-      "note": "S07 뒤 치키 손 흔들기 (노래 끝 후렴)"
-    },
-    {
-      "start": 118.9,
+      "start": 113.7,
       "file": "clips/ep24_s13.mp4",
       "from": 0,
-      "dur": 2.75,
-      "note": "S13 앞 (노래 끝 반주)"
+      "dur": 7.95,
+      "note": "S13 앞 0.8배 (노래 끝 후렴·반주)",
+      "speed": 0.8
     },
     {
       "start": 121.65,
       "file": "clips/ep24_s13.mp4",
-      "from": 2.75,
-      "dur": 7.25,
+      "from": 6.36,
+      "dur": 3.68,
       "note": "S13"
     },
     {
-      "start": 128.9,
+      "start": 125.33,
       "file": "clips/ep24_s14.mp4",
       "from": 0,
-      "dur": 6,
+      "dur": 9.57,
       "note": "S14"
     },
     {
@@ -259,6 +247,12 @@
       "text": "치키 뿔은 세 개! 하나 둘 셋!"
     },
     {
+      "at": 158.25,
+      "audio": "audio/ko/12_chiqui.wav",
+      "who": "치키",
+      "text": "지붕 쏙!"
+    },
+    {
       "at": 166.15,
       "audio": "audio/ko/10_all.wav",
       "who": "모두",
@@ -266,7 +260,7 @@
     },
     {
       "at": 192.5,
-      "audio": "audio/ko/11_chiqui.wav",
+      "audio": "audio/ko/12_chiqui.wav",
       "who": "치키",
       "text": "안녕!"
     }
