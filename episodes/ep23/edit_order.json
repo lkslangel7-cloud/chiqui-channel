@@ -104,9 +104,9 @@
     {
       "start": 82.2,
       "file": "clips/ep23_s11.mp4",
-      "from": 0,
+      "from": 1.0,
       "dur": 6.5,
-      "note": "S11 (노래 3절)"
+      "note": "S11 1초부터 (노래 3절, 0~1초 빈 풀밭)"
     },
     {
       "start": 88.7,
@@ -141,14 +141,14 @@
       "start": 114.4,
       "file": "clips/ep23_s14.mp4",
       "from": 0,
-      "dur": 5,
+      "dur": 6,
       "note": "S14"
     },
     {
-      "start": 119.4,
+      "start": 120.4,
       "file": "clips/ep23_s15.mp4",
-      "from": 0,
-      "dur": 10,
+      "from": 1.0,
+      "dur": 9,
       "note": "S15"
     },
     {
@@ -214,13 +214,13 @@
       "text": "친구들은 어떻게 할까?"
     },
     {
-      "at": 118.4,
+      "at": 118.7,
       "audio": "audio/ko/06_roro.wav",
       "who": "로로",
       "text": "같이 가자!"
     },
     {
-      "at": 120.4,
+      "at": 120.9,
       "audio": "audio/ko/07_all.wav",
       "who": "모두",
       "text": "하나 둘, 하나 둘!"
