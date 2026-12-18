@@ -1,0 +1,490 @@
+{
+  "title": "26화 좋은 아침!",
+  "length": 191.4,
+  "draft": "완성",
+  "video": [
+    {
+      "start": 0,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "오프닝 (1화)"
+    },
+    {
+      "start": 3.5,
+      "file": "../ep01/clips/ep01_v03.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "오프닝 다섯 친구 (1화)"
+    },
+    {
+      "start": 13.5,
+      "file": "../ep01/clips/ep01_v04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "오프닝 점프 (1화)"
+    },
+    {
+      "start": 18.5,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 3.5,
+      "dur": 1.5,
+      "note": "오프닝 마을 (1화)"
+    },
+    {
+      "start": 20,
+      "file": "clips/ep26_s02.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S02"
+    },
+    {
+      "start": 30,
+      "file": "clips/ep26_s03.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S03"
+    },
+    {
+      "start": 35,
+      "file": "clips/ep26_s04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S04"
+    },
+    {
+      "start": 40,
+      "file": "clips/ep26_s05.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S05"
+    },
+    {
+      "start": 45,
+      "file": "clips/ep26_s06.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S06"
+    },
+    {
+      "start": 50,
+      "file": "clips/ep26_s07.mp4",
+      "from": 0,
+      "dur": 4,
+      "note": "S07"
+    },
+    {
+      "start": 54.0,
+      "file": "../ep01/clips/ep01_v05.mp4",
+      "from": 0,
+      "dur": 7.0,
+      "note": "치키 달리기 (1화, 노래 첫 후렴)"
+    },
+    {
+      "start": 61.0,
+      "file": "../ep02/clips/ep02_s08.mp4",
+      "from": 0,
+      "dur": 7.1,
+      "note": "다 같이 출발 (2화, 노래 첫 후렴)"
+    },
+    {
+      "start": 68.1,
+      "file": "clips/ep26_s02.mp4",
+      "from": 5.0,
+      "dur": 4.0,
+      "note": "S02 뒤 해 뜸 (노래 1절 '해님이 방긋')"
+    },
+    {
+      "start": 72.1,
+      "file": "clips/ep26_s09.mp4",
+      "from": 0,
+      "dur": 10.0,
+      "note": "S09 로로 기지개 (노래 1절)"
+    },
+    {
+      "start": 82.1,
+      "file": "clips/ep26_s10.mp4",
+      "from": 0,
+      "dur": 9.0,
+      "note": "S10 토롱 세수 (노래 2절)"
+    },
+    {
+      "start": 91.1,
+      "file": "clips/ep26_s11.mp4",
+      "from": 1.0,
+      "dur": 7.7,
+      "note": "S11 피오 볏 빗기 (노래 3절)"
+    },
+    {
+      "start": 98.8,
+      "file": "clips/ep26_s06.mp4",
+      "from": 7.0,
+      "dur": 2.0,
+      "note": "S06 뒤 쿨쿨 (노래 4절 '치키는 아직 쿨쿨')"
+    },
+    {
+      "start": 100.8,
+      "file": "clips/ep26_s12.mp4",
+      "from": 0,
+      "dur": 7.0,
+      "note": "S12 눈을 번쩍 (노래 4절)"
+    },
+    {
+      "start": 107.8,
+      "file": "clips/ep26_s12.mp4",
+      "from": 7.0,
+      "dur": 3.0,
+      "note": "S12 뒤 (노래 끝 후렴)"
+    },
+    {
+      "start": 110.8,
+      "file": "clips/ep26_s04.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S04 뒤 셋이 좋은 아침 (노래 끝 후렴)"
+    },
+    {
+      "start": 115.8,
+      "file": "clips/ep26_s03.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S03 뒤 로로 손 흔들기 (노래 끝 후렴)"
+    },
+    {
+      "start": 120.8,
+      "file": "clips/ep26_s07.mp4",
+      "from": 5.0,
+      "dur": 2.6,
+      "note": "S07 뒤 (노래 끝 후렴·잔향)"
+    },
+    {
+      "start": 123.4,
+      "file": "clips/ep26_s13.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S13"
+    },
+    {
+      "start": 133.4,
+      "file": "clips/ep26_s14.mp4",
+      "from": 0,
+      "dur": 8,
+      "note": "S14"
+    },
+    {
+      "start": 141.4,
+      "file": "clips/ep26_s15.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S15"
+    },
+    {
+      "start": 151.4,
+      "file": "clips/ep26_s16.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S16"
+    },
+    {
+      "start": 161.4,
+      "file": "clips/ep26_s17.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S17"
+    },
+    {
+      "start": 171.4,
+      "file": "../ep04/clips/ep04_s20.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 춤 (4화)"
+    },
+    {
+      "start": 181.4,
+      "file": "../ep05/clips/ep05_s18.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+      "speed": 1.0
+    }
+  ],
+  "lines": [
+    {
+      "at": 24.5,
+      "audio": "audio/ko/01_narr.wav",
+      "who": "내레이션",
+      "text": "해님이 떴어요."
+    },
+    {
+      "at": 31.0,
+      "audio": "audio/ko/02_roro.wav",
+      "who": "로로",
+      "text": "좋은 아침!"
+    },
+    {
+      "at": 36.0,
+      "audio": "audio/ko/03_all.wav",
+      "who": "모두",
+      "text": "좋은 아침!"
+    },
+    {
+      "at": 40.5,
+      "audio": "audio/ko/04_narr.wav",
+      "who": "내레이션",
+      "text": "치키는 어디 있을까?"
+    },
+    {
+      "at": 50.3,
+      "audio": "audio/ko/05_all.wav",
+      "who": "모두",
+      "text": "치키야, 일어나!"
+    },
+    {
+      "at": 125.9,
+      "audio": "audio/ko/06_chiqui.wav",
+      "who": "치키",
+      "text": "하암~ 좋은 아침!"
+    },
+    {
+      "at": 134.2,
+      "audio": "audio/ko/07_chiqui.wav",
+      "who": "치키",
+      "text": "세수 어푸어푸!"
+    },
+    {
+      "at": 142.4,
+      "audio": "audio/ko/08_all.wav",
+      "who": "모두",
+      "text": "잘 먹겠습니다!"
+    },
+    {
+      "at": 152.2,
+      "audio": "audio/ko/09_bau.wav",
+      "who": "바우 할아버지",
+      "text": "공룡도 해님이 뜨면 일어났단다!"
+    },
+    {
+      "at": 162.9,
+      "audio": "audio/ko/10_all.wav",
+      "who": "모두",
+      "text": "오늘도 신나게!"
+    },
+    {
+      "at": 189.0,
+      "audio": "audio/ko/11_chiqui.wav",
+      "who": "치키",
+      "text": "안녕!"
+    }
+  ],
+  "music": [
+    {
+      "file": "../ep01/audio/songs/opening.wav",
+      "at": 0,
+      "from": 0,
+      "dur": 20.36,
+      "volume": 0.9,
+      "fade_out": 0.5,
+      "note": "오프닝 주제가"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 20,
+      "from": 0,
+      "dur": 34.6,
+      "volume": 0.3,
+      "fade_in": 1,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "audio/songs/morning_song.wav",
+      "at": 54.0,
+      "from": 7.7,
+      "dur": 69.4,
+      "volume": 0.9,
+      "fade_out": 1,
+      "note": "노래"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 123.4,
+      "from": 0,
+      "dur": 48.4,
+      "volume": 0.3,
+      "fade_in": 1.5,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "../ep01/audio/songs/ending.wav",
+      "at": 171.8,
+      "from": 0,
+      "dur": 19.56,
+      "volume": 0.9,
+      "note": "엔딩 주제가"
+    }
+  ],
+  "captions": [
+    {
+      "at": 0,
+      "end": 3.6,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 3.6,
+      "end": 6.0,
+      "text": "뿔이 셋 치키 (치키!)"
+    },
+    {
+      "at": 6.0,
+      "end": 8.3,
+      "text": "크앙 크앙 로로 (로로!)"
+    },
+    {
+      "at": 8.3,
+      "end": 10.8,
+      "text": "목이 쭈욱 토롱 (토롱!)"
+    },
+    {
+      "at": 10.8,
+      "end": 13.2,
+      "text": "하늘 슝슝 피오 (피오!)"
+    },
+    {
+      "at": 13.2,
+      "end": 15.3,
+      "text": "안경 쓴 바우 할아버지 (허허!)"
+    },
+    {
+      "at": 15.3,
+      "end": 17.9,
+      "text": "공룡 마을 친구들"
+    },
+    {
+      "at": 17.9,
+      "end": 20.3,
+      "text": "치키치키 출발!"
+    },
+    {
+      "at": 55.0,
+      "end": 57.1,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 57.1,
+      "end": 59.1,
+      "text": "좋은 아침! (좋은 아침!)"
+    },
+    {
+      "at": 59.1,
+      "end": 63.4,
+      "text": "해님 보고 일어나요"
+    },
+    {
+      "at": 63.4,
+      "end": 68.3,
+      "text": "치키치키 일어나!"
+    },
+    {
+      "at": 68.3,
+      "end": 71.9,
+      "text": "해님이 방긋 떴어요"
+    },
+    {
+      "at": 71.9,
+      "end": 77.6,
+      "text": "크앙! 로로가 기지개"
+    },
+    {
+      "at": 77.6,
+      "end": 81.8,
+      "text": "쭉쭉 쭈욱 (쭈욱!)"
+    },
+    {
+      "at": 82.3,
+      "end": 85.1,
+      "text": "찬물로 어푸어푸"
+    },
+    {
+      "at": 85.1,
+      "end": 88.8,
+      "text": "쭈욱~ 토롱이 세수"
+    },
+    {
+      "at": 88.8,
+      "end": 90.8,
+      "text": "반짝반짝 (반짝!)"
+    },
+    {
+      "at": 91.3,
+      "end": 93.6,
+      "text": "볏을 슥슥 빗어요"
+    },
+    {
+      "at": 93.6,
+      "end": 96.5,
+      "text": "슝~ 피오가 슥슥"
+    },
+    {
+      "at": 96.5,
+      "end": 98.5,
+      "text": "단정하게 (슥슥!)"
+    },
+    {
+      "at": 99.1,
+      "end": 102.1,
+      "text": "치키는 아직 쿨쿨"
+    },
+    {
+      "at": 102.1,
+      "end": 105.1,
+      "text": "다 같이 불러요 (치키야!)"
+    },
+    {
+      "at": 105.1,
+      "end": 107.5,
+      "text": "눈을 번쩍 (번쩍!)"
+    },
+    {
+      "at": 108.1,
+      "end": 110.4,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 110.4,
+      "end": 112.9,
+      "text": "좋은 아침! (좋은 아침!)"
+    },
+    {
+      "at": 112.9,
+      "end": 116.6,
+      "text": "해님 보고 일어나요"
+    },
+    {
+      "at": 116.6,
+      "end": 123.1,
+      "text": "치키치키 일어나!"
+    },
+    {
+      "at": 171.8,
+      "end": 175.2,
+      "text": "오늘도 재밌었지? (응!)"
+    },
+    {
+      "at": 175.2,
+      "end": 178.2,
+      "text": "바우 할아버지도 (허허!)"
+    },
+    {
+      "at": 178.2,
+      "end": 183.2,
+      "text": "안녕! 바이바이! 아디오스!"
+    },
+    {
+      "at": 183.2,
+      "end": 187.3,
+      "text": "내일 또 만나요, 크앙!"
+    }
+  ],
+  "sfx_suggestions": []
+}
