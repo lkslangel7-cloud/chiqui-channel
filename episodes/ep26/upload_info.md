@@ -1,6 +1,6 @@
 # 26화 업로드 정보 (치키 타운)
 
-파일(화면 자막 없음): `output/ep26_ko_v1_hq_nosubs.mp4` + 한국어 자막 `output/ep26_ko_v1_hq_nosubs.srt` (2:54, 2560×1440 고화질, 3초 치키 윙크 로고로 시작)
+파일(화면 자막 없음): `output/ep26_ko_v2_hq_nosubs.mp4` + 한국어 자막 `output/ep26_ko_v2_hq_nosubs.srt` (2:54, 2560×1440 고화질, 3초 치키 윙크 로고로 시작)
 
 ## 제목
 

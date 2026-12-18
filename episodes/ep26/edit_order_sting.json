@@ -1,6 +1,6 @@
 {
  "title": "26화 좋은 아침! (짧은 인트로)",
- "length": 174.4,
+ "length": 174.6,
  "draft": "완성",
  "video": [
   {
@@ -54,17 +54,24 @@
   },
   {
    "start": 37.0,
-   "file": "../ep01/clips/ep01_v05.mp4",
-   "from": 0,
-   "dur": 7.0,
-   "note": "치키 달리기 (1화, 노래 첫 후렴)"
+   "file": "clips/ep26_s05.mp4",
+   "from": 5.0,
+   "dur": 5.0,
+   "note": "S05 뒤 셋이 치키 찾기 (노래 첫 후렴)"
   },
   {
-   "start": 44.0,
-   "file": "../ep02/clips/ep02_s08.mp4",
-   "from": 0,
-   "dur": 7.1,
-   "note": "다 같이 출발 (2화, 노래 첫 후렴)"
+   "start": 42.0,
+   "file": "clips/ep26_s07.mp4",
+   "from": 7.8,
+   "dur": 2.2,
+   "note": "S07 끝 치키 집 앞 (노래 첫 후렴)"
+  },
+  {
+   "start": 44.2,
+   "file": "clips/ep26_s06.mp4",
+   "from": 3.0,
+   "dur": 6.9,
+   "note": "S06 쿨쿨 (노래 첫 후렴 '치키치키 일어나', v2: 1화 달리기·2화 출발은 자는 치키가 달려서 뺌)"
   },
   {
    "start": 51.1,
@@ -133,53 +140,53 @@
    "start": 103.8,
    "file": "clips/ep26_s07.mp4",
    "from": 5.0,
-   "dur": 2.6,
+   "dur": 2.8,
    "note": "S07 뒤 (노래 끝 후렴·잔향)"
   },
   {
-   "start": 106.4,
+   "start": 106.6,
    "file": "clips/ep26_s13.mp4",
    "from": 0,
    "dur": 10,
    "note": "S13"
   },
   {
-   "start": 116.4,
+   "start": 116.6,
    "file": "clips/ep26_s14.mp4",
    "from": 0,
    "dur": 8,
    "note": "S14"
   },
   {
-   "start": 124.4,
+   "start": 124.6,
    "file": "clips/ep26_s15.mp4",
    "from": 0,
    "dur": 10,
    "note": "S15"
   },
   {
-   "start": 134.4,
+   "start": 134.6,
    "file": "clips/ep26_s16.mp4",
    "from": 0,
    "dur": 10,
    "note": "S16"
   },
   {
-   "start": 144.4,
+   "start": 144.6,
    "file": "clips/ep26_s17.mp4",
    "from": 0,
    "dur": 10,
    "note": "S17"
   },
   {
-   "start": 154.4,
+   "start": 154.6,
    "file": "../ep04/clips/ep04_s20.mp4",
    "from": 0,
    "dur": 10,
    "note": "엔딩 춤 (4화)"
   },
   {
-   "start": 164.4,
+   "start": 164.6,
    "file": "../ep05/clips/ep05_s18.mp4",
    "from": 0,
    "dur": 10,
@@ -207,10 +214,10 @@
    "text": "좋은 아침!"
   },
   {
-   "at": 23.5,
+   "at": 23.3,
    "audio": "audio/ko/04_narr.wav",
    "who": "내레이션",
-   "text": "치키는 어디 있을까?"
+   "text": "우리 치키는 어디 있을까?"
   },
   {
    "at": 33.3,
@@ -219,37 +226,37 @@
    "text": "치키야, 일어나!"
   },
   {
-   "at": 108.9,
+   "at": 109.1,
    "audio": "audio/ko/06_chiqui.wav",
    "who": "치키",
    "text": "하암~ 좋은 아침!"
   },
   {
-   "at": 117.2,
+   "at": 117.4,
    "audio": "audio/ko/07_chiqui.wav",
    "who": "치키",
    "text": "세수 어푸어푸!"
   },
   {
-   "at": 125.4,
+   "at": 125.6,
    "audio": "audio/ko/08_all.wav",
    "who": "모두",
    "text": "잘 먹겠습니다!"
   },
   {
-   "at": 135.2,
+   "at": 135.4,
    "audio": "audio/ko/09_bau.wav",
    "who": "바우 할아버지",
    "text": "공룡도 해님이 뜨면 일어났단다!"
   },
   {
-   "at": 145.9,
+   "at": 146.1,
    "audio": "audio/ko/10_all.wav",
    "who": "모두",
    "text": "오늘도 신나게!"
   },
   {
-   "at": 172.0,
+   "at": 172.2,
    "audio": "audio/ko/11_chiqui.wav",
    "who": "치키",
    "text": "안녕!"
@@ -279,14 +286,14 @@
    "file": "audio/songs/morning_song.wav",
    "at": 37.0,
    "from": 7.7,
-   "dur": 69.4,
+   "dur": 69.6,
    "volume": 0.9,
    "fade_out": 1,
    "note": "노래"
   },
   {
    "file": "../ep01/audio/songs/bgm.wav",
-   "at": 106.4,
+   "at": 106.6,
    "from": 0,
    "dur": 48.4,
    "volume": 0.3,
@@ -296,7 +303,7 @@
   },
   {
    "file": "../ep01/audio/songs/ending.wav",
-   "at": 154.8,
+   "at": 155.0,
    "from": 0,
    "dur": 19.56,
    "volume": 0.9,
@@ -401,27 +408,27 @@
   },
   {
    "at": 99.6,
-   "end": 106.1,
+   "end": 106.3,
    "text": "치키치키 일어나!"
   },
   {
-   "at": 154.8,
-   "end": 158.2,
+   "at": 155.0,
+   "end": 158.4,
    "text": "오늘도 재밌었지? (응!)"
   },
   {
-   "at": 158.2,
-   "end": 161.2,
+   "at": 158.4,
+   "end": 161.4,
    "text": "바우 할아버지도 (허허!)"
   },
   {
-   "at": 161.2,
-   "end": 166.2,
+   "at": 161.4,
+   "end": 166.4,
    "text": "안녕! 바이바이! 아디오스!"
   },
   {
-   "at": 166.2,
-   "end": 170.3,
+   "at": 166.4,
+   "end": 170.5,
    "text": "내일 또 만나요, 크앙!"
   }
  ],
