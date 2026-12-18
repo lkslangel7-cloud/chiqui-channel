@@ -1,14 +1,14 @@
 """완성 영상 보기 페이지(화마다 탭)를 만든다.
 사용법: python3 prompts/build_video_page.py <출력 폴더>
 - episodes/videos.json 에 "file"이 있는 화만 영상이 들어가고, 없는 화는 '만드는 중' 탭.
-- 미리보기 영상(640px, 약 10MB)과 썸네일을 출력 폴더의 v/, t/ 에 만든다(이미 있으면 건너뜀).
-- 아티팩트 한 번 올릴 때 64MB 제한 → v/ 파일은 5개씩 나눠 올린다.
+- (2026-12-18, 사용자) 미리보기 영상은 넣지 않는다 — 올릴 정보(제목·설명·태그·썸네일)만. 썸네일 원본은 th/ 에 만든다(이미 있으면 건너뜀).
+- 길이는 output 원본이 있으면 ffprobe, 없으면 그 화 upload_info.md의 "(m:ss," 에서 읽는다.
 """
-import html, json, subprocess, sys
+import html, json, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-out = Path(sys.argv[1]); (out / "v").mkdir(parents=True, exist_ok=True); (out / "t").mkdir(exist_ok=True); (out / "th").mkdir(exist_ok=True); out_dir = out
+out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True); (out / "th").mkdir(exist_ok=True); out_dir = out
 eps = json.loads((ROOT / "episodes/videos.json").read_text(encoding="utf-8"))
 
 def dur(p):
@@ -116,16 +116,15 @@ for x in eps:
     tabs.append(f'<a class="tab{" soon" if not done else ""}" href="#ep{ep}" data-ep="ep{ep}" role="tab"><span class="no">{n}화</span></a>')
     if done:
         src = ROOT / f"output/{x['file']}.mp4"
-        v, t = out / f"v/ep{ep}.mp4", out / f"t/ep{ep}.jpg"
-        if not v.exists():
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", "scale=640:-2", "-c:v", "libx264", "-preset", "veryfast",
-                            "-b:v", "400k", "-maxrate", "500k", "-bufsize", "1000k", "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", str(v)], check=True)
-        if not t.exists():
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ROOT / f"episodes/ep{ep}/thumbnail.png"), "-vf", "scale=640:-2", "-q:v", "4", str(t)], check=True)
-        body = (f'<video controls preload="none" playsinline poster="t/ep{ep}.jpg" src="v/ep{ep}.mp4"></video>'
-                f'<dl class="facts"><div><dt>길이</dt><dd>{dur(src if src.exists() else v)}</dd></div><div><dt>주제</dt><dd>{e(x["theme"])}</dd></div>'
+        if src.exists():
+            ln = dur(src)
+        else:
+            ui = ROOT / f"episodes/ep{ep}/upload_info.md"
+            m = re.search(r"\((\d+:\d\d)[,)]", ui.read_text(encoding="utf-8")) if ui.exists() else None
+            ln = m.group(1) if m else "—"
+        body = (f'<dl class="facts"><div><dt>길이</dt><dd>{ln}</dd></div><div><dt>주제</dt><dd>{e(x["theme"])}</dd></div>'
                 f'<div class="wide"><dt>원본 파일</dt><dd><code>output/{e(x["file"])}.mp4</code>{" · 자막 없는 판 <code>output/" + e(x["file"]) + "_nosubs.mp4</code>" if (ROOT / f"output/{x['file']}_nosubs.mp4").exists() else " · 유튜브 자막 파일 <code>output/" + e(x["file"]) + ".srt</code>"}</dd></div></dl>'
-                f'<p class="hint">여기 영상은 미리보기용(작은 화질)이에요. 유튜브에는 원본 파일을 올려요.</p>' + upload(ep))
+                + upload(ep))
     else:
         rows = "".join(f"<li><span>{e(a)}</span><b>{e(b)}</b></li>" for a, b in status(ep))
         body = (f'<div class="wait"><p class="wait-h">아직 만드는 중이에요</p><p>노래·음성까지 받아 완성되면 이 탭에 영상이 들어가요.</p>'
