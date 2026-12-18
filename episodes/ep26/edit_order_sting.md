@@ -39,14 +39,15 @@
 | 시작 | 파일 | 누가 | 대사 |
 | --- | --- | --- | --- |
 | 0:07.5 | `audio/ko/01_narr.wav` | 내레이션 | 해님이 떴어요. |
-| 0:14.0 | `audio/ko/02_roro.wav` | 로로 | 좋은 아침! |
+| 0:14.2 | `audio/ko/02_roro.wav` | 로로 | 좋은 아침! |
 | 0:19.0 | `audio/ko/03_all.wav` | 모두 | 좋은 아침! |
 | 0:23.3 | `audio/ko/04_narr.wav` | 내레이션 | 우리 치키는 어디 있을까? |
-| 0:33.3 | `audio/ko/05_all.wav` | 모두 | 치키야, 일어나! |
-| 1:49.1 | `audio/ko/06_chiqui.wav` | 치키 | 하암~ 좋은 아침! |
+| 0:34.9 | `audio/ko/05_all.wav` | 모두 | 치키야, 일어나! |
+| 1:49.2 | `audio/ko/06a_chiqui.wav` | 치키 | 하암~ |
+| 1:53.4 | `audio/ko/06b_chiqui.wav` | 치키 | 좋은 아침! |
 | 1:57.4 | `audio/ko/07_chiqui.wav` | 치키 | 세수 어푸어푸! |
 | 2:05.6 | `audio/ko/08_all.wav` | 모두 | 잘 먹겠습니다! |
-| 2:15.4 | `audio/ko/09_bau.wav` | 바우 할아버지 | 공룡도 해님이 뜨면 일어났단다! |
+| 2:17.2 | `audio/ko/09_bau.wav` | 바우 할아버지 | 공룡도 해님이 뜨면 일어났단다! |
 | 2:26.1 | `audio/ko/10_all.wav` | 모두 | 오늘도 신나게! |
 | 2:52.2 | `audio/ko/11_chiqui.wav` | 치키 | 안녕! |
 

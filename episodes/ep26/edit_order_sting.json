@@ -202,7 +202,7 @@
    "text": "해님이 떴어요."
   },
   {
-   "at": 14.0,
+   "at": 14.2,
    "audio": "audio/ko/02_roro.wav",
    "who": "로로",
    "text": "좋은 아침!"
@@ -220,16 +220,22 @@
    "text": "우리 치키는 어디 있을까?"
   },
   {
-   "at": 33.3,
+   "at": 34.9,
    "audio": "audio/ko/05_all.wav",
    "who": "모두",
    "text": "치키야, 일어나!"
   },
   {
-   "at": 109.1,
-   "audio": "audio/ko/06_chiqui.wav",
+   "at": 109.2,
+   "audio": "audio/ko/06a_chiqui.wav",
    "who": "치키",
-   "text": "하암~ 좋은 아침!"
+   "text": "하암~"
+  },
+  {
+   "at": 113.4,
+   "audio": "audio/ko/06b_chiqui.wav",
+   "who": "치키",
+   "text": "좋은 아침!"
   },
   {
    "at": 117.4,
@@ -244,7 +250,7 @@
    "text": "잘 먹겠습니다!"
   },
   {
-   "at": 135.4,
+   "at": 137.2,
    "audio": "audio/ko/09_bau.wav",
    "who": "바우 할아버지",
    "text": "공룡도 해님이 뜨면 일어났단다!"
