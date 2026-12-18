@@ -1,0 +1,53 @@
+{
+ "segments": [
+  {
+   "file": "output/ep16_ko_v3_hq_nosubs.mp4",
+   "srt": "output/ep16_ko_v3_hq_nosubs.srt",
+   "from": 0,
+   "to": 3.0,
+   "label": ""
+  },
+  {
+   "file": "output/ep16_ko_v3_hq_nosubs.mp4",
+   "srt": "output/ep16_ko_v3_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 147.5,
+   "label": "16화  목욕하자 뽀글뽀글!"
+  },
+  {
+   "file": "output/ep17_ko_v2_hq_nosubs.mp4",
+   "srt": "output/ep17_ko_v2_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 145.5,
+   "label": "17화  아야! 괜찮아?"
+  },
+  {
+   "file": "output/ep18_ko_v3_hq_nosubs.mp4",
+   "srt": "output/ep18_ko_v3_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 140.0,
+   "label": "18화  내 차례 네 차례!"
+  },
+  {
+   "file": "output/ep20_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep20_ko_v1_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 139.0,
+   "label": "21화  공룡 빵집 놀이!"
+  },
+  {
+   "file": "output/ep21_ko_v3_hq_nosubs.mp4",
+   "srt": "output/ep21_ko_v3_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 147.5,
+   "label": "22화  삐뽀삐뽀 공룡 구조대!"
+  },
+  {
+   "file": "output/ep21_ko_v3_hq_nosubs.mp4",
+   "srt": "output/ep21_ko_v3_hq_nosubs.srt",
+   "from": 147.5,
+   "to": 167.5,
+   "label": ""
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "segments": [
+  {
+   "file": "output/ep19_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep19_ko_v1_hq_nosubs.srt",
+   "from": 0,
+   "to": 3.0,
+   "label": ""
+  },
+  {
+   "file": "output/ep19_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep19_ko_v1_hq_nosubs.srt",
+   "from": 37.0,
+   "to": 100.0,
+   "label": "19화  첫눈이 와요!"
+  },
+  {
+   "file": "output/ep23_ko_v2_hq_nosubs.mp4",
+   "srt": "output/ep23_ko_v2_hq_nosubs.srt",
+   "from": 37.0,
+   "to": 97.4,
+   "label": "24화  공룡 마을 운동회!"
+  },
+  {
+   "file": "output/ep24_ko_v2_hq_nosubs.mp4",
+   "srt": "output/ep24_ko_v2_hq_nosubs.srt",
+   "from": 37.0,
+   "to": 104.65,
+   "label": "25화  동글 네모 세모!"
+  },
+  {
+   "file": "output/ep26_ko_v3_hq_nosubs.mp4",
+   "srt": "output/ep26_ko_v3_hq_nosubs.srt",
+   "from": 37.0,
+   "to": 106.6,
+   "label": "26화  좋은 아침!"
+  },
+  {
+   "file": "output/ep22_ko_v2_hq_nosubs.mp4",
+   "srt": "output/ep22_ko_v2_hq_nosubs.srt",
+   "from": 37.0,
+   "to": 120.4,
+   "label": "23화  토닥토닥 모래성!"
+  },
+  {
+   "file": "output/ep22_ko_v2_hq_nosubs.mp4",
+   "srt": "output/ep22_ko_v2_hq_nosubs.srt",
+   "from": 171.7,
+   "to": 191.7,
+   "label": ""
+  }
+ ]
+}

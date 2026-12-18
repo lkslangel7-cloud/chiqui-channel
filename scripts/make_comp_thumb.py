@@ -1,6 +1,6 @@
 """모음집 썸네일 (2026-12-11, 사용자: 아기상어·뽀로로 모음 썸네일 느낌).
 얼굴이 크게 보이게 장면을 확대 + 굵은 색 테두리 + 아래 왼쪽 주제 상자 + 위 오른쪽 치키 얼굴 시간 + 위 왼쪽 채널 로고.
-사용법: python3 -I scripts/make_comp_thumb.py   (아래 JOBS를 모두 만든다)
+사용법: python3 -I scripts/make_comp_thumb.py [--notext] [--only=16_22]   (아래 JOBS를 모두, 또는 이름이 맞는 것만 만든다)
 """
 import math
 from pathlib import Path
@@ -21,6 +21,10 @@ JOBS = [
     ("thumbnail2_songs_06_10.png", "episodes/ep06/images/web/S16_*", (0.42, 0.45), 1.35, "손 씻기 동요", "6분", (160, 110, 220), (255, 226, 60), (140, 70, 200)),
     ("thumbnail2_story_11_15.png", "episodes/ep11/images/web/S14_*", (0.48, 0.42), 1.40, "골고루 먹기", "12분", (255, 120, 90), (255, 226, 60), (40, 140, 60)),
     ("thumbnail2_songs_11_15.png", "episodes/ep12/images/web/S05_*", (0.47, 0.38), 1.55, "체조·기차 동요", "6분", (40, 170, 200), (255, 226, 60), (230, 90, 30)),
+    ("thumbnail2_story_16_22.png", "episodes/ep16/images/web/S09_*", (0.47, 0.40), 1.40, "목욕·차례 지키기", "12분", (70, 170, 230), (255, 226, 60), (40, 120, 200)),
+    ("thumbnail2_songs_16_22.png", "episodes/ep20/images/web/S14_*", (0.45, 0.50), 1.08, "목욕·빵집 동요", "5분", (255, 140, 40), (255, 226, 60), (230, 90, 30)),
+    ("thumbnail2_story_19_26.png", "episodes/ep19/images/web/S14_*", (0.47, 0.42), 1.30, "첫눈·운동회", "13분", (120, 150, 230), (255, 226, 60), (40, 120, 200)),
+    ("thumbnail2_songs_19_26.png", "episodes/ep22/images/web/S05_*", (0.45, 0.45), 1.35, "모래성·모양 동요", "6분", (40, 180, 200), (255, 226, 60), (230, 90, 30)),
 ]
 
 
@@ -116,10 +120,13 @@ if __name__ == "__main__":
     import sys, glob
     # 20편 전체 모음집 (A: 14화 생일 파티, 바우는 화면 밖 / B: 1화 공룡알)
     ALL20 = [
-        ("all20/thumb_A.png", glob.glob(str(R / "episodes/ep14/images/web/S18_*"))[0], (0.95, 0.42), 1.36, "생일 파티", "47분", (255, 140, 40), (255, 226, 60), (40, 140, 60), True),
+        ("all20/thumb_A.png", (glob.glob(str(R / "episodes/ep14/images/web/S18_*")) or [""])[0], (0.95, 0.42), 1.36, "생일 파티", "47분", (255, 140, 40), (255, 226, 60), (40, 140, 60), True),
         ("all20/thumb_B.png", str(R / "episodes/ep01/images/f62.png"), (0.50, 0.45), 1.22, "숫자·습관·놀이", "47분", (90, 170, 240), (255, 226, 60), (230, 90, 30), False),
     ]
     jobs = ALL20 if "--all20" in sys.argv else JOBS
+    only = [x[7:] for x in sys.argv if x.startswith("--only=")]  # --only=16_22 처럼 이름에 들어간 것만
+    if only:
+        jobs = [j for j in jobs if any(o in j[0] for o in only)]
     for j in jobs:
         if "--notext" in sys.argv:  # 글자(주제 상자) 없는 판 → thumbnail3_ / thumb_X_notext
             out = j[0].replace("thumbnail2_", "thumbnail3_").replace(".png", "_notext.png" if j[0].startswith("all20/") else ".png")
