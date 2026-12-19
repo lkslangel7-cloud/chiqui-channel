@@ -32,7 +32,7 @@ def seg(ep, a, b, label=""):
 
 
 def label(ep):
-    return f'{V[ep]["no"]}화  {V[ep]["short"]}'
+    return V[ep]["short"]  # (12-19 사용자) 모음집 배지는 화 번호 없이 제목만
 
 
 def ending(ep):

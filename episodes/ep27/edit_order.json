@@ -1,0 +1,499 @@
+{
+  "title": "27화 쉬~ 화장실!",
+  "length": 201.4,
+  "draft": "완성",
+  "video": [
+    {
+      "start": 0,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "오프닝 (1화)"
+    },
+    {
+      "start": 3.5,
+      "file": "../ep01/clips/ep01_v03.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "오프닝 다섯 친구 (1화)"
+    },
+    {
+      "start": 13.5,
+      "file": "../ep01/clips/ep01_v04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "오프닝 점프 (1화)"
+    },
+    {
+      "start": 18.5,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 3.5,
+      "dur": 1.5,
+      "note": "오프닝 마을 (1화)"
+    },
+    {
+      "start": 20,
+      "file": "clips/ep27_s02.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S02"
+    },
+    {
+      "start": 30,
+      "file": "clips/ep27_s03.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S03"
+    },
+    {
+      "start": 35,
+      "file": "clips/ep27_s04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S04"
+    },
+    {
+      "start": 40,
+      "file": "clips/ep27_s05.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S05"
+    },
+    {
+      "start": 45,
+      "file": "clips/ep27_s06.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S06"
+    },
+    {
+      "start": 50,
+      "file": "clips/ep27_s07.mp4",
+      "from": 0,
+      "dur": 4,
+      "note": "S07"
+    },
+    {
+      "start": 54.0,
+      "file": "../ep01/clips/ep01_v05.mp4",
+      "from": 0,
+      "dur": 7.2,
+      "note": "치키 달리기 (1화, 노래 첫 후렴)"
+    },
+    {
+      "start": 61.2,
+      "file": "../ep02/clips/ep02_s08.mp4",
+      "from": 0,
+      "dur": 7.2,
+      "note": "다 같이 출발 (2화, 노래 첫 후렴)"
+    },
+    {
+      "start": 68.4,
+      "file": "clips/ep27_s03.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S03 뒤 로로 동동 (노래 1절)"
+    },
+    {
+      "start": 73.4,
+      "file": "clips/ep27_s06.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S06 뒤 로로 화장실 (노래 1절)"
+    },
+    {
+      "start": 78.4,
+      "file": "clips/ep27_s07.mp4",
+      "from": 4.0,
+      "dur": 5.5,
+      "note": "S07 뒤 로로 손 싹싹 (노래 1절)"
+    },
+    {
+      "start": 83.9,
+      "file": "clips/ep27_s09.mp4",
+      "from": 0,
+      "dur": 9.5,
+      "note": "S09 토롱 동동 (노래 2절)"
+    },
+    {
+      "start": 93.4,
+      "file": "clips/ep27_s10.mp4",
+      "from": 0.6,
+      "dur": 9.4,
+      "note": "S10 피오 다녀왔어요 (노래 3절)"
+    },
+    {
+      "start": 102.8,
+      "file": "clips/ep27_s11.mp4",
+      "from": 0,
+      "dur": 7.2,
+      "note": "S11 치키 놀다가 (노래 4절)"
+    },
+    {
+      "start": 110.0,
+      "file": "clips/ep27_s12.mp4",
+      "from": 0,
+      "dur": 5.0,
+      "note": "S12 치키 동동 (노래 4절)"
+    },
+    {
+      "start": 115.0,
+      "file": "clips/ep27_s02.mp4",
+      "from": 3.6,
+      "dur": 6.4,
+      "note": "S02 뒤 친구들 (노래 끝 후렴)"
+    },
+    {
+      "start": 121.4,
+      "file": "clips/ep27_s04.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S04 뒤 (노래 끝 후렴)"
+    },
+    {
+      "start": 126.4,
+      "file": "clips/ep27_s05.mp4",
+      "from": 5.0,
+      "dur": 6.0,
+      "note": "S05 뒤 화장실 문 0.83배 (노래 끝 후렴 '치키치키 화장실'·잔향)",
+      "speed": 0.83
+    },
+    {
+      "start": 132.4,
+      "file": "clips/ep27_s12.mp4",
+      "from": 5.0,
+      "dur": 5,
+      "note": "S12"
+    },
+    {
+      "start": 137.4,
+      "file": "clips/ep27_s13.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S13"
+    },
+    {
+      "start": 147.4,
+      "file": "clips/ep27_s14.mp4",
+      "from": 0,
+      "dur": 9,
+      "note": "S14"
+    },
+    {
+      "start": 156.4,
+      "file": "clips/ep27_s15.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S15"
+    },
+    {
+      "start": 166.4,
+      "file": "clips/ep27_s16.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S16"
+    },
+    {
+      "start": 176.4,
+      "file": "clips/ep27_s17.mp4",
+      "from": 0,
+      "dur": 2,
+      "note": "S17"
+    },
+    {
+      "start": 178.4,
+      "file": "clips/ep27_s17.mp4",
+      "from": 7.0,
+      "dur": 3,
+      "note": "S17"
+    },
+    {
+      "start": 181.4,
+      "file": "../ep04/clips/ep04_s20.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 춤 (4화)"
+    },
+    {
+      "start": 191.4,
+      "file": "../ep05/clips/ep05_s18.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+      "speed": 1.0
+    }
+  ],
+  "lines": [
+    {
+      "at": 27.0,
+      "audio": "audio/ko/01_all.wav",
+      "who": "모두",
+      "text": "신나게 놀자!"
+    },
+    {
+      "at": 30.1,
+      "audio": "audio/ko/02_roro.wav",
+      "who": "로로",
+      "text": "쉬 마려워요!"
+    },
+    {
+      "at": 35.2,
+      "audio": "audio/ko/03_bau.wav",
+      "who": "바우 할아버지",
+      "text": "얼른 다녀오렴!"
+    },
+    {
+      "at": 47.0,
+      "audio": "audio/ko/04_narr.wav",
+      "who": "내레이션",
+      "text": "다녀와서는?"
+    },
+    {
+      "at": 50.6,
+      "audio": "audio/ko/05_all.wav",
+      "who": "모두",
+      "text": "손 씻기!"
+    },
+    {
+      "at": 132.8,
+      "audio": "audio/ko/06_narr.wav",
+      "who": "내레이션",
+      "text": "치키는 왜 동동거릴까?"
+    },
+    {
+      "at": 141.8,
+      "audio": "audio/ko/07_all.wav",
+      "who": "모두",
+      "text": "치키야, 화장실!"
+    },
+    {
+      "at": 164.3,
+      "audio": "audio/ko/08_chiqui.wav",
+      "who": "치키",
+      "text": "다녀왔어요!"
+    },
+    {
+      "at": 172.7,
+      "audio": "audio/ko/09_bau.wav",
+      "who": "바우 할아버지",
+      "text": "공룡도 날마다 응가를 했단다!"
+    },
+    {
+      "at": 199.0,
+      "audio": "audio/ko/10_chiqui.wav",
+      "who": "치키",
+      "text": "안녕!"
+    }
+  ],
+  "music": [
+    {
+      "file": "../ep01/audio/songs/opening.wav",
+      "at": 0,
+      "from": 0,
+      "dur": 20.36,
+      "volume": 0.9,
+      "fade_out": 0.5,
+      "note": "오프닝 주제가"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 20,
+      "from": 0,
+      "dur": 34.6,
+      "volume": 0.3,
+      "fade_in": 1,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "audio/songs/potty_song.wav",
+      "at": 54.0,
+      "from": 4.5,
+      "dur": 78.4,
+      "volume": 0.9,
+      "fade_out": 1,
+      "note": "노래"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 132.4,
+      "from": 0,
+      "dur": 49.4,
+      "volume": 0.3,
+      "fade_in": 1.5,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "../ep01/audio/songs/ending.wav",
+      "at": 181.8,
+      "from": 0,
+      "dur": 19.56,
+      "volume": 0.9,
+      "note": "엔딩 주제가"
+    }
+  ],
+  "captions": [
+    {
+      "at": 0,
+      "end": 3.6,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 3.6,
+      "end": 6.0,
+      "text": "뿔이 셋 치키 (치키!)"
+    },
+    {
+      "at": 6.0,
+      "end": 8.3,
+      "text": "크앙 크앙 로로 (로로!)"
+    },
+    {
+      "at": 8.3,
+      "end": 10.8,
+      "text": "목이 쭈욱 토롱 (토롱!)"
+    },
+    {
+      "at": 10.8,
+      "end": 13.2,
+      "text": "하늘 슝슝 피오 (피오!)"
+    },
+    {
+      "at": 13.2,
+      "end": 15.3,
+      "text": "안경 쓴 바우 할아버지 (허허!)"
+    },
+    {
+      "at": 15.3,
+      "end": 17.9,
+      "text": "공룡 마을 친구들"
+    },
+    {
+      "at": 17.9,
+      "end": 20.3,
+      "text": "치키치키 출발!"
+    },
+    {
+      "at": 54.6,
+      "end": 58.3,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 58.3,
+      "end": 61.4,
+      "text": "쉬 마려워요! (쉬~!)"
+    },
+    {
+      "at": 61.4,
+      "end": 65.4,
+      "text": "참지 말고 말해요"
+    },
+    {
+      "at": 65.4,
+      "end": 68.7,
+      "text": "치키치키 화장실!"
+    },
+    {
+      "at": 68.7,
+      "end": 73.0,
+      "text": "쉬가 마려워 동동"
+    },
+    {
+      "at": 73.0,
+      "end": 78.4,
+      "text": "크앙! 로로가 말해요"
+    },
+    {
+      "at": 78.4,
+      "end": 83.6,
+      "text": "화장실 갈래요 (갈래요!)"
+    },
+    {
+      "at": 84.2,
+      "end": 87.8,
+      "text": "쭈욱~ 토롱도 동동"
+    },
+    {
+      "at": 87.8,
+      "end": 90.5,
+      "text": "천천히 다녀와요"
+    },
+    {
+      "at": 90.5,
+      "end": 93.1,
+      "text": "손 씻고 와요 (싹싹!)"
+    },
+    {
+      "at": 93.7,
+      "end": 98.2,
+      "text": "슝~ 피오도 동동"
+    },
+    {
+      "at": 98.2,
+      "end": 101.0,
+      "text": "쉬 마려워요 말해요"
+    },
+    {
+      "at": 101.0,
+      "end": 102.5,
+      "text": "다녀왔어요 (짠!)"
+    },
+    {
+      "at": 103.1,
+      "end": 107.6,
+      "text": "치키는 놀다가 동동"
+    },
+    {
+      "at": 107.6,
+      "end": 111.2,
+      "text": "참으면 안 돼요 (안 돼!)"
+    },
+    {
+      "at": 111.2,
+      "end": 114.7,
+      "text": "얼른 가요 (얼른!)"
+    },
+    {
+      "at": 115.3,
+      "end": 119.2,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 119.2,
+      "end": 122.0,
+      "text": "쉬 마려워요! (쉬~!)"
+    },
+    {
+      "at": 122.0,
+      "end": 126.8,
+      "text": "참지 말고 말해요"
+    },
+    {
+      "at": 126.8,
+      "end": 132.1,
+      "text": "치키치키 화장실!"
+    },
+    {
+      "at": 181.8,
+      "end": 185.2,
+      "text": "오늘도 재밌었지? (응!)"
+    },
+    {
+      "at": 185.2,
+      "end": 188.2,
+      "text": "바우 할아버지도 (허허!)"
+    },
+    {
+      "at": 188.2,
+      "end": 193.2,
+      "text": "안녕! 바이바이! 아디오스!"
+    },
+    {
+      "at": 193.2,
+      "end": 197.3,
+      "text": "내일 또 만나요, 크앙!"
+    }
+  ],
+  "sfx_suggestions": []
+}
