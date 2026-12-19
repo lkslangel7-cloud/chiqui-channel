@@ -1,6 +1,6 @@
 """여러 화를 이어 붙여 모음집을 만든다 (재인코딩 1회, 크레딧 0).
 
-사용법: python3 -I scripts/make_compilation.py <spec.json> <out.mp4>
+사용법: python3 -I scripts/make_compilation.py <spec.json> <out.mp4> [--srt-only]
 spec.json: {"segments": [{"file": "output/ep01_ko_v5.mp4", "srt": "output/ep01_ko_nosubs.srt",
                           "from": 0, "to": 160.4, "label": "1화 · 공룡알 하나 둘 셋"}, ...]}
 - 각 구간 시작 4초 동안 왼쪽 위에 화 이름 배지를 띄운다 (label이 비어 있으면 생략).
@@ -62,7 +62,7 @@ def main(spec_path: str, out: str) -> None:
         fc.append(f"[{i}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.3,afade=t=out:st={dur - 0.3}:d=0.3[a{i}]")
         if s.get("srt"):
             for a, b, text in parse_srt(ROOT / s["srt"]):
-                if b <= s["from"] or a >= s["to"]:
+                if min(b, s["to"]) - max(a, s["from"]) < 0.3:  # 구간 끝에 걸려 0.3초 미만만 남는 자막은 뺀다 (12-19)
                     continue
                 cues.append((max(a, s["from"]) - s["from"] + t0, min(b, s["to"]) - s["from"] + t0, text))
         t0 += dur
@@ -70,7 +70,8 @@ def main(spec_path: str, out: str) -> None:
     cmd = ["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
            "-c:v", "libx264", "-preset", "slow" if hq else "medium", "-crf", "16" if hq else "20", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
            "-movflags", "+faststart", out]
-    subprocess.run(cmd, check=True)
+    if "--srt-only" not in sys.argv:  # --srt-only: 영상은 두고 자막만 다시 만든다
+        subprocess.run(cmd, check=True)
     if cues:
         srt = "\n".join(f"{n}\n{ts(a)} --> {ts(b)}\n{t}\n" for n, (a, b, t) in enumerate(cues, 1))
         Path(out).with_suffix(".srt").write_text(srt, encoding="utf-8")
