@@ -1,0 +1,18 @@
+{
+ "segments": [
+  {
+   "file": "output/ep25_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep25_ko_v1_hq_nosubs.srt",
+   "from": 37.5,
+   "to": 42.68,
+   "label": ""
+  },
+  {
+   "file": "output/ep25_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep25_ko_v1_hq_nosubs.srt",
+   "from": 0,
+   "to": 159.0,
+   "label": ""
+  }
+ ]
+}
