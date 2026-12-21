@@ -1,6 +1,6 @@
 """제목 카드 3초 영상 (2026-12-19, 베베핀식 오프닝: 맛보기 → 로고 → 제목 카드 → 본편).
 python3 -I scripts/make_title_card.py epXX "제목" "치키 타운 N화" S05 [글자색 r,g,b]
-→ episodes/epXX/images/title_card.png, clips/title_card.mp4(내레이션 audio/ko/00_title_narr.wav 0.3초 뒤 + 1화 배경음악 0.3), clips/title_card.srt"""
+→ episodes/epXX/images/title_card.png, clips/title_card.mp4(내레이션 audio/ko/00_title_narr.wav ×1.4, 0.3초 뒤 + 1화 배경음악 0.15 — 12-21 27화 "쉬"가 음악에 묻혀 낮춤), clips/title_card.srt"""
 import sys, glob, subprocess
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -24,7 +24,7 @@ d.rounded_rectangle((W / 2 - lw / 2 - 50, y0 - 90, W / 2 + lw / 2 + 50, y0 + 40)
 d.text((W / 2, y0 - 25), lab, font=f2, fill=(255, 255, 255), anchor="mm")
 bg.convert("RGB").save(E / "images/title_card.png")
 fc = ("[0:v]scale=2560:1440,zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=90:s=2560x1440:fps=30,format=yuv420p[v];"
-      "[1:a]adelay=300|300,aresample=44100,aformat=channel_layouts=stereo[n];[2:a]volume=0.3,aresample=44100,aformat=channel_layouts=stereo[b];"
+      "[1:a]volume=1.4,adelay=300|300,aresample=44100,aformat=channel_layouts=stereo[n];[2:a]volume=0.15,aresample=44100,aformat=channel_layouts=stereo[b];"
       "[n][b]amix=inputs=2:normalize=0:duration=longest,atrim=0:3.0[a]")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", "3.0", "-i", str(E / "images/title_card.png"), "-i", str(E / "audio/ko/00_title_narr.wav"),
                 "-ss", "0", "-t", "3.0", "-i", str(R / "episodes/ep01/audio/songs/bgm.wav"), "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
