@@ -54,10 +54,12 @@ for kind, order in (("story", story), ("songs", songs)):
         else:
             s = [x for x in music(ep) if x["file"].endswith("_song.wav")][0]
             a, b = s["at"], s["at"] + s["dur"]
-        ch.append((t, f'{V[ep]["no"]}화 {V[ep]["short"]} ({V[ep]["theme"]})' if kind == "story" else f'{V[ep]["short"]} ({V[ep]["no"]}화)'))
+        ch.append((t, f'{V[ep]["short"]} ({V[ep]["theme"]})' if kind == "story" else V[ep]["short"]))
         segs.append(seg(ep, a, b, label(ep))); t += b - a
     a, b = ending(order[-1])
     ch.append((t, "엔딩 노래"))
+    if ch[1][0] - ch[0][0] < 10:  # (12-21) 첫 챕터 3초(로고)는 유튜브 최소 10초에 걸려 챕터가 다 안 보임 → 첫 화를 0:00으로
+        ch = [(0, ch[1][1])] + ch[2:]
     segs.append(seg(order[-1], a, b)); t += b - a
     json.dump({"segments": segs}, open(R / f"episodes/compilations/{kind}_ep{name}{'_hook' if kind == 'story' and hook else ''}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"== {kind} {fmt(t)} ({t:.1f}초)")
