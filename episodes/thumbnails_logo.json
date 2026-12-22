@@ -33,5 +33,8 @@
 {"out": "모음집_story_11_15.png", "src": "episodes/ep11/images/web/S14_*.png", "crop": [0.45, 0.42, 0.75], "dur": "12분"},
 {"out": "모음집_songs_11_15.png", "src": "episodes/ep15/images/web/S06_*.png", "crop": [0.4, 0.4, 0.85], "dur": "6분"},
 {"out": "모음집_all20.png", "src": "episodes/ep14/images/web/S18_*.png", "crop": [0.45, 0.55, 0.85], "dur": "47분"},
-{"out": "모음집_story_23_26.png", "src": "episodes/ep23/images/web/S17_*.png", "crop": [0.45, 0.5, 0.82], "dur": "11분"}
+{"out": "모음집_story_23_26.png", "src": "episodes/ep23/images/web/S17_*.png", "crop": [0.45, 0.5, 0.82], "dur": "11분"},
+{"out": "모음집_songs_23_26.png", "src": "episodes/ep23/images/web/S07_*.png", "crop": [0.42, 0.5, 0.72], "dur": "5분"},
+{"out": "모음집_story_16_22.png", "src": "episodes/ep16/images/web/S09_*.png", "crop": [0.42, 0.42, 0.75], "dur": "12분"},
+{"out": "모음집_songs_16_22.png", "src": "episodes/ep20/images/web/S14_*.png", "crop": [0.42, 0.45, 0.9], "dur": "5분"}
 ]
