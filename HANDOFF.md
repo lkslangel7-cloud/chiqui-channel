@@ -30,7 +30,7 @@
 - `output/*.mp4`는 git에 없다. 새 컨테이너면 `tools/restore_media.py`로 받고 다시 조립.
 
 **3. 다음 할 일 (순서대로)**
-1. (12-22 음성·조립 순서 끝남, 렌더링·확인 중 — 남은 것은 노래 "팔꿈치" 발음을 사용자가 들어 보는 것) **28화(ep42) 노래 받으면 완성**: 가사 `episodes/ep42/lyrics_ko.md`. 27화와 같은 방법 — `scripts/build_ep26_30.py`에 ep27 블록처럼 ep42 블록·`ep42_song()` 추가(또는 새 build 파일) → 대사 음성 견적·사용자 확인(화마다 약 2.8~3크레딧, '모두'는 두 목소리 `tools/sync_chorus.py`) → `short_intro.py --sting --no-hook` → `assemble_episode.py ... --no-subs --order=edit_order_sting.json` → **새 오프닝**: `scripts/make_title_card.py ep42 "콜록콜록 에취!" "치키 타운 28화" S05 r,g,b`(제목 음성 0.23) + `opening_v2.json`(ep27 것 복사) → `make_compilation.py` → 받아쓰기·0.25초 간격 입 모양 확인 → 「치키 확인 전용」에 확인 → 사용자에게 영상·SRT·썸네일·upload_info.
+1. (12-22 음성·조립 순서 끝남, 렌더링·확인 중; 노래 "팔꿈치" 발음은 사용자가 듣고 확인함) **28화(ep42) 노래 받으면 완성**: 가사 `episodes/ep42/lyrics_ko.md`. 27화와 같은 방법 — `scripts/build_ep26_30.py`에 ep27 블록처럼 ep42 블록·`ep42_song()` 추가(또는 새 build 파일) → 대사 음성 견적·사용자 확인(화마다 약 2.8~3크레딧, '모두'는 두 목소리 `tools/sync_chorus.py`) → `short_intro.py --sting --no-hook` → `assemble_episode.py ... --no-subs --order=edit_order_sting.json` → **새 오프닝**: `scripts/make_title_card.py ep42 "콜록콜록 에취!" "치키 타운 28화" S05 r,g,b`(제목 음성 0.23) + `opening_v2.json`(ep27 것 복사) → `make_compilation.py` → 받아쓰기·0.25초 간격 입 모양 확인 → 「치키 확인 전용」에 확인 → 사용자에게 영상·SRT·썸네일·upload_info.
 2. **29화(ep55) 영상 16컷**: 크레딧 견적 먼저, 그다음 노래.
 3. 12/28쯤 27화·크리스마스 처음 20초 유지율로 새 오프닝(맛보기→로고→제목 카드)을 계속 쓸지 판단. 크리스마스는 12/20 뒤 이틀 노출 86·조회 4(추천 0) — 이 채널에선 보통(첫눈 594·운동회 359가 예외).
 4. **사용자 결정 대기**: 화면 자막을 넣을지(사용자 "조금 더 생각"), 제목 카드의 "N화" 번호를 뺄지(27화 STATUS 끝).
