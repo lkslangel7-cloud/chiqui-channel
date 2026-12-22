@@ -48,9 +48,10 @@
     {
       "start": 31,
       "file": "clips/ep42_s04.mp4",
-      "from": 5.0,
+      "from": 5.4,
       "dur": 5,
-      "note": "S04"
+      "note": "S04",
+      "speed": 0.92
     },
     {
       "start": 36,
