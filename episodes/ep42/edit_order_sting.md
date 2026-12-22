@@ -52,7 +52,7 @@
 | 0:33.2 | `audio/ko/07_chiqui.wav` | 치키 | 에취! |
 | 2:01.7 | `audio/ko/08_all.wav` | 모두 | 손 씻기! |
 | 2:10.3 | `audio/ko/10_chiqui.wav` | 치키 | 다 나았다! |
-| 2:19.3 | `audio/ko/09_bau.wav` | 바우 할아버지 | 공룡도 푹 자고 나면 튼튼해졌단다! |
+| 2:19.3 | `audio/ko/09_bau.wav` | 바우 할아버지 | 공룡도 푹 자고 나면 튼튼해진단다! |
 | 2:55.4 | `audio/ko/11_chiqui.wav` | 치키 | 안녕! |
 
 ## 음악
