@@ -1,0 +1,537 @@
+{
+  "title": "28화 콜록콜록 에취!",
+  "length": 194.8,
+  "draft": "완성",
+  "video": [
+    {
+      "start": 0,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "오프닝 (1화)"
+    },
+    {
+      "start": 3.5,
+      "file": "../ep01/clips/ep01_v03.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "오프닝 다섯 친구 (1화)"
+    },
+    {
+      "start": 13.5,
+      "file": "../ep01/clips/ep01_v04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "오프닝 점프 (1화)"
+    },
+    {
+      "start": 18.5,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 3.5,
+      "dur": 1.5,
+      "note": "오프닝 마을 (1화)"
+    },
+    {
+      "start": 20,
+      "file": "clips/ep42_s02.mp4",
+      "from": 0,
+      "dur": 7,
+      "note": "S02"
+    },
+    {
+      "start": 27,
+      "file": "clips/ep42_s03.mp4",
+      "from": 0,
+      "dur": 4,
+      "note": "S03"
+    },
+    {
+      "start": 31,
+      "file": "clips/ep42_s04.mp4",
+      "from": 5.0,
+      "dur": 5,
+      "note": "S04"
+    },
+    {
+      "start": 36,
+      "file": "clips/ep42_s05.mp4",
+      "from": 0,
+      "dur": 4,
+      "note": "S05"
+    },
+    {
+      "start": 40,
+      "file": "clips/ep42_s03.mp4",
+      "from": 5.0,
+      "dur": 5,
+      "note": "S03"
+    },
+    {
+      "start": 45,
+      "file": "clips/ep42_s06.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S06"
+    },
+    {
+      "start": 50,
+      "file": "clips/ep42_s07.mp4",
+      "from": 0,
+      "dur": 4,
+      "note": "S07"
+    },
+    {
+      "start": 54.0,
+      "file": "clips/ep42_s07.mp4",
+      "from": 4.0,
+      "dur": 4.2,
+      "note": "S07 뒤 치키 웃음, 인트로에서 그대로 이어짐 (노래 첫 후렴)"
+    },
+    {
+      "start": 58.2,
+      "file": "clips/ep42_s05.mp4",
+      "from": 5.0,
+      "dur": 4.0,
+      "note": "S05 뒤 재채기 (노래 첫 후렴 '콜록콜록 에취')"
+    },
+    {
+      "start": 62.2,
+      "file": "clips/ep42_s06.mp4",
+      "from": 5.0,
+      "dur": 5.0,
+      "note": "S06 뒤 로로 팔꿈치 (노래 첫 후렴 '팔꿈치로 가려요')"
+    },
+    {
+      "start": 67.2,
+      "file": "clips/ep42_s04.mp4",
+      "from": 0.5,
+      "dur": 2.2,
+      "note": "S04 앞 치키 웃음 (노래 첫 후렴 '튼튼')"
+    },
+    {
+      "start": 69.4,
+      "file": "clips/ep42_s02.mp4",
+      "from": 7.0,
+      "dur": 3.0,
+      "note": "S02 뒤 콜록 (노래 1절 '기침이 나면')"
+    },
+    {
+      "start": 72.4,
+      "file": "clips/ep42_s09.mp4",
+      "from": 0,
+      "dur": 13.0,
+      "note": "S09 로로 거꾸로 0.77배 (노래 1절 '팔꿈치로 쏙')",
+      "reverse": true,
+      "speed": 0.77
+    },
+    {
+      "start": 85.4,
+      "file": "clips/ep42_s05.mp4",
+      "from": 0.4,
+      "dur": 3.6,
+      "note": "S05 앞 재채기 (노래 2절 '에취 에취')"
+    },
+    {
+      "start": 89.0,
+      "file": "clips/ep42_s10.mp4",
+      "from": 0,
+      "dur": 11.5,
+      "note": "S10 피오 거꾸로 0.87배 (노래 2절 '날개로 쏙')",
+      "reverse": true,
+      "speed": 0.87
+    },
+    {
+      "start": 100.5,
+      "file": "clips/ep42_s11.mp4",
+      "from": 0,
+      "dur": 5.0,
+      "note": "S11 치키 손 씻기 (노래 3절)"
+    },
+    {
+      "start": 105.5,
+      "file": "clips/ep42_s12.mp4",
+      "from": 0,
+      "dur": 4.5,
+      "note": "S12 토롱 손 씻기 (노래 3절 '싹싹')"
+    },
+    {
+      "start": 110.0,
+      "file": "clips/ep42_s13.mp4",
+      "from": 2.0,
+      "dur": 2.6,
+      "note": "S13 따뜻한 물 (노래 4절)"
+    },
+    {
+      "start": 112.6,
+      "file": "clips/ep42_s14.mp4",
+      "from": 0,
+      "dur": 5.2,
+      "note": "S14 쿨쿨 (노래 4절)"
+    },
+    {
+      "start": 117.8,
+      "file": "clips/ep42_s06.mp4",
+      "from": 5.0,
+      "dur": 4.6,
+      "note": "S06 뒤 친구들 (노래 끝 후렴)"
+    },
+    {
+      "start": 122.4,
+      "file": "clips/ep42_s07.mp4",
+      "from": 0,
+      "dur": 4.0,
+      "note": "S07 에취 팔꿈치 0.7배 (노래 끝 후렴 '에취')",
+      "speed": 0.7
+    },
+    {
+      "start": 126.4,
+      "file": "clips/ep42_s09.mp4",
+      "from": 1.0,
+      "dur": 3.3,
+      "note": "S09 로로 팔꿈치 (노래 끝 후렴 '팔꿈치로 가려요')"
+    },
+    {
+      "start": 129.7,
+      "file": "clips/ep42_s04.mp4",
+      "from": 0,
+      "dur": 5.1,
+      "note": "S04 앞 치키·바우 웃음 0.93배 (노래 끝 후렴 '치키치키 튼튼')",
+      "speed": 0.93
+    },
+    {
+      "start": 134.8,
+      "file": "clips/ep42_s11.mp4",
+      "from": 5.0,
+      "dur": 5,
+      "note": "S11"
+    },
+    {
+      "start": 139.8,
+      "file": "clips/ep42_s14.mp4",
+      "from": 5.0,
+      "dur": 5,
+      "note": "S14"
+    },
+    {
+      "start": 144.8,
+      "file": "clips/ep42_s15.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S15"
+    },
+    {
+      "start": 154.8,
+      "file": "clips/ep42_s16.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S16"
+    },
+    {
+      "start": 164.8,
+      "file": "clips/ep42_s17.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S17"
+    },
+    {
+      "start": 174.8,
+      "file": "../ep04/clips/ep04_s20.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 춤 (4화)"
+    },
+    {
+      "start": 184.8,
+      "file": "../ep05/clips/ep05_s18.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+      "speed": 1.0
+    }
+  ],
+  "lines": [
+    {
+      "at": 20.0,
+      "audio": "audio/ko/01_chiqui.wav",
+      "who": "치키",
+      "text": "콜록콜록…"
+    },
+    {
+      "at": 23.0,
+      "audio": "audio/ko/01_chiqui.wav",
+      "who": "치키",
+      "text": "콜록콜록…"
+    },
+    {
+      "at": 25.4,
+      "audio": "audio/ko/02_roro.wav",
+      "who": "로로",
+      "text": "치키야, 괜찮아?"
+    },
+    {
+      "at": 31.6,
+      "audio": "audio/ko/03_bau.wav",
+      "who": "바우 할아버지",
+      "text": "감기에 걸렸구나."
+    },
+    {
+      "at": 36.4,
+      "audio": "audio/ko/04_chiqui.wav",
+      "who": "치키",
+      "text": "에… 에…"
+    },
+    {
+      "at": 40.2,
+      "audio": "audio/ko/05_narr.wav",
+      "who": "내레이션",
+      "text": "어디로 가려야 할까?"
+    },
+    {
+      "at": 45.2,
+      "audio": "audio/ko/06_all.wav",
+      "who": "모두",
+      "text": "팔꿈치!"
+    },
+    {
+      "at": 50.2,
+      "audio": "audio/ko/07_chiqui.wav",
+      "who": "치키",
+      "text": "에취!"
+    },
+    {
+      "at": 138.7,
+      "audio": "audio/ko/08_all.wav",
+      "who": "모두",
+      "text": "손 씻기!"
+    },
+    {
+      "at": 147.3,
+      "audio": "audio/ko/10_chiqui.wav",
+      "who": "치키",
+      "text": "다 나았다!"
+    },
+    {
+      "at": 156.3,
+      "audio": "audio/ko/09_bau.wav",
+      "who": "바우 할아버지",
+      "text": "공룡도 푹 자고 나면 튼튼해졌단다!"
+    },
+    {
+      "at": 192.4,
+      "audio": "audio/ko/11_chiqui.wav",
+      "who": "치키",
+      "text": "안녕!"
+    }
+  ],
+  "music": [
+    {
+      "file": "../ep01/audio/songs/opening.wav",
+      "at": 0,
+      "from": 0,
+      "dur": 20.36,
+      "volume": 0.9,
+      "fade_out": 0.5,
+      "note": "오프닝 주제가"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 20,
+      "from": 0,
+      "dur": 34.6,
+      "volume": 0.3,
+      "fade_in": 1,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "audio/songs/achoo_song_suno.wav",
+      "at": 54.0,
+      "from": 7.8,
+      "dur": 80.8,
+      "volume": 0.9,
+      "fade_out": 1,
+      "note": "노래"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 134.8,
+      "from": 0,
+      "dur": 40.4,
+      "volume": 0.3,
+      "fade_in": 1.5,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "../ep01/audio/songs/ending.wav",
+      "at": 175.2,
+      "from": 0,
+      "dur": 19.56,
+      "volume": 0.9,
+      "note": "엔딩 주제가"
+    }
+  ],
+  "captions": [
+    {
+      "at": 0,
+      "end": 3.6,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 3.6,
+      "end": 6.0,
+      "text": "뿔이 셋 치키 (치키!)"
+    },
+    {
+      "at": 6.0,
+      "end": 8.3,
+      "text": "크앙 크앙 로로 (로로!)"
+    },
+    {
+      "at": 8.3,
+      "end": 10.8,
+      "text": "목이 쭈욱 토롱 (토롱!)"
+    },
+    {
+      "at": 10.8,
+      "end": 13.2,
+      "text": "하늘 슝슝 피오 (피오!)"
+    },
+    {
+      "at": 13.2,
+      "end": 15.3,
+      "text": "안경 쓴 바우 할아버지 (허허!)"
+    },
+    {
+      "at": 15.3,
+      "end": 17.9,
+      "text": "공룡 마을 친구들"
+    },
+    {
+      "at": 17.9,
+      "end": 20.3,
+      "text": "치키치키 출발!"
+    },
+    {
+      "at": 54.6,
+      "end": 58.5,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 58.5,
+      "end": 62.3,
+      "text": "콜록콜록 에취! (에취!)"
+    },
+    {
+      "at": 62.3,
+      "end": 65.8,
+      "text": "팔꿈치로 가려요"
+    },
+    {
+      "at": 65.8,
+      "end": 69.7,
+      "text": "치키치키 튼튼!"
+    },
+    {
+      "at": 69.7,
+      "end": 73.0,
+      "text": "콜록콜록 기침이 나면"
+    },
+    {
+      "at": 73.0,
+      "end": 80.5,
+      "text": "크앙! 로로처럼"
+    },
+    {
+      "at": 80.5,
+      "end": 85.1,
+      "text": "팔꿈치로 쏙 (쏙!)"
+    },
+    {
+      "at": 85.7,
+      "end": 89.0,
+      "text": "에취 에취 재채기 나면"
+    },
+    {
+      "at": 89.0,
+      "end": 96.2,
+      "text": "슝~ 피오처럼"
+    },
+    {
+      "at": 96.2,
+      "end": 100.2,
+      "text": "날개로 쏙 (쏙!)"
+    },
+    {
+      "at": 100.8,
+      "end": 104.6,
+      "text": "밖에 놀다 들어오면"
+    },
+    {
+      "at": 104.6,
+      "end": 106.3,
+      "text": "보글보글 비누로"
+    },
+    {
+      "at": 106.3,
+      "end": 109.7,
+      "text": "손을 싹싹 (싹싹!)"
+    },
+    {
+      "at": 110.3,
+      "end": 112.5,
+      "text": "따뜻한 물 호록호록"
+    },
+    {
+      "at": 112.5,
+      "end": 115.5,
+      "text": "이불 덮고 쿨쿨"
+    },
+    {
+      "at": 115.5,
+      "end": 117.5,
+      "text": "푹 자요 (쿨쿨!)"
+    },
+    {
+      "at": 118.1,
+      "end": 122.4,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 122.4,
+      "end": 126.9,
+      "text": "콜록콜록 에취! (에취!)"
+    },
+    {
+      "at": 126.9,
+      "end": 129.7,
+      "text": "팔꿈치로 가려요"
+    },
+    {
+      "at": 129.7,
+      "end": 134.5,
+      "text": "치키치키 튼튼!"
+    },
+    {
+      "at": 175.2,
+      "end": 178.6,
+      "text": "오늘도 재밌었지? (응!)"
+    },
+    {
+      "at": 178.6,
+      "end": 181.6,
+      "text": "바우 할아버지도 (허허!)"
+    },
+    {
+      "at": 181.6,
+      "end": 186.6,
+      "text": "안녕! 바이바이! 아디오스!"
+    },
+    {
+      "at": 186.6,
+      "end": 190.7,
+      "text": "내일 또 만나요, 크앙!"
+    }
+  ],
+  "sfx_suggestions": []
+}

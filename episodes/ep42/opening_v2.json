@@ -1,0 +1,39 @@
+{
+ "segments": [
+  {
+   "file": "output/ep42_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep42_ko_v1_hq_nosubs.srt",
+   "from": 19.3,
+   "to": 21.5,
+   "label": ""
+  },
+  {
+   "file": "output/ep42_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep42_ko_v1_hq_nosubs.srt",
+   "from": 23.0,
+   "to": 25.0,
+   "label": ""
+  },
+  {
+   "file": "output/ep42_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep42_ko_v1_hq_nosubs.srt",
+   "from": 0,
+   "to": 3.0,
+   "label": ""
+  },
+  {
+   "file": "episodes/ep42/clips/title_card.mp4",
+   "srt": "episodes/ep42/clips/title_card.srt",
+   "from": 0,
+   "to": 3.0,
+   "label": ""
+  },
+  {
+   "file": "output/ep42_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep42_ko_v1_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 177.8,
+   "label": ""
+  }
+ ]
+}
