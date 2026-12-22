@@ -19,3 +19,4 @@ output/all20_parts/
 output/parts_story_*/
 # 쇼츠 만들 때 잠깐 생기는 임시 파일
 output/shorts/_*
+episodes/thumbnails_logo/
