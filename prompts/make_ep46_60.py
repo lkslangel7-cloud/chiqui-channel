@@ -43,13 +43,13 @@ def _hanbok(rows):
         out.append((n, r, sc, x, c, v))
     return out
 
-# ---------------- 46화 새해 복 많이 받으세요! (설날 세배) ----------------
+# ---------------- 47화 새해 복 많이 받으세요! (설날 세배) ----------------
 ROOM46 = (HOME + "It is New Year's morning: one low round wooden table in the middle of the room and one round soft PURPLE floor cushion "
           "on the RIGHT side of the room. ")
 SOUP46 = ("five small round bowls of white rice-cake soup with steam on the low round table, one bowl for each friend in their body color: "
           "ORANGE, YELLOW, GREEN, SKY-BLUE and PURPLE bowls")
 EPS["ep46"] = dict(
- title="46화. 새해 복 많이 받으세요! — 설날 세배", short="새해 복 많이 받으세요!", song_id="newyear", song_short="세배 노래",
+ title="47화. 새해 복 많이 받으세요! — 설날 세배", short="새해 복 많이 받으세요!", song_id="newyear", song_short="세배 노래",
  theme="설날 아침, 알록달록 한복(색동 저고리) 입고 바우 할아버지께 꾸벅 세배, 덕담 듣기, 떡국 먹고 한 살 쑥. 인사 예절.",
  twist="치키가 너무 힘차게 꾸벅하다 데굴데굴 굴러요! 다 같이 웃고, 다시 천천히 꾸벅. 화면 밖 친구도 같이 꾸벅!",
  bau="공룡들도 해마다 쑥쑥 자랐단다!",
@@ -93,9 +93,9 @@ EPS["ep46"] = dict(
   WAVE(MEADOW, "안녕!"),
  ])))
 
-# ---------------- 47화 머리 어깨 꼬리 뿔! (몸 이름 율동) ----------------
+# ---------------- 48화 머리 어깨 꼬리 뿔! (몸 이름 율동) ----------------
 EPS["ep47"] = dict(
- title="47화. 머리 어깨 꼬리 뿔! — 몸 이름 율동", short="머리 어깨 꼬리 뿔!", song_id="body", song_short="몸 노래",
+ title="48화. 머리 어깨 꼬리 뿔! — 몸 이름 율동", short="머리 어깨 꼬리 뿔!", song_id="body", song_short="몸 노래",
  theme="몸 이름 따라 하기(머리·어깨·목·꼬리), 친구마다 다른 몸(치키 뿔 셋, 로로 짧은 팔, 토롱 긴 목, 피오 날개, 바우 꼬리 곤봉).",
  twist="노래가 점점 빨라지자 다들 엉켜서 꽈당! 다 같이 웃고 천천히 다시. 화면 밖 친구는 꼬리 대신 엉덩이 흔들!",
  bau="안킬로사우루스는 꼬리 곤봉으로 몸을 지켰단다!",
@@ -137,7 +137,7 @@ EPS["ep47"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 48화 화가 나면 후~ (마음 가라앉히기) ----------------
+# ---------------- 49화 화가 나면 후~ (마음 가라앉히기) ----------------
 # (2026-11-27 사용자) 33화(블록 탑 와르르·미안해 괜찮아)와 겹쳐서 이야기 바꿈: 마지막 퍼즐 조각이 안 들어가 속상 → 후~ → 돌려 보니 쏙!
 PUZ48 = ("one low flat square wooden puzzle tray lying on the grass with a simple picture of a big smiling yellow sun on a sky-blue background, "
          "made of exactly FOUR big chunky jigsaw pieces in a 2 by 2 grid")
@@ -145,7 +145,7 @@ HOLE48 = PUZ48 + "; three pieces are already in the tray and the top-right corne
 DONE48 = PUZ48 + ", all four pieces in place, the smiling sun picture complete"
 PIECE48 = "one big chunky jigsaw piece with part of the sun picture on it"
 EPS["ep48"] = dict(
- title="48화. 화가 나면 후~ — 마음 가라앉히기", short="화가 나면 후~", song_id="calm", song_short="후~ 노래",
+ title="49화. 화가 나면 후~ — 마음 가라앉히기", short="화가 나면 후~", song_id="calm", song_short="후~ 노래",
  theme="잘 안 돼서 속상하고 화날 때: 숨을 크게 쉬고 셋 세기, 마음을 말로 하기, 천천히 다시 해 보기.",
  twist="로로의 해님 퍼즐, 마지막 한 조각이 아무리 눌러도 안 들어가요! 크앙 화가 났지만 '후~' 숨쉬기로 마음이 사르르. 천천히 빙글 돌려 보니… 쏙!",
  bau="큰 공룡도 숨을 크게 쉬었단다!",
@@ -187,9 +187,9 @@ EPS["ep48"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 49화 크다 작다! (반대말 놀이) ----------------
+# ---------------- 50화 크다 작다! (반대말 놀이) ----------------
 EPS["ep49"] = dict(
- title="49화. 크다 작다! — 반대말 놀이", short="크다 작다!", song_id="opposite", song_short="반대말 노래",
+ title="50화. 크다 작다! — 반대말 놀이", short="크다 작다!", song_id="opposite", song_short="반대말 노래",
  theme="반대말: 크다·작다(토롱·피오), 길다·짧다(토롱 목·로로 팔), 높다·낮다(피오 하늘·치키 땅), 빠르다·느리다(로로·바우).",
  twist="제일 작은 피오가 날아오르니 제일 큰 토롱보다 높이! 작아도 높이 날 수 있어요.",
  bau="브라키오사우루스는 키가 아주아주 컸단다!",
@@ -230,7 +230,7 @@ EPS["ep49"] = dict(
    "Everyone stretches up tall, then crouches down small, then laughs, on the same spot." + B4V + " The camera stays still."),
   WAVE(MEADOW, "안녕!"),
  ]))
-# ---------------- 50화 치키 타운 한 바퀴! (50화 특집 · 친구 집 구경) ----------------
+# ---------------- 51화 치키 타운 한 바퀴! (50화 특집 · 친구 집 구경) ----------------
 # (2026-11-27, 사용자: 50화 내용이 이상해서 완전히 새 이야기) 마을 장소(로로 놀이터 바위·토롱 큰 나무 숲·피오 구름 언덕·바우 화석 도서관·치키네 동굴 집)를
 # 하나씩 놀러 가며 장소 이름·인사를 배운다. 네 친구는 처음부터 끝까지 같이 다닌다(넓은 장면에 넷 다 나옴), 바우는 도서관에서 합류.
 ROCK50 = "THE SAME one big round warm-brown playground rock with one smooth wide slide down its LEFT side, on the grass"
@@ -244,7 +244,7 @@ PARTY50 = (HOME + "Chiqui's round room is decorated as a 'today's adventure' roo
            "with exactly four keepsakes from the places they visited today: one small round warm-brown pebble, one big green tree leaf, one fluffy white cloud-shaped cotton puff, "
            "and one small cream fossil bone; above the table hangs one garland of five small paper flags: ORANGE, YELLOW, GREEN, SKY-BLUE and PURPLE. ")
 EPS["ep50"] = dict(
- title="50화. 치키 타운 한 바퀴! — 50화 특집", short="치키 타운 한 바퀴!", song_id="tour50", song_short="한 바퀴 노래",
+ title="51화. 치키 타운 한 바퀴! — 50화 특집", short="치키 타운 한 바퀴!", song_id="tour50", song_short="한 바퀴 노래",
  theme="50화 특집: 친구들 집에 놀러 가며 마을 구경(로로 놀이터 바위·토롱 큰 나무 숲·피오 구름 언덕·바우 화석 도서관). 장소 이름, \"안녕하세요, 놀러 왔어요!\" 인사하기.",
  twist="다 돌고 나니 마지막은 치키네 동굴 집! 문을 열자 오늘 놀러 간 곳의 물건(로로 바위 조약돌·토롱 숲 큰 잎·피오 구름 솜·바우 작은 화석)으로 꾸민 \"50번째 모험\" 방 — 바우 할아버지가 몰래 모아 꾸며 놓았어요!",
  bau="공룡들도 저마다 사는 곳이 달랐단다!",
@@ -288,14 +288,14 @@ EPS["ep50"] = dict(
  ]))
 
 # (2026-11-28) 51화 그림 확인: 등불 선반이 장면마다 왼쪽·오른쪽으로 바뀌고(S05·S13), S17에 목도리가 생기고, S12는 창밖을 안 봄 → 선반 왼쪽·창 오른쪽 고정, 옷 없음, S12 창 쪽 보기.
-# ---------------- 51화 깜깜해도 괜찮아! (어둠이 무서울 때) ----------------
+# ---------------- 52화 깜깜해도 괜찮아! (어둠이 무서울 때) ----------------
 NIGHT51 = ("INDOORS in Chiqui's cozy round bedroom at NIGHT: soft cream walls, one small round bed with an ORANGE blanket, "
            "one round window on the RIGHT showing the dark blue night sky with little stars, and one low wooden shelf on the LEFT side of the bed (picture left) holding one little mushroom-shaped night lamp and a few books and one small green plant; "
            "the window is always on the RIGHT and the shelf with the lamp is always on the LEFT. Nobody wears clothes: no scarf, no hat. "
            "NOT outdoors. " + NODOLL)
 LAMPS51 = "one small glowing YELLOW star-shaped lantern and one small glowing SKY-BLUE star-shaped lantern"
 EPS["ep51"] = dict(
- title="51화. 깜깜해도 괜찮아! — 어둠이 무서울 때", short="깜깜해도 괜찮아!", song_id="dark", song_short="깜깜 노래",
+ title="52화. 깜깜해도 괜찮아! — 어둠이 무서울 때", short="깜깜해도 괜찮아!", song_id="dark", song_short="깜깜 노래",
  theme="불을 끄면 무서운 마음, 그림자의 정체 알기, 작은 불빛과 친구들, 밤하늘 별 보며 편안하게 잠들기.",
  twist="벽에 커다란 긴 그림자! 무서워서 이불 속에 쏙… 똑똑, 창밖에서 \"치키야, 나야!\" 토롱의 긴 목이었어요.",
  bau="밤이 되면 공룡들도 쿨쿨 잤단다!",
@@ -338,12 +338,12 @@ EPS["ep51"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 52화 빨강 노랑 섞으면? (색깔 섞기) ----------------
+# ---------------- 53화 빨강 노랑 섞으면? (색깔 섞기) ----------------
 # (2026-11-28) 52화 S12 그림에서 탁자·물감통이 사라지고 S13에서도 물감통이 없음 → 두 장면 모두 PAINT52(같은 탁자·물감통 3개)를 넣음.
 PAINT52 = ("one low wooden table on the grass with exactly three small round pots of paint in one row: RED on the LEFT, YELLOW in the MIDDLE, BLUE on the RIGHT, "
            "and one white round mixing bowl in front of them")
 EPS["ep52"] = dict(
- title="52화. 빨강 노랑 섞으면? — 색깔 섞기", short="빨강 노랑 섞으면?", song_id="mix", song_short="색깔 노래",
+ title="53화. 빨강 노랑 섞으면? — 색깔 섞기", short="빨강 노랑 섞으면?", song_id="mix", song_short="색깔 노래",
  theme="물감 섞기: 빨강+노랑=주황(치키 색), 노랑+파랑=초록(토롱 색), 빨강+파랑=보라(바우 색). 화면 밖 아이가 먼저 맞히게 쉬어 준다.",
  twist="로로가 '다 섞어 볼래!' — 빙글빙글… 어? 갈색! 다 같이 웃고, 남은 물감으로 커다란 무지개 그림 완성.",
  bau="어떤 공룡은 알록달록 깃털이 있었단다!",
@@ -385,11 +385,11 @@ EPS["ep52"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 53화 데굴데굴 공놀이! (주고받기) ----------------
+# ---------------- 54화 데굴데굴 공놀이! (주고받기) ----------------
 # (2026-11-28) 53화 확인: S13 바우 꼬리 곤봉이 얼굴 앞에서 나옴, S14가 S05(옆으로 밀기)와 같음 → 바우 머리 왼쪽·꼬리 오른쪽, S14는 화면 쪽으로.
 BALL53 = "THE SAME one big round soft ball with ORANGE, YELLOW, GREEN, SKY-BLUE and PURPLE stripes"
 EPS["ep53"] = dict(
- title="53화. 데굴데굴 공놀이! — 주고받기", short="데굴데굴 공놀이!", song_id="ball", song_short="공놀이 노래",
+ title="54화. 데굴데굴 공놀이! — 주고받기", short="데굴데굴 공놀이!", song_id="ball", song_short="공놀이 노래",
  theme="동그랗게 모여 공 주고받기: 치키는 코로, 로로는 발로, 토롱은 머리로, 피오는 부리로, 바우는 꼬리로. 차례로 주고받는 즐거움.",
  twist="로로가 뻥! 너무 세게 찼더니 공이 하늘 높이… 어디로 갔지? 콩! 토롱 머리 위에 쏙!",
  bau="아기 공룡들은 친구들과 무리 지어 함께 다녔단다!",
@@ -431,14 +431,14 @@ EPS["ep53"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 54화 물 꿀꺽꿀꺽! (물 마시기) ----------------
+# ---------------- 55화 물 꿀꺽꿀꺽! (물 마시기) ----------------
 # (2026-11-28 사용자: 컵 색 때문에 물에 색이 있어 보임) 컵은 투명 유리, 색은 입구 둘레 얇은 띠만. 물은 색 없이 맑게.
 CUPS54 = ("one low wooden table on the grass with exactly five small round see-through CLEAR GLASS cups in one row, each full of clear water; "
           "each cup has only one thin colored ring around the rim: ORANGE, YELLOW, GREEN, SKY-BLUE, PURPLE; "
           "the water inside every cup is completely clear and colorless like real water (never orange, yellow, green, blue or purple)")
 FLOWER54 = "one small ORANGE flower in the grass"
 EPS["ep54"] = dict(
- title="54화. 물 꿀꺽꿀꺽! — 물 마시기", short="물 꿀꺽꿀꺽!", song_id="water", song_short="물 노래",
+ title="55화. 물 꿀꺽꿀꺽! — 물 마시기", short="물 꿀꺽꿀꺽!", song_id="water", song_short="물 노래",
  theme="더운 날 신나게 놀고 나면 물 마시기. 친구마다 자기 색 컵. 물을 마시면 힘이 쑥.",
  twist="시들시들 작은 꽃도 목이 말라요! 치키가 물을 주자 꽃이 활짝. 화면 밖 친구도 꿀꺽꿀꺽!",
  bau="공룡들도 물을 꿀꺽꿀꺽 마셨단다!",
@@ -480,7 +480,7 @@ EPS["ep54"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 55화 눈싸움 놀이! (겨울 · 살살 던지기) ----------------
+# ---------------- 29화 눈싸움 놀이! (겨울 · 살살 던지기) ----------------
 # (2026-11-28 사용자: 55화를 겨울 눈싸움 이야기로 바꿈) 19화(첫눈·눈사람·당근 코)와 겹치지 않게 눈싸움 + 살살 던지기·얼굴은 피하기.
 SNOW55 = ("On a snowy winter day in the volcano-island village: soft white snow covers the ground, the palm trees and the round cave houses, "
           "the far volcano has a white snowy top, and a few gentle snowflakes fall from a pale blue sky. ")
@@ -491,7 +491,7 @@ WALL55 = "two low round walls of packed white snow on the snowy ground"
 WALLREF55 = (" The two snow walls are EXACTLY THE SAME as in the attached reference image (scene S06): each wall is a short straight row of rounded white snow blocks stacked two rows high, about chest-high on Chiqui,"
              " one wall on the LEFT and one wall on the RIGHT with a gap between them; never a low round ring, never an igloo.")
 EPS["ep55"] = dict(
- title="55화. 눈싸움 놀이! — 겨울 눈싸움", short="눈싸움 놀이!", song_id="snowball", song_short="눈싸움 노래",
+ title="29화. 눈싸움 놀이! — 겨울 눈싸움", short="눈싸움 놀이!", song_id="snowball", song_short="눈싸움 노래",
  theme="겨울 눈싸움: 눈 뭉치기, 살살 던지기, 얼굴은 피하기, 맞아도 웃으며 같이 놀기. 따뜻하게 목도리 하기.",
  twist="피오가 하늘에서 톡 떨어뜨린 눈 뭉치가… 바우 할아버지 머리 위에 쏙! 하얀 눈 모자가 됐어요. 피오는 '미안해요!', 할아버지는 '허허, 괜찮단다. 살살 던지고 얼굴은 피하렴.'",
  bau="추운 곳에 사는 공룡도 있었단다!",

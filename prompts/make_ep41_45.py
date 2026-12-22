@@ -167,7 +167,7 @@ EPS["ep43"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 45화 나눠 먹어요! (귤 나누기) ----------------
+# ---------------- 46화 나눠 먹어요! (귤 나누기) ----------------
 BASKET44 = "one round woven ORANGE basket"
 TABLE44 = "THE SAME one wide low OVAL light-wooden table with a smooth plain top and four thick round wooden legs, standing on the grass (always this same oval table, never a small round stool)"
 def ROW44(n):
@@ -175,7 +175,7 @@ def ROW44(n):
     return (f"exactly {w} ({n}) small round bright-orange tangerines with little green leaves standing in ONE straight row side by side on the table top, "
             f"evenly spaced apart and not touching, easy to count from left to right ({', '.join(str(i) for i in range(1, n + 1))}); no other tangerines on the table")
 EPS["ep44"] = dict(
- title="45화. 나눠 먹어요! — 하나씩 나눠요", short="나눠 먹어요!", song_id="share", song_short="나눔 노래",
+ title="46화. 나눠 먹어요! — 하나씩 나눠요", short="나눠 먹어요!", song_id="share", song_short="나눔 노래",
  theme="나눠 먹기, 하나씩 세며 건네기(1~5). 나누면 모두 웃어요. 바우·토롱은 탁자 위 귤을 입으로.",
  twist="귤 다섯 개를 혼자 다 먹으려던 치키… 친구들 얼굴을 보고 \"하나씩 나눠 먹자!\" 그런데 마지막 하나는 치키 거! 다 같이 \"냠!\"",
  bau="공룡 엄마도 아기에게 먹이를 가져다줬단다!",
@@ -220,7 +220,7 @@ EPS["ep44"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 29화 화석 도서관 탐험! (바우 할아버지 공룡 상식 특집) ----------------
+# ---------------- 45화 화석 도서관 탐험! (바우 할아버지 공룡 상식 특집) ----------------
 LIB = ("INDOORS inside Grandpa Bau's fossil library: one big round cave room with soft cream walls, tall curved wooden bookshelves full of colorful books along the back wall, warm lamp light; "
        "NOT outdoors: no meadow, no open sky, no rainbow, no volcano. " + NODOLL)
 FOS = ("THE SAME three cute cream-colored clay fossil displays in every scene, each on one low round grey stone stand, in this fixed order from LEFT to RIGHT: "
@@ -231,7 +231,7 @@ EYE45 = ". The view is at eye level toward the fossils; the ceiling is out of vi
 HANG45 = ("; ONE big cute cream clay pteranodon fossil with wide wings and a pointed crest hangs from the ceiling on two thin ropes, high above the middle of the room "
           "(exactly one hanging fossil, always in the same place)")
 EPS["ep45"] = dict(
- title="29화. 화석 도서관 탐험! — 공룡 상식 특집", short="화석 도서관 탐험!", song_id="fossil", song_short="화석 노래",
+ title="45화. 화석 도서관 탐험! — 공룡 상식 특집", short="화석 도서관 탐험!", song_id="fossil", song_short="화석 노래",
  theme="바우 할아버지의 화석 도서관. 화석 세 개를 보고 우리 친구들과 닮은 진짜 공룡 맞히기(트리케라톱스·티라노사우루스·브라키오사우루스).",
  twist="뿔 셋 화석은 치키, 이빨 화석은 로로, 긴 목 화석은 토롱을 닮았어요! 그럼 피오를 닮은 화석은? 하늘을 올려다보면… 천장에 날개 화석!",
  bau="트리케라톱스는 뿔이 세 개였단다!",
