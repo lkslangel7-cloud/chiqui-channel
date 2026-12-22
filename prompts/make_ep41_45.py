@@ -34,11 +34,11 @@ _ns["_ns"]["img"] = img  # scenes()가 이 img를 쓰도록
 
 EPS = {}
 
-# ---------------- 41화 누구 소리일까? (소리 흉내 놀이) ----------------
+# ---------------- 43화 누구 소리일까? (소리 흉내 놀이) ----------------
 BUSH = ("THE SAME one big round green bush in the MIDDLE of the meadow in every scene, as tall as Grandpa Bau, "
         "with exactly THREE cream flowers with yellow centers on it (one on the very top in the middle, one on the upper left, one on the upper right) and no other flowers on it; nothing is hidden in front of it; the waterfall in the background is on the RIGHT side")
 EPS["ep41"] = dict(
- title="41화. 누구 소리일까? — 소리 흉내 놀이", short="누구 소리일까?", song_id="sound", song_short="소리 노래",
+ title="43화. 누구 소리일까? — 소리 흉내 놀이", short="누구 소리일까?", song_id="sound", song_short="소리 노래",
  theme="소리 듣고 누구인지 맞히기, 소리 흉내 내기(크앙·쿵쿵·슝·허허). 화면 밖 아이가 먼저 맞히게 쉬어 준다.",
  twist="덤불 뒤에서 \"크앙!\" 큰 소리… 무서운 공룡일까? 짠! 하나도 안 무서운 로로였어요. 마지막엔 \"치키치키!\" 소리, 누구게?",
  bau="공룡들도 소리로 친구를 불렀단다!",
@@ -72,10 +72,10 @@ EPS["ep41"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 42화 콜록콜록 에취! (감기 예절) ----------------
+# ---------------- 28화 콜록콜록 에취! (감기 예절) ----------------
 SCARF42 = "Chiqui wears one soft ORANGE knitted scarf around the neck"
 EPS["ep42"] = dict(
- title="42화. 콜록콜록 에취! — 감기 조심", short="콜록콜록 에취!", song_id="achoo", song_short="에취 노래",
+ title="28화. 콜록콜록 에취! — 감기 조심", short="콜록콜록 에취!", song_id="achoo", song_short="에취 노래",
  theme="기침·재채기는 팔꿈치로 가리기, 손 씻기, 따뜻한 물 마시기, 푹 자기. 아프면 쉬어도 괜찮아요.",
  twist="치키가 재채기를 손바닥에 \"에취!\" 하려는 순간, 친구들과 화면 밖 아이가 \"팔꿈치!\" 알려 주면 팔꿈치로 쏙!",
  bau="공룡도 푹 자고 나면 튼튼해졌단다!",
@@ -116,7 +116,7 @@ EPS["ep42"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 43화 멈춰라 얼음! (멈춤 춤 놀이) ----------------
+# ---------------- 44화 멈춰라 얼음! (멈춤 춤 놀이) ----------------
 DRUM43 = "one big round PURPLE drum standing on the grass right in front of Grandpa Bau's face"
 # (2026-11-27 그림 확인) 북 무늬가 17화에서 달라짐(세모·노란 점) → 무늬를 못박음. 바우가 앞발을 턱에 대면 앞다리가 3개(S04·S16) → B4I.
 DRUMLOOK = (" The drum always looks the same: a BARREL-shaped drum, wider in the middle; a cream drum top; THICK CREAM bands at the top and at the bottom "
@@ -129,7 +129,7 @@ FREEZE = (" This is the freeze-dance game: they look clearly FROZEN, not cheerin
           "mouths closed tight in a small straight line, cheeks puffed out holding the breath, eyes wide open, nobody smiles with an open mouth, nobody laughs.")
 ONE = " One single picture, not a grid, not a collage, not several panels."
 EPS["ep43"] = dict(
- title="43화. 멈춰라 얼음! — 멈춤 춤 놀이", short="멈춰라 얼음!", song_id="freeze", song_short="얼음 춤",
+ title="44화. 멈춰라 얼음! — 멈춤 춤 놀이", short="멈춰라 얼음!", song_id="freeze", song_short="얼음 춤",
  theme="음악이 나오면 춤추고, 멈추면 '얼음!'. 듣고 몸을 멈추는 자기 조절 놀이. 화면 밖 아이도 같이 멈춰요.",
  twist="다들 얼음! 했는데 치키만 계속 빙글빙글… 다음엔 치키가 제일 먼저 꽁꽁 얼음! 화면 밖 친구도 얼음!",
  bau="공룡도 꼼짝 않고 숨어서 몸을 지켰단다!",
@@ -167,7 +167,7 @@ EPS["ep43"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 44화 나눠 먹어요! (귤 나누기) ----------------
+# ---------------- 45화 나눠 먹어요! (귤 나누기) ----------------
 BASKET44 = "one round woven ORANGE basket"
 TABLE44 = "THE SAME one wide low OVAL light-wooden table with a smooth plain top and four thick round wooden legs, standing on the grass (always this same oval table, never a small round stool)"
 def ROW44(n):
@@ -175,7 +175,7 @@ def ROW44(n):
     return (f"exactly {w} ({n}) small round bright-orange tangerines with little green leaves standing in ONE straight row side by side on the table top, "
             f"evenly spaced apart and not touching, easy to count from left to right ({', '.join(str(i) for i in range(1, n + 1))}); no other tangerines on the table")
 EPS["ep44"] = dict(
- title="44화. 나눠 먹어요! — 하나씩 나눠요", short="나눠 먹어요!", song_id="share", song_short="나눔 노래",
+ title="45화. 나눠 먹어요! — 하나씩 나눠요", short="나눠 먹어요!", song_id="share", song_short="나눔 노래",
  theme="나눠 먹기, 하나씩 세며 건네기(1~5). 나누면 모두 웃어요. 바우·토롱은 탁자 위 귤을 입으로.",
  twist="귤 다섯 개를 혼자 다 먹으려던 치키… 친구들 얼굴을 보고 \"하나씩 나눠 먹자!\" 그런데 마지막 하나는 치키 거! 다 같이 \"냠!\"",
  bau="공룡 엄마도 아기에게 먹이를 가져다줬단다!",
@@ -220,7 +220,7 @@ EPS["ep44"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 45화 화석 도서관 탐험! (바우 할아버지 공룡 상식 특집) ----------------
+# ---------------- 29화 화석 도서관 탐험! (바우 할아버지 공룡 상식 특집) ----------------
 LIB = ("INDOORS inside Grandpa Bau's fossil library: one big round cave room with soft cream walls, tall curved wooden bookshelves full of colorful books along the back wall, warm lamp light; "
        "NOT outdoors: no meadow, no open sky, no rainbow, no volcano. " + NODOLL)
 FOS = ("THE SAME three cute cream-colored clay fossil displays in every scene, each on one low round grey stone stand, in this fixed order from LEFT to RIGHT: "
@@ -231,7 +231,7 @@ EYE45 = ". The view is at eye level toward the fossils; the ceiling is out of vi
 HANG45 = ("; ONE big cute cream clay pteranodon fossil with wide wings and a pointed crest hangs from the ceiling on two thin ropes, high above the middle of the room "
           "(exactly one hanging fossil, always in the same place)")
 EPS["ep45"] = dict(
- title="45화. 화석 도서관 탐험! — 공룡 상식 특집", short="화석 도서관 탐험!", song_id="fossil", song_short="화석 노래",
+ title="29화. 화석 도서관 탐험! — 공룡 상식 특집", short="화석 도서관 탐험!", song_id="fossil", song_short="화석 노래",
  theme="바우 할아버지의 화석 도서관. 화석 세 개를 보고 우리 친구들과 닮은 진짜 공룡 맞히기(트리케라톱스·티라노사우루스·브라키오사우루스).",
  twist="뿔 셋 화석은 치키, 이빨 화석은 로로, 긴 목 화석은 토롱을 닮았어요! 그럼 피오를 닮은 화석은? 하늘을 올려다보면… 천장에 날개 화석!",
  bau="트리케라톱스는 뿔이 세 개였단다!",

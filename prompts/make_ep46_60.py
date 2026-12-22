@@ -14,7 +14,7 @@ import collections as _col, json as _json
 _p = Path(__file__).resolve().parent / "make_ep41_45.py"
 _src = _p.read_text(encoding="utf-8")
 _ns = {"__file__": str(_p)}
-exec(_src.split("\nEPS = {}\n\n# ---------------- 41화")[0], _ns)
+exec(_src.split("\nEPS = {}\n\n# ---------------- 43화")[0], _ns)
 img, vid, scenes, write, D, HOME, NODOLL, NEAR, MEADOW, CHEER, WAVE, BAU = (
     _ns[k] for k in ("img", "vid", "scenes", "write", "D", "HOME", "NODOLL", "NEAR", "MEADOW", "CHEER", "WAVE", "BAU"))
 

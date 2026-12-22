@@ -128,12 +128,12 @@ EPS["ep27"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 28화 우산 쓰고 첨벙첨벙 (비 오는 날) ----------------
+# ---------------- 30화 우산 쓰고 첨벙첨벙 (비 오는 날) ----------------
 RAIN = "On the meadow of the volcano-island village on a soft rainy day, gentle raindrops falling, a few small round puddles on the grass, grey-blue sky. "
 UMB = "Chiqui holds one ORANGE umbrella, Roro holds one YELLOW umbrella, Pio holds one small SKY-BLUE umbrella with one wing"
 BIGTREE = "THE SAME big round leafy green tree in every scene, with a wide umbrella-like crown of leaves"
 EPS["ep28"] = dict(
- title="28화. 우산 쓰고 첨벙첨벙! — 비 오는 날", short="우산 쓰고 첨벙첨벙!", song_id="rain", song_short="첨벙 노래",
+ title="30화. 우산 쓰고 첨벙첨벙! — 비 오는 날", short="우산 쓰고 첨벙첨벙!", song_id="rain", song_short="첨벙 노래",
  theme="비 오는 날 놀이(우산·물웅덩이), 친구 몸 색 우산. 토롱은 우산 대신 큰 나무가 우산!",
  twist="토롱 우산은 어디 있지? 토롱이 큰 나무 아래 쏙 — 나뭇잎이 커다란 우산이 돼요.",
  bau="공룡들도 큰 나무 밑에서 비를 피했단다!",
@@ -163,11 +163,11 @@ EPS["ep28"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 29화 쑥쑥 자라라 (씨앗 심기) ----------------
+# ---------------- 31화 쑥쑥 자라라 (씨앗 심기) ----------------
 POTS = ("THE SAME four small round clay flower pots in every scene, standing in ONE row on the grass, left to right as seen by the viewer: ORANGE pot, YELLOW pot, GREEN pot, SKY-BLUE pot, "
         "each filled with dark brown soil; every pot has the same one decoration in the middle of its front: one small cream-white five-petal flower with a round yellow center (no leaves, nothing else)")
 EPS["ep29"] = dict(
- title="29화. 쑥쑥 자라라! — 씨앗 심기", short="쑥쑥 자라라!", song_id="seed", song_short="씨앗 노래",
+ title="31화. 쑥쑥 자라라! — 씨앗 심기", short="쑥쑥 자라라!", song_id="seed", song_short="씨앗 노래",
  theme="씨앗 심기(흙 파기·덮기·물 주기·햇빛), 기다림. 화분은 친구 몸 색.",
  twist="친구들 화분엔 싹이 쏙! 그런데 치키 화분만 그대로… 물을 안 줬구나! 물을 주니 쑥!",
  bau="공룡들도 초록 잎을 냠냠 먹었단다!",
@@ -198,9 +198,9 @@ EPS["ep29"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 30화 치키가 말했어요! (따라 하기 놀이) ----------------
+# ---------------- 32화 치키가 말했어요! (따라 하기 놀이) ----------------
 EPS["ep30"] = dict(
- title="30화. 치키가 말했어요! — 따라 하기 놀이", short="치키가 말했어요!", song_id="copy", song_short="따라 하기",
+ title="32화. 치키가 말했어요! — 따라 하기 놀이", short="치키가 말했어요!", song_id="copy", song_short="따라 하기",
  theme="보고 따라 하기 몸 놀이(손 들기·꼬리 흔들기·빙글·쿵쿵), 화면 밖 아이도 같이.",
  twist="마지막 \"쉿! 잠자는 척!\" 다 같이 쿨쿨… 할아버지가 \"일어나라!\" 하자 모두 벌떡!",
  bau="공룡도 엄마 따라 걸음마를 배웠단다!",
@@ -229,12 +229,12 @@ EPS["ep30"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 31화 퐁퐁 비눗방울 ----------------
+# ---------------- 33화 퐁퐁 비눗방울 ----------------
 BOWL = "one big round PURPLE bowl of bubble soap on the grass"
 WAND31 = "each bubble wand is a simple short stick with ONE plain round ring loop at the top (no flower, star or heart shapes)"
 RING31 = "one big plain GREEN bubble ring on a short wooden stick stuck upright in the grass (the ring never floats in the air)"
 EPS["ep31"] = dict(
- title="31화. 퐁퐁 비눗방울! — 비눗방울 놀이", short="퐁퐁 비눗방울!", song_id="bubble", song_short="비눗방울",
+ title="33화. 퐁퐁 비눗방울! — 비눗방울 놀이", short="퐁퐁 비눗방울!", song_id="bubble", song_short="비눗방울",
  theme="비눗방울 불기·잡기·세기. 막대는 친구 몸 색. 토롱은 바닥에 세운 커다란 고리에 후~.",
  twist="하늘에 둥실 엄청 큰 비눗방울! 누가 만들었을까? 토롱이 목이 길어서 숨을 길~게 후~!",
  bau="공룡 알은 동글동글, 길쭉길쭉했단다!",
@@ -264,11 +264,11 @@ EPS["ep31"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 32화 둥둥 공룡 음악대 (악기) ----------------
+# ---------------- 34화 둥둥 공룡 음악대 (악기) ----------------
 INSTR = ("Roro's YELLOW hand drum, Torong's big GREEN floor drum standing on the grass, Pio's small SKY-BLUE recorder flute, Chiqui's pair of ORANGE maracas, "
          "and Grandpa Bau's big PURPLE floor drum standing on the grass")
 EPS["ep32"] = dict(
- title="32화. 둥둥 공룡 음악대! — 악기 놀이", short="둥둥 공룡 음악대!", song_id="band", song_short="음악대",
+ title="34화. 둥둥 공룡 음악대! — 악기 놀이", short="둥둥 공룡 음악대!", song_id="band", song_short="음악대",
  theme="악기 소리(북·큰북·피리·마라카스), 함께 연주. 악기는 친구 몸 색. 토롱은 꼬리로, 할아버지는 꼬리 곤봉으로 큰북!",
  twist="마지막에 \"쾅!\" 커다란 소리, 누구지? 할아버지 꼬리 곤봉이 보라 큰북을 쾅!",
  bau="안킬로사우루스 꼬리는 곤봉처럼 단단했단다!",
@@ -297,12 +297,12 @@ EPS["ep32"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 33화 미안해, 괜찮아 (사과·화해) ----------------
+# ---------------- 35화 미안해, 괜찮아 (사과·화해) ----------------
 FALLEN33 = "exactly THREE same-size YELLOW cube toy blocks (the same three cubes from the tower, no other blocks, no rectangles, no smaller pieces) lying scattered on the grass"
 TOWER4 = "the block tower: exactly three same-size YELLOW cube blocks stacked straight up with exactly one same-size ORANGE cube block on top (four cubes in total, no other blocks, no other colors, no arch or triangle)"
 TOWER = "one small tower of exactly three YELLOW square toy blocks stacked on the grass"
 EPS["ep33"] = dict(
- title="33화. 미안해, 괜찮아! — 사과와 화해", short="미안해, 괜찮아!", song_id="sorry", song_short="미안해 노래",
+ title="35화. 미안해, 괜찮아! — 사과와 화해", short="미안해, 괜찮아!", song_id="sorry", song_short="미안해 노래",
  theme="실수했을 때 \"미안해\", 받아 주는 \"괜찮아\", 함께 다시 하기.",
  twist="치키가 공을 쫓다 로로 블록 탑을 와르르… \"미안해!\" \"괜찮아!\" 둘이 같이 더 높이 쌓아요.",
  bau="공룡 친구들도 서로 도왔단다!",
@@ -330,10 +330,10 @@ EPS["ep33"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 34화 나 혼자 입을래! (모자 쓰기) ----------------
+# ---------------- 36화 나 혼자 입을래! (모자 쓰기) ----------------
 BENCH = ("one low light-wood bench by the door with five knitted pompom hats on it, left to right: a small ORANGE hat, a YELLOW hat, a GREEN hat, a tiny SKY-BLUE hat and one big PURPLE hat")
 EPS["ep34"] = dict(
- title="34화. 나 혼자 할래! — 모자 쓰기", short="나 혼자 할래!", song_id="myself", song_short="혼자서 노래",
+ title="36화. 나 혼자 할래! — 모자 쓰기", short="나 혼자 할래!", song_id="myself", song_short="혼자서 노래",
  theme="스스로 하기(모자 쓰기), 내 물건 알기. 모자는 친구 몸 색.",
  twist="치키가 혼자 쓴 모자가 너무 커서 앞이 깜깜! 할아버지 보라 모자였어요. 할아버지는 작은 주황 모자를 쓰고… 바꿔 써요!",
  bau="아기 공룡도 알에서 나와 쑥쑥 자랐단다!",
@@ -362,7 +362,7 @@ EPS["ep34"] = dict(
   WAVE(MEADOW, "안녕!", ", each wearing a pompom hat in their own body color (Grandpa Bau PURPLE)"),
  ]))
 
-# ---------------- 35화 빨간불 멈춰요 (교통안전) ----------------
+# ---------------- 37화 빨간불 멈춰요 (교통안전) ----------------
 ROAD = ("THE SAME crossing in every scene, always seen from the same camera: one straight smooth sandy road runs from the BOTTOM of the picture straight up into the distance in the MIDDLE of the frame, "
         "dividing the meadow into a LEFT grass side and a RIGHT grass side; a white-striped crosswalk goes across the road from the LEFT side to the RIGHT side in the front; "
         "TWO identical toy-like traffic lights on short wooden posts, one at EACH end of the crosswalk: one on the LEFT grass side and one on the RIGHT grass side, each with two round lights, RED on top and GREEN below; both lights always show the SAME color at the same time. "
@@ -374,7 +374,7 @@ def ALL5(where_side, focus=""):
     return (f"ALL FIVE friends are in this picture, together in one group on the {side} grass side: Grandpa Bau, Chiqui, Roro, Torong and Pio "
             f"(draw exactly one of each, nobody missing); the {empty} grass side and the road are empty of characters. {focus} ")
 EPS["ep35"] = dict(
- title="35화. 빨간불 멈춰요! — 길 건너기", short="빨간불 멈춰요!", song_id="traffic", song_short="신호등 노래",
+ title="37화. 빨간불 멈춰요! — 길 건너기", short="빨간불 멈춰요!", song_id="traffic", song_short="신호등 노래",
  theme="신호등(빨간불 멈춤·초록불 건넘), 좌우 살피기, 손잡고 건너기.",
  twist="치키가 공을 쫓아 길로 뛰어가려는데 빨간불! 친구들이 \"멈춰!\" 외치고 치키가 딱 멈춰요.",
  bau="공룡들도 무리 지어 천천히 함께 걸었단다!",
@@ -404,14 +404,14 @@ EPS["ep35"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 36화 고마워! (2026-11-25 새 주제 — 가을 낙엽은 prompts/keep_ep36_fall.py에 킵) ----------------
+# ---------------- 38화 고마워! (2026-11-25 새 주제 — 가을 낙엽은 prompts/keep_ep36_fall.py에 킵) ----------------
 ORTREE = ("THE SAME one tree on the meadow in every scene, exactly like the tree in the reference image: one straight thick light-brown trunk with soft ring lines, a small grey rock and green leafy plants at its base, "
           "topped by one tall layered crown of broad green leaves; exactly ONE round ORANGE mandarin fruit with two small green leaves hangs at the end of one short branch that sticks out to the upper LEFT from the top of the crown, "
           "far too high for Chiqui to reach but right at the height of Torong's mouth")
 BASKET = "one wide YELLOW woven basket full of round fruits standing on the grass"
 GLASSUP = "Grandpa Bau has the round glasses pushed UP on top of the head (resting above the eyebrows, clearly visible), NOT on the eyes"
 EPS["ep36"] = dict(
- title="36화. 고마워! — 도와주고 고마워요", short="고마워!", song_id="thanks", song_short="고마워 노래",
+ title="38화. 고마워! — 도와주고 고마워요", short="고마워!", song_id="thanks", song_short="고마워 노래",
  theme="친구를 도와주기, 도움을 받으면 \"고마워!\" 말하기.",
  twist="바우 할아버지가 안경을 찾아요… 어디 있지? 머리 위에! 피오가 부리로 살짝 내려 주자 \"고마워!\"",
  bau="브라키오사우루스는 긴 목으로 높은 잎을 먹었단다!",
@@ -448,10 +448,10 @@ EPS["ep36"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 37화 구름 모양 찾기 ----------------
+# ---------------- 39화 구름 모양 찾기 ----------------
 SKYM = "On the soft green hill of the village under a bright blue sky with big fluffy white clouds. "
 EPS["ep37"] = dict(
- title="37화. 구름 모양 찾기! — 상상 놀이", short="구름 모양 찾기!", song_id="cloud", song_short="구름 노래",
+ title="39화. 구름 모양 찾기! — 상상 놀이", short="구름 모양 찾기!", song_id="cloud", song_short="구름 노래",
  theme="하늘 보기, 구름 모양 상상(알·긴 목·하트), 말로 표현하기.",
  twist="뿔이 세 개 달린 구름이 둥실! 누구 같아요? 치키 구름!",
  bau="구름이 비를 내려 공룡 숲을 키웠단다!",
@@ -494,10 +494,10 @@ EPS["ep37"] = dict(
   WAVE(SKYM.replace("bright blue sky", "soft pink sunset sky") + "SAME soft pink sunset sky, same warm golden evening light and same hill as the reference image (the previous scene); NOT a blue daytime sky. ", "안녕!"),
  ]))
 
-# ---------------- 38화 할아버지, 사랑해요 (카드 만들기) ----------------
+# ---------------- 40화 할아버지, 사랑해요 (카드 만들기) ----------------
 CARD = ("one big cream-white paper card lying flat on a low wooden table; the four drawing spots on it are fixed: top-left, top-right, bottom-left, bottom-right")
 EPS["ep38"] = dict(
- title="38화. 할아버지, 사랑해요! — 마음 전하기", short="할아버지, 사랑해요!", song_id="love", song_short="사랑해요",
+ title="40화. 할아버지, 사랑해요! — 마음 전하기", short="할아버지, 사랑해요!", song_id="love", song_short="사랑해요",
  theme="고마운 사람에게 마음 전하기, 카드 만들기. 친구마다 몸 색 하트.",
  twist="쿨쿨 자는 할아버지 몰래 만든 카드! 할아버지가 깨어나 카드를 보고 눈물 글썽… 다 같이 꼬옥!",
  bau="공룡 엄마 아빠도 아기 공룡을 지켜 줬단다!",
@@ -538,11 +538,11 @@ EPS["ep38"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 39화 별 하나 나 하나 (밤하늘·세기) ----------------
+# ---------------- 41화 별 하나 나 하나 (밤하늘·세기) ----------------
 NIGHT = "On the soft hill of the village at night, deep blue sky, a calm glow over the far volcano, round cave houses with warm windows. "
 # (2026-11-27, 사용자: 돗자리가 생겼다 없어졌다 → 처음부터 돗자리 없이) S05·S07·S17만 다시 만든다.
 EPS["ep39"] = dict(
- title="39화. 별 하나 나 하나! — 별 세기", short="별 하나 나 하나!", song_id="star", song_short="별 노래",
+ title="41화. 별 하나 나 하나! — 별 세기", short="별 하나 나 하나!", song_id="star", song_short="별 노래",
  theme="밤하늘 별 하나~다섯 세기, 별똥별 소원 빌기, 잠자리 인사.",
  twist="별을 다 세었는데 슝~ 별똥별! 다 같이 눈 감고 소원: \"계속 계속 친구 해 주세요!\"",
  bau="공룡 시대에도 밤하늘에 별이 반짝였단다!",
@@ -571,12 +571,12 @@ EPS["ep39"] = dict(
   WAVE(NIGHT, "잘 자!"),
  ]))
 
-# ---------------- 40화 치키 타운 대축제 (40화 특집) ----------------
+# ---------------- 42화 치키 타운 대축제 (40화 특집) ----------------
 LANT = ("THE SAME string of exactly five round paper lanterns hanging between two wooden posts across the village square, left to right as seen by the viewer: "
         "ORANGE, YELLOW, GREEN, SKY-BLUE, PURPLE")
 SQUARE = "In the village square in the evening, soft purple-orange sky, round cave houses around. "
 EPS["ep40"] = dict(
- title="40화. 치키 타운 대축제! — 40화 특집", short="치키 타운 대축제!", song_id="festival", song_short="축제 노래",
+ title="42화. 치키 타운 대축제! — 40화 특집", short="치키 타운 대축제!", song_id="festival", song_short="축제 노래",
  theme="40화 기념 축제: 등불 켜기, 친구마다 장기자랑(춤·흔들흔들·빙글·노래), 다 함께.",
  twist="등불이 하나씩 켜지는데 보라 등불만 깜깜… 다 같이 \"하나 둘 셋!\" 외치면 할아버지 보라 등불도 반짝!",
  bau="공룡들도 함께 모여 살았단다!",
