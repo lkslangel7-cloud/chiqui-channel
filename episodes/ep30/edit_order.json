@@ -1,6 +1,6 @@
 {
   "title": "31화 치키가 말했어요!",
-  "length": 159.5,
+  "length": 157.5,
   "draft": "완성",
   "video": [
     {
@@ -47,17 +47,17 @@
     },
     {
       "start": 28.5,
+      "file": "clips/ep30_s05.mp4",
+      "from": 0.4,
+      "dur": 3.5,
+      "note": "S05"
+    },
+    {
+      "start": 32.0,
       "file": "clips/ep30_s06.mp4",
       "from": 0,
       "dur": 5,
       "note": "S06"
-    },
-    {
-      "start": 33.5,
-      "file": "clips/ep30_s05.mp4",
-      "from": 0,
-      "dur": 3.5,
-      "note": "S05"
     },
     {
       "start": 37.0,
@@ -175,32 +175,32 @@
       "start": 121.0,
       "file": "clips/ep30_s14.mp4",
       "from": 0,
-      "dur": 6.5,
+      "dur": 4.5,
       "note": "S14"
     },
     {
-      "start": 127.5,
+      "start": 125.5,
       "file": "clips/ep30_s15.mp4",
       "from": 1.0,
       "dur": 5.5,
       "note": "S15"
     },
     {
-      "start": 133.0,
+      "start": 131.0,
       "file": "clips/ep30_s04.mp4",
       "from": 0.5,
       "dur": 6.5,
       "note": "S04"
     },
     {
-      "start": 139.5,
+      "start": 137.5,
       "file": "../ep04/clips/ep04_s20.mp4",
       "from": 0,
       "dur": 10,
       "note": "엔딩 춤 (4화)"
     },
     {
-      "start": 149.5,
+      "start": 147.5,
       "file": "../ep05/clips/ep05_s18.mp4",
       "from": 0,
       "dur": 10,
@@ -246,31 +246,25 @@
       "text": "잠자는 척!"
     },
     {
-      "at": 122.0,
-      "audio": "audio/ko/07b_narr.wav",
-      "who": "내레이션",
-      "text": "쿨쿨…"
-    },
-    {
-      "at": 126.5,
+      "at": 124.5,
       "audio": "audio/ko/08_bau.wav",
       "who": "바우 할아버지",
       "text": "일어나라!"
     },
     {
-      "at": 128.6,
+      "at": 126.6,
       "audio": "audio/ko/09_all.wav",
       "who": "모두",
       "text": "와아~"
     },
     {
-      "at": 133.6,
+      "at": 131.6,
       "audio": "audio/ko/10_bau.wav",
       "who": "바우 할아버지",
       "text": "공룡도 엄마 따라 걸음마를 배웠단다!"
     },
     {
-      "at": 157.1,
+      "at": 155.1,
       "audio": "audio/ko/11_chiqui.wav",
       "who": "치키",
       "text": "안녕!"
@@ -309,7 +303,7 @@
       "file": "../ep01/audio/songs/bgm.wav",
       "at": 114.0,
       "from": 0,
-      "dur": 25.9,
+      "dur": 23.9,
       "volume": 0.3,
       "fade_in": 1.5,
       "fade_out": 1.5,
@@ -317,7 +311,7 @@
     },
     {
       "file": "../ep01/audio/songs/ending.wav",
-      "at": 139.9,
+      "at": 137.9,
       "from": 0,
       "dur": 19.56,
       "volume": 0.9,
@@ -466,23 +460,23 @@
       "text": "치키치키 따라 해!"
     },
     {
-      "at": 139.9,
-      "end": 143.3,
+      "at": 137.9,
+      "end": 141.3,
       "text": "오늘도 재밌었지? (응!)"
     },
     {
-      "at": 143.3,
-      "end": 146.3,
+      "at": 141.3,
+      "end": 144.3,
       "text": "바우 할아버지도 (허허!)"
     },
     {
-      "at": 146.3,
-      "end": 151.3,
+      "at": 144.3,
+      "end": 149.3,
       "text": "안녕! 바이바이! 아디오스!"
     },
     {
-      "at": 151.3,
-      "end": 155.4,
+      "at": 149.3,
+      "end": 153.4,
       "text": "내일 또 만나요, 크앙!"
     }
   ],
