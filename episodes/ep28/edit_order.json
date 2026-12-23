@@ -1,0 +1,472 @@
+{
+  "title": "29화 우산 쓰고 첨벙첨벙!",
+  "length": 163.0,
+  "draft": "완성",
+  "video": [
+    {
+      "start": 0,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "오프닝 (1화)"
+    },
+    {
+      "start": 3.5,
+      "file": "../ep01/clips/ep01_v03.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "오프닝 다섯 친구 (1화)"
+    },
+    {
+      "start": 13.5,
+      "file": "../ep01/clips/ep01_v04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "오프닝 점프 (1화)"
+    },
+    {
+      "start": 18.5,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 3.5,
+      "dur": 1.5,
+      "note": "오프닝 마을 (1화)"
+    },
+    {
+      "start": 20,
+      "file": "clips/ep28_s02.mp4",
+      "from": 0,
+      "dur": 4.5,
+      "note": "S02"
+    },
+    {
+      "start": 24.5,
+      "file": "clips/ep28_s03.mp4",
+      "from": 0,
+      "dur": 4,
+      "note": "S03"
+    },
+    {
+      "start": 28.5,
+      "file": "clips/ep28_s05.mp4",
+      "from": 5.5,
+      "dur": 4.5,
+      "note": "S05"
+    },
+    {
+      "start": 33.0,
+      "file": "clips/ep28_s07.mp4",
+      "from": 4.0,
+      "dur": 5.5,
+      "note": "S07"
+    },
+    {
+      "start": 38.5,
+      "file": "clips/ep28_s12.mp4",
+      "from": 4.0,
+      "dur": 3,
+      "note": "S12"
+    },
+    {
+      "start": 41.5,
+      "file": "clips/ep28_s13.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "S13"
+    },
+    {
+      "start": 45.0,
+      "file": "clips/ep28_s14.mp4",
+      "from": 0,
+      "dur": 5.5,
+      "note": "S14"
+    },
+    {
+      "start": 50.5,
+      "file": "clips/ep28_s15.mp4",
+      "from": 0,
+      "dur": 7,
+      "note": "S15"
+    },
+    {
+      "start": 57.5,
+      "file": "clips/ep28_s05.mp4",
+      "from": 0,
+      "dur": 4.3,
+      "note": "S05 앞 우산 빙글 (노래 첫 후렴)"
+    },
+    {
+      "start": 61.8,
+      "file": "clips/ep28_s10.mp4",
+      "from": 5.5,
+      "dur": 4.4,
+      "note": "S10 뒤 피오 첨벙 (노래 첫 후렴 '첨벙첨벙')"
+    },
+    {
+      "start": 66.2,
+      "file": "clips/ep28_s03.mp4",
+      "from": 4.5,
+      "dur": 3.2,
+      "note": "S03 뒤 치키 웃음 (노래 첫 후렴 '비가 와도 신나요')"
+    },
+    {
+      "start": 69.4,
+      "file": "clips/ep28_s07.mp4",
+      "from": 4.6,
+      "dur": 2.6,
+      "note": "S07 첨벙 (노래 첫 후렴 '치키치키 첨벙')"
+    },
+    {
+      "start": 72.0,
+      "file": "clips/ep28_s09.mp4",
+      "from": 0,
+      "dur": 10.0,
+      "note": "S09 로로 (노래 1절)"
+    },
+    {
+      "start": 82.0,
+      "file": "clips/ep28_s06.mp4",
+      "from": 0,
+      "dur": 1.7,
+      "note": "S06 웅덩이 (노래 1절 '물웅덩이')"
+    },
+    {
+      "start": 83.7,
+      "file": "clips/ep28_s09.mp4",
+      "from": 7.5,
+      "dur": 2.5,
+      "note": "S09 뒤 로로 첨벙 (노래 1절 '첨벙')"
+    },
+    {
+      "start": 86.2,
+      "file": "clips/ep28_s10.mp4",
+      "from": 0,
+      "dur": 9.6,
+      "note": "S10 피오 (노래 2절)"
+    },
+    {
+      "start": 95.8,
+      "file": "clips/ep28_s06.mp4",
+      "from": 3.0,
+      "dur": 1.9,
+      "note": "S06 웅덩이 (노래 2절 '물웅덩이')"
+    },
+    {
+      "start": 97.7,
+      "file": "clips/ep28_s10.mp4",
+      "from": 6.0,
+      "dur": 2.7,
+      "note": "S10 뒤 피오 첨벙 (노래 2절 '첨벙')"
+    },
+    {
+      "start": 100.4,
+      "file": "clips/ep28_s11.mp4",
+      "from": 0,
+      "dur": 10.0,
+      "note": "S11 치키 (노래 3절)"
+    },
+    {
+      "start": 110.4,
+      "file": "clips/ep28_s06.mp4",
+      "from": 6.0,
+      "dur": 1.7,
+      "note": "S06 웅덩이 (노래 3절 '물웅덩이')"
+    },
+    {
+      "start": 112.1,
+      "file": "clips/ep28_s11.mp4",
+      "from": 6.0,
+      "dur": 2.5,
+      "note": "S11 뒤 치키 첨벙 (노래 3절 '첨벙')"
+    },
+    {
+      "start": 114.6,
+      "file": "clips/ep28_s12.mp4",
+      "from": 0,
+      "dur": 4.6,
+      "note": "S12 토롱 (노래 4절 '토롱 우산은 어디 있지')"
+    },
+    {
+      "start": 119.2,
+      "file": "clips/ep28_s15.mp4",
+      "from": 2.7,
+      "dur": 7.3,
+      "note": "S15 큰 나무 아래 (노래 4절 '나뭇잎 우산')"
+    },
+    {
+      "start": 126.5,
+      "file": "clips/ep28_s16.mp4",
+      "from": 3.5,
+      "dur": 6.5,
+      "note": "S16"
+    },
+    {
+      "start": 133.0,
+      "file": "clips/ep28_s17.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "S17"
+    },
+    {
+      "start": 143.0,
+      "file": "../ep04/clips/ep04_s20.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 춤 (4화)"
+    },
+    {
+      "start": 153.0,
+      "file": "../ep05/clips/ep05_s18.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+      "speed": 1.0
+    }
+  ],
+  "lines": [
+    {
+      "at": 20.8,
+      "audio": "audio/ko/01_narr.wav",
+      "who": "내레이션",
+      "text": "톡톡, 비가 와요."
+    },
+    {
+      "at": 25.0,
+      "audio": "audio/ko/02_chiqui.wav",
+      "who": "치키",
+      "text": "우산 쓰고 놀자!"
+    },
+    {
+      "at": 31.0,
+      "audio": "audio/ko/03_all.wav",
+      "who": "모두",
+      "text": "좋아!"
+    },
+    {
+      "at": 36.8,
+      "audio": "audio/ko/04_chiqui.wav",
+      "who": "치키",
+      "text": "첨벙첨벙!"
+    },
+    {
+      "at": 45.3,
+      "audio": "audio/ko/05_narr.wav",
+      "who": "내레이션",
+      "text": "토롱 우산은 어디 있을까?"
+    },
+    {
+      "at": 51.0,
+      "audio": "audio/ko/06_torong.wav",
+      "who": "토롱",
+      "text": "여기 있지!"
+    },
+    {
+      "at": 53.6,
+      "audio": "audio/ko/07_all.wav",
+      "who": "모두",
+      "text": "나뭇잎 우산!"
+    },
+    {
+      "at": 128.1,
+      "audio": "audio/ko/08_bau.wav",
+      "who": "바우 할아버지",
+      "text": "공룡들도 큰 나무 밑에서 비를 피했단다!"
+    },
+    {
+      "at": 160.6,
+      "audio": "audio/ko/11_chiqui.wav",
+      "who": "치키",
+      "text": "안녕!"
+    }
+  ],
+  "music": [
+    {
+      "file": "../ep01/audio/songs/opening.wav",
+      "at": 0,
+      "from": 0,
+      "dur": 20.36,
+      "volume": 0.9,
+      "fade_out": 0.5,
+      "note": "오프닝 주제가"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 20,
+      "from": 0,
+      "dur": 38.1,
+      "volume": 0.3,
+      "fade_in": 1,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "audio/songs/umbrella_song_suno.wav",
+      "at": 57.5,
+      "from": 1.85,
+      "dur": 69.0,
+      "volume": 0.9,
+      "fade_out": 1,
+      "note": "노래"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 126.5,
+      "from": 0,
+      "dur": 16.9,
+      "volume": 0.3,
+      "fade_in": 1.5,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "../ep01/audio/songs/ending.wav",
+      "at": 143.4,
+      "from": 0,
+      "dur": 19.56,
+      "volume": 0.9,
+      "note": "엔딩 주제가"
+    }
+  ],
+  "captions": [
+    {
+      "at": 0,
+      "end": 3.6,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 3.6,
+      "end": 6.0,
+      "text": "뿔이 셋 치키 (치키!)"
+    },
+    {
+      "at": 6.0,
+      "end": 8.3,
+      "text": "크앙 크앙 로로 (로로!)"
+    },
+    {
+      "at": 8.3,
+      "end": 10.8,
+      "text": "목이 쭈욱 토롱 (토롱!)"
+    },
+    {
+      "at": 10.8,
+      "end": 13.2,
+      "text": "하늘 슝슝 피오 (피오!)"
+    },
+    {
+      "at": 13.2,
+      "end": 15.3,
+      "text": "안경 쓴 바우 할아버지 (허허!)"
+    },
+    {
+      "at": 15.3,
+      "end": 17.9,
+      "text": "공룡 마을 친구들"
+    },
+    {
+      "at": 17.9,
+      "end": 20.3,
+      "text": "치키치키 출발!"
+    },
+    {
+      "at": 58.9,
+      "end": 61.7,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 61.7,
+      "end": 66.3,
+      "text": "우산 쓰고 첨벙첨벙 (첨벙!)"
+    },
+    {
+      "at": 66.3,
+      "end": 69.5,
+      "text": "비가 와도 신나요"
+    },
+    {
+      "at": 69.5,
+      "end": 72.2,
+      "text": "치키치키 첨벙!"
+    },
+    {
+      "at": 72.2,
+      "end": 76.7,
+      "text": "노란 우산 빙글빙글"
+    },
+    {
+      "at": 76.7,
+      "end": 82.4,
+      "text": "크앙! 로로가 첨벙"
+    },
+    {
+      "at": 82.4,
+      "end": 85.9,
+      "text": "물웅덩이 (첨벙!)"
+    },
+    {
+      "at": 86.4,
+      "end": 90.8,
+      "text": "하늘색 우산 팔랑팔랑"
+    },
+    {
+      "at": 90.8,
+      "end": 96.0,
+      "text": "슝~ 피오가 첨벙"
+    },
+    {
+      "at": 96.0,
+      "end": 100.1,
+      "text": "물웅덩이 (첨벙!)"
+    },
+    {
+      "at": 100.6,
+      "end": 105.0,
+      "text": "주황 우산 동글동글"
+    },
+    {
+      "at": 105.0,
+      "end": 110.6,
+      "text": "치키도 첨벙"
+    },
+    {
+      "at": 110.6,
+      "end": 114.3,
+      "text": "물웅덩이 (첨벙!)"
+    },
+    {
+      "at": 114.7,
+      "end": 119.4,
+      "text": "토롱 우산은 어디 있지?"
+    },
+    {
+      "at": 119.4,
+      "end": 123.0,
+      "text": "큰 나무 아래 쏙 (쏙!)"
+    },
+    {
+      "at": 123.0,
+      "end": 126.1,
+      "text": "나뭇잎 우산 (우산!)"
+    },
+    {
+      "at": 143.4,
+      "end": 146.8,
+      "text": "오늘도 재밌었지? (응!)"
+    },
+    {
+      "at": 146.8,
+      "end": 149.8,
+      "text": "바우 할아버지도 (허허!)"
+    },
+    {
+      "at": 149.8,
+      "end": 154.8,
+      "text": "안녕! 바이바이! 아디오스!"
+    },
+    {
+      "at": 154.8,
+      "end": 158.9,
+      "text": "내일 또 만나요, 크앙!"
+    }
+  ],
+  "sfx_suggestions": []
+}
