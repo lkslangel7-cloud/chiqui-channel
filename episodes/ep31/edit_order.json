@@ -1,0 +1,513 @@
+{
+  "title": "30화 퐁퐁 비눗방울!",
+  "length": 157.8,
+  "draft": "완성",
+  "video": [
+    {
+      "start": 0,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "오프닝 (1화)"
+    },
+    {
+      "start": 3.5,
+      "file": "../ep01/clips/ep01_v03.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "오프닝 다섯 친구 (1화)"
+    },
+    {
+      "start": 13.5,
+      "file": "../ep01/clips/ep01_v04.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "오프닝 점프 (1화)"
+    },
+    {
+      "start": 18.5,
+      "file": "../ep01/clips/ep01_v01.mp4",
+      "from": 3.5,
+      "dur": 1.5,
+      "note": "오프닝 마을 (1화)"
+    },
+    {
+      "start": 20,
+      "file": "clips/ep31_s02.mp4",
+      "from": 0,
+      "dur": 4.5,
+      "note": "S02"
+    },
+    {
+      "start": 24.5,
+      "file": "clips/ep31_s03.mp4",
+      "from": 0.8,
+      "dur": 3,
+      "note": "S03"
+    },
+    {
+      "start": 27.5,
+      "file": "clips/ep31_s04.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "S04"
+    },
+    {
+      "start": 31.0,
+      "file": "clips/ep31_s05.mp4",
+      "from": 0,
+      "dur": 5,
+      "note": "S05"
+    },
+    {
+      "start": 36.0,
+      "file": "clips/ep31_s06.mp4",
+      "from": 0,
+      "dur": 3.5,
+      "note": "S06"
+    },
+    {
+      "start": 39.5,
+      "file": "clips/ep31_s07.mp4",
+      "from": 0.5,
+      "dur": 5.5,
+      "note": "S07"
+    },
+    {
+      "start": 45.0,
+      "file": "clips/ep31_s17.mp4",
+      "from": 0,
+      "dur": 2.5,
+      "note": "S17 (노래 첫 후렴)"
+    },
+    {
+      "start": 47.5,
+      "file": "clips/ep31_s06.mp4",
+      "from": 6.5,
+      "dur": 2.1,
+      "note": "S06 (노래 첫 후렴)"
+    },
+    {
+      "start": 49.6,
+      "file": "clips/ep31_s05.mp4",
+      "from": 0,
+      "dur": 2.8,
+      "note": "S05 (노래 첫 후렴 '후~ 불면')"
+    },
+    {
+      "start": 52.4,
+      "file": "clips/ep31_s12.mp4",
+      "from": 0,
+      "dur": 6.0,
+      "note": "S12 (노래 첫 후렴 '치키치키 퐁퐁')"
+    },
+    {
+      "start": 58.4,
+      "file": "clips/ep31_s06.mp4",
+      "from": 1.0,
+      "dur": 4.0,
+      "note": "S06 (노래 1절 '후~ 불면 퐁퐁')"
+    },
+    {
+      "start": 62.4,
+      "file": "clips/ep31_s09.mp4",
+      "from": 0,
+      "dur": 4.9,
+      "note": "S09 (노래 1절 로로)"
+    },
+    {
+      "start": 67.3,
+      "file": "clips/ep31_s10.mp4",
+      "from": 0,
+      "dur": 6.9,
+      "note": "S10 (노래 2절 토롱)"
+    },
+    {
+      "start": 74.2,
+      "file": "clips/ep31_s13.mp4",
+      "from": 0,
+      "dur": 3.6,
+      "note": "S13 (노래 2절 '커다란 방울')"
+    },
+    {
+      "start": 77.8,
+      "file": "clips/ep31_s07.mp4",
+      "from": 1.0,
+      "dur": 2.5,
+      "note": "S07 (노래 3절 '팡팡 터뜨려요')"
+    },
+    {
+      "start": 80.3,
+      "file": "clips/ep31_s11.mp4",
+      "from": 1.3,
+      "dur": 7.7,
+      "note": "S11 (노래 3절 피오 콕)"
+    },
+    {
+      "start": 88.0,
+      "file": "clips/ep31_s05.mp4",
+      "from": 4.6,
+      "dur": 2.2,
+      "note": "S05 (노래 4절 치키)"
+    },
+    {
+      "start": 90.2,
+      "file": "clips/ep31_s17.mp4",
+      "from": 3.0,
+      "dur": 1.8,
+      "note": "S17 (노래 4절 '방울방울')"
+    },
+    {
+      "start": 92.0,
+      "file": "clips/ep31_s06.mp4",
+      "from": 4.0,
+      "dur": 5.2,
+      "note": "S06 (노래 4절 '하늘 높이 둥실')"
+    },
+    {
+      "start": 97.2,
+      "file": "clips/ep31_s12.mp4",
+      "from": 6.0,
+      "dur": 2.6,
+      "note": "S12 (노래 끝 후렴)"
+    },
+    {
+      "start": 99.8,
+      "file": "clips/ep31_s09.mp4",
+      "from": 4.0,
+      "dur": 2.4,
+      "note": "S09 (노래 끝 후렴 '퐁퐁 비눗방울')"
+    },
+    {
+      "start": 102.2,
+      "file": "clips/ep31_s10.mp4",
+      "from": 2.5,
+      "dur": 2.6,
+      "note": "S10 (노래 끝 후렴 '둥실둥실')"
+    },
+    {
+      "start": 104.8,
+      "file": "clips/ep31_s07.mp4",
+      "from": 6.0,
+      "dur": 2.2,
+      "note": "S07 (노래 끝 후렴 '치키치키 퐁퐁')"
+    },
+    {
+      "start": 107.0,
+      "file": "clips/ep31_s17.mp4",
+      "from": 2.5,
+      "dur": 7.0,
+      "note": "S17 (노래 끝 반주)"
+    },
+    {
+      "start": 114.0,
+      "file": "clips/ep31_s13.mp4",
+      "from": 0,
+      "dur": 5.5,
+      "note": "S13"
+    },
+    {
+      "start": 119.5,
+      "file": "clips/ep31_s14.mp4",
+      "from": 0,
+      "dur": 6.3,
+      "note": "S14"
+    },
+    {
+      "start": 125.8,
+      "file": "clips/ep31_s15.mp4",
+      "from": 0,
+      "dur": 5.5,
+      "note": "S15"
+    },
+    {
+      "start": 131.3,
+      "file": "clips/ep31_s16.mp4",
+      "from": 0,
+      "dur": 6.5,
+      "note": "S16"
+    },
+    {
+      "start": 137.8,
+      "file": "../ep04/clips/ep04_s20.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 춤 (4화)"
+    },
+    {
+      "start": 147.8,
+      "file": "../ep05/clips/ep05_s18.mp4",
+      "from": 0,
+      "dur": 10,
+      "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+      "speed": 1.0
+    }
+  ],
+  "lines": [
+    {
+      "at": 20.7,
+      "audio": "audio/ko/01_bau.wav",
+      "who": "바우 할아버지",
+      "text": "비눗방울 놀이 하자!"
+    },
+    {
+      "at": 25.0,
+      "audio": "audio/ko/02_all.wav",
+      "who": "모두",
+      "text": "좋아!"
+    },
+    {
+      "at": 31.1,
+      "audio": "audio/ko/03_chiqui.wav",
+      "who": "치키",
+      "text": "후~"
+    },
+    {
+      "at": 40.0,
+      "audio": "audio/ko/04_chiqui.wav",
+      "who": "치키",
+      "text": "퐁퐁!"
+    },
+    {
+      "at": 114.8,
+      "audio": "audio/ko/07_all.wav",
+      "who": "모두",
+      "text": "와아~"
+    },
+    {
+      "at": 119.8,
+      "audio": "audio/ko/05_narr.wav",
+      "who": "내레이션",
+      "text": "커다란 비눗방울은 누가 만들었을까?"
+    },
+    {
+      "at": 126.4,
+      "audio": "audio/ko/06_torong.wav",
+      "who": "토롱",
+      "text": "내가 했지!"
+    },
+    {
+      "at": 131.9,
+      "audio": "audio/ko/08_bau.wav",
+      "who": "바우 할아버지",
+      "text": "공룡 알은 동글동글, 길쭉길쭉했단다!"
+    },
+    {
+      "at": 155.4,
+      "audio": "audio/ko/11_chiqui.wav",
+      "who": "치키",
+      "text": "안녕!"
+    }
+  ],
+  "music": [
+    {
+      "file": "../ep01/audio/songs/opening.wav",
+      "at": 0,
+      "from": 0,
+      "dur": 20.36,
+      "volume": 0.9,
+      "fade_out": 0.5,
+      "note": "오프닝 주제가"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 20,
+      "from": 0,
+      "dur": 25.6,
+      "volume": 0.3,
+      "fade_in": 1,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "audio/songs/bubble_song_suno.wav",
+      "at": 45.0,
+      "from": 0,
+      "dur": 69.0,
+      "volume": 0.9,
+      "fade_out": 1,
+      "note": "노래"
+    },
+    {
+      "file": "../ep01/audio/songs/bgm.wav",
+      "at": 114.0,
+      "from": 0,
+      "dur": 24.2,
+      "volume": 0.3,
+      "fade_in": 1.5,
+      "fade_out": 1.5,
+      "note": "배경음악"
+    },
+    {
+      "file": "../ep01/audio/songs/ending.wav",
+      "at": 138.2,
+      "from": 0,
+      "dur": 19.56,
+      "volume": 0.9,
+      "note": "엔딩 주제가"
+    }
+  ],
+  "captions": [
+    {
+      "at": 0,
+      "end": 3.6,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 3.6,
+      "end": 6.0,
+      "text": "뿔이 셋 치키 (치키!)"
+    },
+    {
+      "at": 6.0,
+      "end": 8.3,
+      "text": "크앙 크앙 로로 (로로!)"
+    },
+    {
+      "at": 8.3,
+      "end": 10.8,
+      "text": "목이 쭈욱 토롱 (토롱!)"
+    },
+    {
+      "at": 10.8,
+      "end": 13.2,
+      "text": "하늘 슝슝 피오 (피오!)"
+    },
+    {
+      "at": 13.2,
+      "end": 15.3,
+      "text": "안경 쓴 바우 할아버지 (허허!)"
+    },
+    {
+      "at": 15.3,
+      "end": 17.9,
+      "text": "공룡 마을 친구들"
+    },
+    {
+      "at": 17.9,
+      "end": 20.3,
+      "text": "치키치키 출발!"
+    },
+    {
+      "at": 45.4,
+      "end": 47.6,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 47.6,
+      "end": 49.7,
+      "text": "퐁퐁 비눗방울 (퐁퐁!)"
+    },
+    {
+      "at": 49.7,
+      "end": 52.5,
+      "text": "후~ 불면 둥실둥실"
+    },
+    {
+      "at": 52.5,
+      "end": 55.3,
+      "text": "치키치키 퐁퐁!"
+    },
+    {
+      "at": 59.0,
+      "end": 63.0,
+      "text": "후~ 불면 퐁퐁"
+    },
+    {
+      "at": 63.0,
+      "end": 65.7,
+      "text": "크앙! 로로가 후~"
+    },
+    {
+      "at": 65.7,
+      "end": 67.0,
+      "text": "노란 막대 (퐁!)"
+    },
+    {
+      "at": 67.6,
+      "end": 71.9,
+      "text": "후~ 길게 불면"
+    },
+    {
+      "at": 71.9,
+      "end": 74.2,
+      "text": "쭈욱~ 토롱이 후~"
+    },
+    {
+      "at": 74.2,
+      "end": 77.5,
+      "text": "커다란 방울 (우와!)"
+    },
+    {
+      "at": 78.2,
+      "end": 80.4,
+      "text": "팡팡 터뜨려요"
+    },
+    {
+      "at": 80.4,
+      "end": 82.9,
+      "text": "슝~ 피오가 콕"
+    },
+    {
+      "at": 82.9,
+      "end": 87.7,
+      "text": "하나 둘 셋 (팡!)"
+    },
+    {
+      "at": 88.3,
+      "end": 90.3,
+      "text": "치키도 후~"
+    },
+    {
+      "at": 90.3,
+      "end": 92.1,
+      "text": "방울방울 (퐁퐁!)"
+    },
+    {
+      "at": 92.1,
+      "end": 96.9,
+      "text": "하늘 높이 (둥실!)"
+    },
+    {
+      "at": 97.5,
+      "end": 100.0,
+      "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+    },
+    {
+      "at": 100.0,
+      "end": 102.3,
+      "text": "퐁퐁 비눗방울 (퐁퐁!)"
+    },
+    {
+      "at": 102.3,
+      "end": 104.9,
+      "text": "후~ 불면 둥실둥실"
+    },
+    {
+      "at": 104.9,
+      "end": 107.2,
+      "text": "치키치키 퐁퐁!"
+    },
+    {
+      "at": 138.2,
+      "end": 141.6,
+      "text": "오늘도 재밌었지? (응!)"
+    },
+    {
+      "at": 141.6,
+      "end": 144.6,
+      "text": "바우 할아버지도 (허허!)"
+    },
+    {
+      "at": 144.6,
+      "end": 149.6,
+      "text": "안녕! 바이바이! 아디오스!"
+    },
+    {
+      "at": 149.6,
+      "end": 153.7,
+      "text": "내일 또 만나요, 크앙!"
+    }
+  ],
+  "sfx_suggestions": []
+}

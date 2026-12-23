@@ -1,0 +1,39 @@
+{
+ "segments": [
+  {
+   "file": "output/ep31_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep31_ko_v1_hq_nosubs.srt",
+   "from": 97.3,
+   "to": 99.4,
+   "label": ""
+  },
+  {
+   "file": "output/ep31_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep31_ko_v1_hq_nosubs.srt",
+   "from": 102.6,
+   "to": 105.8,
+   "label": ""
+  },
+  {
+   "file": "output/ep31_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep31_ko_v1_hq_nosubs.srt",
+   "from": 0,
+   "to": 3.0,
+   "label": ""
+  },
+  {
+   "file": "episodes/ep31/clips/title_card.mp4",
+   "srt": "episodes/ep31/clips/title_card.srt",
+   "from": 0,
+   "to": 3.0,
+   "label": ""
+  },
+  {
+   "file": "output/ep31_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep31_ko_v1_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 140.8,
+   "label": ""
+  }
+ ]
+}

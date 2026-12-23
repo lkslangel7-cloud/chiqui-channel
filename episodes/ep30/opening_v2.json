@@ -1,0 +1,39 @@
+{
+ "segments": [
+  {
+   "file": "output/ep30_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_v1_hq_nosubs.srt",
+   "from": 101.5,
+   "to": 103.9,
+   "label": ""
+  },
+  {
+   "file": "output/ep30_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_v1_hq_nosubs.srt",
+   "from": 109.3,
+   "to": 112.2,
+   "label": ""
+  },
+  {
+   "file": "output/ep30_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_v1_hq_nosubs.srt",
+   "from": 0,
+   "to": 3.0,
+   "label": ""
+  },
+  {
+   "file": "episodes/ep30/clips/title_card.mp4",
+   "srt": "episodes/ep30/clips/title_card.srt",
+   "from": 0,
+   "to": 3.0,
+   "label": ""
+  },
+  {
+   "file": "output/ep30_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_v1_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 142.5,
+   "label": ""
+  }
+ ]
+}
