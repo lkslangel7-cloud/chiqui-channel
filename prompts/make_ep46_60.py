@@ -480,7 +480,7 @@ EPS["ep54"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 29화 눈싸움 놀이! (겨울 · 살살 던지기) ----------------
+# ---------------- 30화 눈싸움 놀이! (겨울 · 살살 던지기) ----------------
 # (2026-11-28 사용자: 55화를 겨울 눈싸움 이야기로 바꿈) 19화(첫눈·눈사람·당근 코)와 겹치지 않게 눈싸움 + 살살 던지기·얼굴은 피하기.
 SNOW55 = ("On a snowy winter day in the volcano-island village: soft white snow covers the ground, the palm trees and the round cave houses, "
           "the far volcano has a white snowy top, and a few gentle snowflakes fall from a pale blue sky. ")
@@ -491,7 +491,7 @@ WALL55 = "two low round walls of packed white snow on the snowy ground"
 WALLREF55 = (" The two snow walls are EXACTLY THE SAME as in the attached reference image (scene S06): each wall is a short straight row of rounded white snow blocks stacked two rows high, about chest-high on Chiqui,"
              " one wall on the LEFT and one wall on the RIGHT with a gap between them; never a low round ring, never an igloo.")
 EPS["ep55"] = dict(
- title="29화. 눈싸움 놀이! — 겨울 눈싸움", short="눈싸움 놀이!", song_id="snowball", song_short="눈싸움 노래",
+ title="30화. 눈싸움 놀이! — 겨울 눈싸움", short="눈싸움 놀이!", song_id="snowball", song_short="눈싸움 노래",
  theme="겨울 눈싸움: 눈 뭉치기, 살살 던지기, 얼굴은 피하기, 맞아도 웃으며 같이 놀기. 따뜻하게 목도리 하기.",
  twist="피오가 하늘에서 톡 떨어뜨린 눈 뭉치가… 바우 할아버지 머리 위에 쏙! 하얀 눈 모자가 됐어요. 피오는 '미안해요!', 할아버지는 '허허, 괜찮단다. 살살 던지고 얼굴은 피하렴.'",
  bau="추운 곳에 사는 공룡도 있었단다!",

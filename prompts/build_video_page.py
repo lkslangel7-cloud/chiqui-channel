@@ -22,6 +22,7 @@ def status(ep):
     return [(a, b.replace("**", "")) for a, b in (r[:2] for r in rows if len(r) >= 2)]
 
 e = html.escape
+NO = {x["ep"]: x.get("no", int(x["ep"])) for x in eps}  # 화 번호는 videos.json의 no만 쓴다(폴더 번호와 다름)
 
 def upload(ep):
     """upload_info.md에서 제목·설명·태그(복사 칸)와 설정(글)을 꺼낸다."""
@@ -46,10 +47,21 @@ def upload(ep):
         if not th.exists():
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ROOT / f"episodes/ep{ep}/thumbnail.png"), "-q:v", "2", str(th)], check=True)
         out.insert(0, f'<figure class="thumb"><figcaption><span>썸네일 (1280×720)</span><span>원본 <code>episodes/ep{ep}/thumbnail.png</code></span></figcaption>'
-                      f'<img src="th/ep{ep}.jpg" alt="{int(ep)}화 썸네일" loading="lazy" width="1280" height="720">'
+                      f'<img src="th/ep{ep}.jpg" alt="{NO[ep]}화 썸네일" loading="lazy" width="1280" height="720">'
                       f'<p class="hint">사진을 길게 누르거나 오른쪽 클릭해서 저장할 수 있어요. 영어·스페인어 채널용은 같은 폴더의 thumbnail_en.png, thumbnail_es.png예요.</p></figure>')
     return f'<section class="yt"><h3>유튜브 올릴 정보</h3>{"".join(out)}</section>' if out else ""
 
+
+def song_box(ep):
+    """노래(제목·가사·스타일) 복사 칸. 화 번호가 바뀌어도 안 어긋나게 그 화 폴더의 songs.json에서 바로 읽는다 (2026-12-23)."""
+    f = ROOT / f"episodes/ep{ep}/songs.json"
+    if not f.exists(): return ""
+    s = json.loads(f.read_text(encoding="utf-8"))["songs"][-1]
+    out = "".join(f'<div class="copybox"><div class="cb-head"><span>{lab}</span><button type="button" class="copy" data-target="s{ep}-{k}">복사</button></div>'
+                  f'<pre id="s{ep}-{k}">{e(s[k])}</pre></div>' for k, lab in (("title", "노래 제목"), ("lyrics", "가사 (Suno Lyrics)"), ("style", "스타일 (Suno Styles)")))
+    v = {"Female": "여자", "Male": "남자"}.get(str(s.get("vocal", "")).capitalize(), "")
+    tip = "길이 65~70초" + (f" · 목소리(Vocal Gender) {v}" if v else "") + " · 마지막 후렴까지 나오는지 들어 보고 WAV로 올려 주세요."
+    return f'<section class="yt song" id="song{ep}"><h3>노래 (Suno)</h3><p class="hint">{tip}</p>{out}</section>'
 
 # ---------- 진행 현황 탭 (파일 수를 세어 자동으로 만든다) ----------
 import re as _re
@@ -88,7 +100,8 @@ def progress(x):
     elif nv < T: nxt, stage = ("영상 " + " ".join(mv) if nv else "영상 만들기 시작 전"), 2
     elif not song: nxt, stage = "노래(Suno) 만들기", 3
     else: nxt, stage = "음성·조립", 4
-    return dict(ep=ep, n=n, short=x["short"], T=T, ni=ni, nv=nv, song=song or done, voice=voice or done, done=done, nxt=nxt, stage=stage, page=PAGES.get(str(n), {}))
+    if x.get("hold") and not done: nxt = "미룸 · " + x["hold"]
+    return dict(ep=ep, n=n, short=x["short"], T=T, ni=ni, nv=nv, song=song or done, voice=voice or done, done=done, nxt=nxt, stage=stage, page=PAGES.get("ep" + ep, {}), hold=x.get("hold"))
 PR = sorted((progress(x) for x in eps), key=lambda r: r["n"])
 def _bar(a, T): 
     pct = round(100 * a / T) if T else 0
@@ -97,7 +110,7 @@ def _ok(b): return '<span class="ok">✓</span>' if b else '<span class="no">–
 _rows = "".join(
     f'<li class="pr s{r["stage"]}"><div class="pr-h"><span class="pn">{r["n"]}화</span><span class="pt">{e(r["short"])}</span>'
     f'{"<a href=" + chr(34) + r["page"]["scene"] + chr(34) + " target=_blank rel=noopener>장면</a>" if r["page"].get("scene") else ""}'
-    f'{"<a href=" + chr(34) + r["page"]["song"] + chr(34) + " target=_blank rel=noopener>노래</a>" if r["page"].get("song") else ""}</div>'
+    f'{"<a href=" + chr(34) + "#ep" + r["ep"] + chr(34) + " data-song=1>노래</a>" if song_box(r["ep"]) else ""}</div>'
 
     + ('<p class="nx done">✓ 완성 · 완성 영상은 이 화 탭에 있어요</p></li>' if r["done"] else
     f'<div class="pr-g"><span class="lb">그림</span>{_bar(r["ni"], r["T"])}<span class="lb">영상</span>{_bar(r["nv"], r["T"])}</div>'
@@ -124,11 +137,13 @@ for x in eps:
             ln = m.group(1) if m else "—"
         body = (f'<dl class="facts"><div><dt>길이</dt><dd>{ln}</dd></div><div><dt>주제</dt><dd>{e(x["theme"])}</dd></div>'
                 f'<div class="wide"><dt>원본 파일</dt><dd><code>output/{e(x["file"])}.mp4</code>{" · 자막 없는 판 <code>output/" + e(x["file"]) + "_nosubs.mp4</code>" if (ROOT / f"output/{x['file']}_nosubs.mp4").exists() else " · 유튜브 자막 파일 <code>output/" + e(x["file"]) + ".srt</code>"}</dd></div></dl>'
-                + upload(ep))
+                + upload(ep) + song_box(ep))
     else:
-        rows = "".join(f"<li><span>{e(a)}</span><b>{e(b)}</b></li>" for a, b in status(ep))
-        body = (f'<div class="wait"><p class="wait-h">아직 만드는 중이에요</p><p>노래·음성까지 받아 완성되면 이 탭에 영상이 들어가요.</p>'
-                f'<ul class="prog">{rows}</ul></div>')
+        q = next(r for r in PR if r["ep"] == ep)  # STATUS 표는 옛 상태일 수 있어 파일 수로 센 값을 쓴다
+        rows = "".join(f"<li><span>{a}</span><b>{b}</b></li>" for a, b in (("그림", f'{q["ni"]}/{q["T"]}'), ("영상", f'{q["nv"]}/{q["T"]}'),
+                       ("노래", "받음" if q["song"] else "아직"), ("대사 음성", "만듦" if q["voice"] else "아직"), ("다음 할 일", e(q["nxt"]))))
+        body = (f'<div class="wait"><p class="wait-h">{"다음 달로 미뤘어요" if q["hold"] else "아직 만드는 중이에요"}</p>'
+                f'<ul class="prog">{rows}</ul></div>' + song_box(ep))
     panels.append(f'<section class="panel" id="ep{ep}" role="tabpanel" hidden><header class="ph"><span class="badge">{n}화</span>'
                   f'<h2>{e(x["short"])}</h2></header>{body}</section>')
 
@@ -159,6 +174,7 @@ h1 {{ font-family: var(--display); font-weight: 400; font-size: 1.9rem; margin: 
   border-radius: 999px; padding: 6px 14px; font-family: var(--display); font-size: 1.05rem; }}
 .tab.soon {{ color: var(--muted); border-style: dashed; }}
 .tab[aria-selected="true"] {{ background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }}
+.tab.soon[aria-selected="true"] {{ color: var(--accent-ink); border-style: solid; }}
 .tab:focus-visible {{ outline: 3px solid var(--accent); outline-offset: 2px; }}
 .panel {{ display: grid; gap: 14px; }} .panel[hidden] {{ display: none; }}
 .ph {{ display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }}
@@ -220,6 +236,11 @@ document.addEventListener('click', ev => {{
   const ok = () => {{ b.textContent = '복사됨'; b.classList.add('done'); setTimeout(() => {{ b.textContent = '복사'; b.classList.remove('done'); }}, 1500); }};
   const sel = () => {{ const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = '선택됨 · 복사하세요'; }};
   try {{ navigator.clipboard.writeText(pre.textContent).then(ok, sel); }} catch (_) {{ sel(); }}
+}});
+document.addEventListener('click', ev => {{
+  const a = ev.target.closest('a[data-song]'); if (!a) return;
+  ev.preventDefault(); const id = a.getAttribute('href').slice(1); show(id); try {{ history.replaceState(null, '', '#' + id); }} catch (_) {{}}
+  document.getElementById('song' + id.slice(2)).scrollIntoView({{block: 'start'}});
 }});
 addEventListener('hashchange', () => show(location.hash.slice(1)));
 show(location.hash.slice(1));

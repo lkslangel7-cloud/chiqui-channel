@@ -1,241 +1,241 @@
 {
- "1": {
+ "ep01": {
   "scene": "https://claude.ai/artifact/EymzYb9brjCK6LebJhJ2zc",
   "song": "https://claude.ai/artifact/8mLYp7L1BKn57XfWq7w8Dx"
  },
- "2": {
+ "ep02": {
   "scene": "https://claude.ai/artifact/U55xdbHwuyb9BS5gjkYHVC",
   "song": "https://claude.ai/artifact/4CUA3mX8ASzwxT5rDTzazr"
  },
- "3": {
+ "ep03": {
   "scene": "https://claude.ai/artifact/LAbbCaLsKxHwyx4aovj9Wr",
   "song": "https://claude.ai/artifact/He7sVuyWxg9nMWRJvh5Vgs"
  },
- "4": {
+ "ep04": {
   "scene": "https://claude.ai/artifact/EswjZcYHKqhfTA5WSi7jMx",
   "song": "https://claude.ai/artifact/AtToJpezJGb4k5RSqKFpor"
  },
- "5": {
+ "ep05": {
   "scene": "https://claude.ai/artifact/EdKHL2SuwWgsoUCPv7oxmC",
   "song": "https://claude.ai/artifact/6dR6j1hrTJ6WiBaEr1tAsD"
  },
- "6": {
+ "ep06": {
   "scene": "https://claude.ai/artifact/U6LGxTGRnQpqASU1PC5U6D",
   "song": "https://claude.ai/artifact/9U3uBbq1XnjroRVwUW3c4a"
  },
- "7": {
+ "ep07": {
   "scene": "https://claude.ai/artifact/K1fEcf9Y3pyngHn5uP473z",
   "song": "https://claude.ai/artifact/9U3uBbq1XnjroRVwUW3c4a"
  },
- "8": {
+ "ep08": {
   "scene": "https://claude.ai/artifact/Ezs7k29EQPxapZwNuvrSfG",
   "song": "https://claude.ai/artifact/9U3uBbq1XnjroRVwUW3c4a"
  },
- "9": {
+ "ep09": {
   "scene": "https://claude.ai/artifact/6H3toX7vdn2EBrtp3T4tVT",
   "song": "https://claude.ai/artifact/9U3uBbq1XnjroRVwUW3c4a"
  },
- "10": {
+ "ep10": {
   "scene": "https://claude.ai/artifact/Tg2uEupqdzZkZxF4GQJZNf",
   "song": "https://claude.ai/artifact/9U3uBbq1XnjroRVwUW3c4a"
  },
- "11": {
+ "ep11": {
   "scene": "https://claude.ai/artifact/NrSgVFsUs7jowES9uGFHpt",
   "song": "https://claude.ai/artifact/LPFxAGmXmB4iNnbsB73otT"
  },
- "12": {
+ "ep12": {
   "scene": "https://claude.ai/artifact/T4we66Etbqu7NDByMP4fZX",
   "song": "https://claude.ai/artifact/LPFxAGmXmB4iNnbsB73otT"
  },
- "13": {
+ "ep13": {
   "scene": "https://claude.ai/artifact/9QiYkJpLvnqv2oEzg9LFPL",
   "song": "https://claude.ai/artifact/LPFxAGmXmB4iNnbsB73otT"
  },
- "14": {
+ "ep14": {
   "scene": "https://claude.ai/artifact/GnqqY24KQpQfquUJPLRy6V",
   "song": "https://claude.ai/artifact/LPFxAGmXmB4iNnbsB73otT"
  },
- "15": {
+ "ep15": {
   "scene": "https://claude.ai/artifact/AUEtNyku4Vph5dSyQRbrZB",
   "song": "https://claude.ai/artifact/LPFxAGmXmB4iNnbsB73otT"
  },
- "16": {
+ "ep16": {
   "scene": "https://claude.ai/artifact/PuLdkY4KeUJjiE448kmm3C",
   "song": "https://claude.ai/artifact/HZVC9z9n1oMaqdj55ygDUF"
  },
- "17": {
+ "ep17": {
   "scene": "https://claude.ai/artifact/UMbkdZdeJTHLKs7CEjGP7L",
   "song": "https://claude.ai/artifact/HZVC9z9n1oMaqdj55ygDUF"
  },
- "18": {
+ "ep18": {
   "scene": "https://claude.ai/artifact/KLe5HaUu2pHd5Gn12s2QE9",
   "song": "https://claude.ai/artifact/HZVC9z9n1oMaqdj55ygDUF"
  },
- "19": {
+ "ep19": {
   "scene": "https://claude.ai/artifact/3JVDWRdWnF8sJJyV1RTeDG",
   "song": "https://claude.ai/artifact/HZVC9z9n1oMaqdj55ygDUF"
  },
- "20": {
-  "scene": "https://claude.ai/artifact/CyRL7SkXaBorMnztzT6s4h",
-  "song": "https://claude.ai/artifact/HZVC9z9n1oMaqdj55ygDUF"
- },
- "21": {
+ "ep20": {
   "scene": "https://claude.ai/artifact/WdynERafu2mekCiDWzEFMP",
   "song": "https://claude.ai/artifact/8Z6nxtsCPyGRbWtbUpRNrc"
  },
- "22": {
+ "ep21": {
   "scene": "https://claude.ai/artifact/U9CK7RPhNSvqGC6UpUNaC5",
   "song": "https://claude.ai/artifact/8Z6nxtsCPyGRbWtbUpRNrc"
  },
- "23": {
+ "ep22": {
   "scene": "https://claude.ai/artifact/V2uLbWLcSWeqt79KSv8FxP",
   "song": "https://claude.ai/artifact/8Z6nxtsCPyGRbWtbUpRNrc"
  },
- "24": {
+ "ep23": {
   "scene": "https://claude.ai/artifact/MdZ9K4CZpydxXq7jEbkeqG",
   "song": "https://claude.ai/artifact/8Z6nxtsCPyGRbWtbUpRNrc"
  },
- "25": {
+ "ep24": {
   "scene": "https://claude.ai/artifact/8uWkYxEugkvn1Aza1e4Kdw",
   "song": "https://claude.ai/artifact/8Z6nxtsCPyGRbWtbUpRNrc"
  },
- "26": {
+ "ep25": {
+  "scene": "https://claude.ai/artifact/CyRL7SkXaBorMnztzT6s4h",
+  "song": "https://claude.ai/artifact/HZVC9z9n1oMaqdj55ygDUF"
+ },
+ "ep26": {
   "scene": "https://claude.ai/artifact/HLMpecGGuVrhDK9CXkNuXK",
   "song": "https://claude.ai/artifact/7N8NZyqoTpXnKRZYCroZPP"
  },
- "27": {
+ "ep27": {
   "scene": "https://claude.ai/artifact/6bWgYDxjuYt2TyrBhnyw1P",
   "song": "https://claude.ai/artifact/7N8NZyqoTpXnKRZYCroZPP"
  },
- "28": {
+ "ep28": {
   "scene": "https://claude.ai/artifact/SNpCjUYkQA47BYeTpDgXPr",
   "song": "https://claude.ai/artifact/7N8NZyqoTpXnKRZYCroZPP"
  },
- "29": {
+ "ep29": {
   "scene": "https://claude.ai/artifact/2yJp76JCSBfVrArevwzf5g",
   "song": "https://claude.ai/artifact/7N8NZyqoTpXnKRZYCroZPP"
  },
- "30": {
+ "ep30": {
   "scene": "https://claude.ai/artifact/HWxp9i8oKht4iHFxRtvV9q",
   "song": "https://claude.ai/artifact/7N8NZyqoTpXnKRZYCroZPP"
  },
- "31": {
+ "ep31": {
   "scene": "https://claude.ai/artifact/4kfKjZHZ3Mg2VffkhDiQkx",
   "song": "https://claude.ai/artifact/MT68duV1vTzeGX7wrUsCnM"
  },
- "32": {
+ "ep32": {
   "scene": "https://claude.ai/artifact/DeihMznq6L7HqRgvwa4hjm",
   "song": "https://claude.ai/artifact/MT68duV1vTzeGX7wrUsCnM"
  },
- "33": {
+ "ep33": {
   "scene": "https://claude.ai/artifact/Nigx4RAgMjNguCCUb1cBkv",
   "song": "https://claude.ai/artifact/MT68duV1vTzeGX7wrUsCnM"
  },
- "34": {
+ "ep34": {
   "scene": "https://claude.ai/artifact/7uvWBQFUo4PE3u9aQFdfoN",
   "song": "https://claude.ai/artifact/MT68duV1vTzeGX7wrUsCnM"
  },
- "35": {
+ "ep35": {
   "scene": "https://claude.ai/artifact/3fSaDH9azqXPGrxYqX2WjS",
   "song": "https://claude.ai/artifact/MT68duV1vTzeGX7wrUsCnM"
  },
- "36": {
+ "ep36": {
   "scene": "https://claude.ai/artifact/ER42qcrdH4B9gsPkjGqzuo",
   "song": "https://claude.ai/artifact/Kf1mC6nWafZ13b48xCjjcm"
  },
- "37": {
+ "ep37": {
   "scene": "https://claude.ai/artifact/CpWRVyd7mdGK3bdotFSk76",
   "song": "https://claude.ai/artifact/Kf1mC6nWafZ13b48xCjjcm"
  },
- "38": {
+ "ep38": {
   "scene": "https://claude.ai/artifact/Ush8fduWiKSBCEkMCoyzV6",
   "song": "https://claude.ai/artifact/Kf1mC6nWafZ13b48xCjjcm"
  },
- "39": {
+ "ep39": {
   "scene": "https://claude.ai/artifact/PfFSetbDJjijn2wmAXYUPg",
   "song": "https://claude.ai/artifact/Kf1mC6nWafZ13b48xCjjcm"
  },
- "40": {
+ "ep40": {
   "scene": "https://claude.ai/artifact/2r4k1RpNYB2L1XDA2i4AHJ",
   "song": "https://claude.ai/artifact/Kf1mC6nWafZ13b48xCjjcm"
  },
- "41": {
+ "ep41": {
   "scene": "https://claude.ai/artifact/5RHgigWNZDAPJArVhec2Mc",
   "song": "https://claude.ai/artifact/9UdSsjHoaKoVkQ64YsuC7p"
  },
- "42": {
+ "ep42": {
   "scene": "https://claude.ai/artifact/HUjg7BM7UVS6spF6qDnKcd",
   "song": "https://claude.ai/artifact/9UdSsjHoaKoVkQ64YsuC7p"
  },
- "43": {
+ "ep43": {
   "scene": "https://claude.ai/artifact/AYumKQDTnQ7cbijk14TSnQ",
   "song": "https://claude.ai/artifact/9UdSsjHoaKoVkQ64YsuC7p"
  },
- "44": {
+ "ep44": {
   "scene": "https://claude.ai/artifact/Wvj83DAF6kqU3ucmp63mrk",
   "song": "https://claude.ai/artifact/9UdSsjHoaKoVkQ64YsuC7p"
  },
- "45": {
+ "ep45": {
   "scene": "https://claude.ai/artifact/XHfzoHwhsonEho1xSdBQjG",
   "song": "https://claude.ai/artifact/9UdSsjHoaKoVkQ64YsuC7p"
  },
- "46": {
+ "ep46": {
   "scene": "https://claude.ai/artifact/K7C6E8QBYVhnU9482zQUTY",
   "song": "https://claude.ai/artifact/CTRrDW6y9xAf3wLWCpJ3aN"
  },
- "47": {
+ "ep47": {
   "scene": "https://claude.ai/artifact/G6LnrgWqqbVqyo22dBDLZP",
   "song": "https://claude.ai/artifact/CTRrDW6y9xAf3wLWCpJ3aN"
  },
- "48": {
+ "ep48": {
   "scene": "https://claude.ai/artifact/2HLViWixncf2b515R2wunZ",
   "song": "https://claude.ai/artifact/CTRrDW6y9xAf3wLWCpJ3aN"
  },
- "49": {
+ "ep49": {
   "scene": "https://claude.ai/artifact/V29YV5sdxAA9pPNf8uyFcA",
   "song": "https://claude.ai/artifact/CTRrDW6y9xAf3wLWCpJ3aN"
  },
- "50": {
+ "ep50": {
   "scene": "https://claude.ai/artifact/NxvepZbLU9QANyzVgBCwYS",
   "song": "https://claude.ai/artifact/CTRrDW6y9xAf3wLWCpJ3aN"
  },
- "51": {
+ "ep51": {
   "scene": "https://claude.ai/artifact/2ydmkUSJRmys88kNeQAnvg",
   "song": "https://claude.ai/artifact/T88UVUT9GbtPpSJANtVedZ"
  },
- "52": {
+ "ep52": {
   "scene": "https://claude.ai/artifact/5Pd9SZciWJJcVwpdK4yvjm",
   "song": "https://claude.ai/artifact/T88UVUT9GbtPpSJANtVedZ"
  },
- "53": {
+ "ep53": {
   "scene": "https://claude.ai/artifact/7SrFU67GP6KY8ViGJX5aFd",
   "song": "https://claude.ai/artifact/T88UVUT9GbtPpSJANtVedZ"
  },
- "54": {
+ "ep54": {
   "scene": "https://claude.ai/artifact/9caE1MqZjygQm3dkHySyLq",
   "song": "https://claude.ai/artifact/T88UVUT9GbtPpSJANtVedZ"
  },
- "55": {
+ "ep55": {
   "scene": "https://claude.ai/artifact/1tgaWpVTQePsPuPzNTQFxn",
   "song": "https://claude.ai/artifact/T88UVUT9GbtPpSJANtVedZ"
  },
- "56": {
+ "ep56": {
   "scene": "https://claude.ai/artifact/2NVAJzgcckVDSS2qWxgbyN",
   "song": "https://claude.ai/artifact/MgRU9YSWgKeALaQAyGAWqt"
  },
- "57": {
+ "ep57": {
   "scene": "https://claude.ai/artifact/Qy2qgESWpUn1Dg2etVsyES",
   "song": "https://claude.ai/artifact/MgRU9YSWgKeALaQAyGAWqt"
  },
- "58": {
+ "ep58": {
   "scene": "https://claude.ai/artifact/KjGsj7tAfGt2Ck9rHGTcR3",
   "song": "https://claude.ai/artifact/MgRU9YSWgKeALaQAyGAWqt"
  },
- "59": {
+ "ep59": {
   "scene": "https://claude.ai/artifact/XouR7YsisstwGdnMqsh4XM",
   "song": "https://claude.ai/artifact/MgRU9YSWgKeALaQAyGAWqt"
  },
- "60": {
+ "ep60": {
   "scene": "https://claude.ai/artifact/KwUx4eymQ6RF8rsCBbEM5J",
   "song": "https://claude.ai/artifact/MgRU9YSWgKeALaQAyGAWqt"
  }

@@ -128,12 +128,12 @@ EPS["ep27"] = dict(
   WAVE(MEADOW, "안녕!"),
  ]))
 
-# ---------------- 30화 우산 쓰고 첨벙첨벙 (비 오는 날) ----------------
+# ---------------- 29화 우산 쓰고 첨벙첨벙 (비 오는 날) ----------------
 RAIN = "On the meadow of the volcano-island village on a soft rainy day, gentle raindrops falling, a few small round puddles on the grass, grey-blue sky. "
 UMB = "Chiqui holds one ORANGE umbrella, Roro holds one YELLOW umbrella, Pio holds one small SKY-BLUE umbrella with one wing"
 BIGTREE = "THE SAME big round leafy green tree in every scene, with a wide umbrella-like crown of leaves"
 EPS["ep28"] = dict(
- title="30화. 우산 쓰고 첨벙첨벙! — 비 오는 날", short="우산 쓰고 첨벙첨벙!", song_id="rain", song_short="첨벙 노래",
+ title="29화. 우산 쓰고 첨벙첨벙! — 비 오는 날", short="우산 쓰고 첨벙첨벙!", song_id="rain", song_short="첨벙 노래",
  theme="비 오는 날 놀이(우산·물웅덩이), 친구 몸 색 우산. 토롱은 우산 대신 큰 나무가 우산!",
  twist="토롱 우산은 어디 있지? 토롱이 큰 나무 아래 쏙 — 나뭇잎이 커다란 우산이 돼요.",
  bau="공룡들도 큰 나무 밑에서 비를 피했단다!",
