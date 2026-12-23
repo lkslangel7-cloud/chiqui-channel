@@ -47,7 +47,7 @@
 | 0:08.4 | `audio/ko/02_roro.wav` | 로로 | 치키야, 괜찮아? |
 | 0:14.6 | `audio/ko/03_bau.wav` | 바우 할아버지 | 감기에 걸렸구나. |
 | 0:19.4 | `audio/ko/04_chiqui.wav` | 치키 | 에… 에… |
-| 0:23.2 | `audio/ko/05_narr.wav` | 내레이션 | 어디로 가려야 할까? |
+| 0:23.2 | `audio/ko/05_narr.wav` | 내레이션 | 재채기할 땐 입을 어디로 가릴까? |
 | 0:28.2 | `audio/ko/06_all.wav` | 모두 | 팔꿈치! |
 | 0:33.2 | `audio/ko/07_chiqui.wav` | 치키 | 에취! |
 | 2:01.7 | `audio/ko/08_all.wav` | 모두 | 손 씻기! |
