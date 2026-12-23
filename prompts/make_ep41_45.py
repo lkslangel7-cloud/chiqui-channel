@@ -38,7 +38,7 @@ EPS = {}
 BUSH = ("THE SAME one big round green bush in the MIDDLE of the meadow in every scene, as tall as Grandpa Bau, "
         "with exactly THREE cream flowers with yellow centers on it (one on the very top in the middle, one on the upper left, one on the upper right) and no other flowers on it; nothing is hidden in front of it; the waterfall in the background is on the RIGHT side")
 EPS["ep41"] = dict(
- title="43화. 누구 소리일까? — 소리 흉내 놀이", short="누구 소리일까?", song_id="sound", song_short="소리 노래",
+ title="42화. 누구 소리일까? — 소리 흉내 놀이", short="누구 소리일까?", song_id="sound", song_short="소리 노래",
  theme="소리 듣고 누구인지 맞히기, 소리 흉내 내기(크앙·쿵쿵·슝·허허). 화면 밖 아이가 먼저 맞히게 쉬어 준다.",
  twist="덤불 뒤에서 \"크앙!\" 큰 소리… 무서운 공룡일까? 짠! 하나도 안 무서운 로로였어요. 마지막엔 \"치키치키!\" 소리, 누구게?",
  bau="공룡들도 소리로 친구를 불렀단다!",
@@ -129,7 +129,7 @@ FREEZE = (" This is the freeze-dance game: they look clearly FROZEN, not cheerin
           "mouths closed tight in a small straight line, cheeks puffed out holding the breath, eyes wide open, nobody smiles with an open mouth, nobody laughs.")
 ONE = " One single picture, not a grid, not a collage, not several panels."
 EPS["ep43"] = dict(
- title="44화. 멈춰라 얼음! — 멈춤 춤 놀이", short="멈춰라 얼음!", song_id="freeze", song_short="얼음 춤",
+ title="43화. 멈춰라 얼음! — 멈춤 춤 놀이", short="멈춰라 얼음!", song_id="freeze", song_short="얼음 춤",
  theme="음악이 나오면 춤추고, 멈추면 '얼음!'. 듣고 몸을 멈추는 자기 조절 놀이. 화면 밖 아이도 같이 멈춰요.",
  twist="다들 얼음! 했는데 치키만 계속 빙글빙글… 다음엔 치키가 제일 먼저 꽁꽁 얼음! 화면 밖 친구도 얼음!",
  bau="공룡도 꼼짝 않고 숨어서 몸을 지켰단다!",
