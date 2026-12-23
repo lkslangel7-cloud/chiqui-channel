@@ -33,10 +33,10 @@
     },
     {
       "start": 20,
-      "file": "clips/ep28_s02.mp4",
+      "file": "clips/ep28_s02nr.mp4",
       "from": 0,
       "dur": 4.5,
-      "note": "S02"
+      "note": "S02nr"
     },
     {
       "start": 24.5,
@@ -119,63 +119,63 @@
       "start": 72.0,
       "file": "clips/ep28_s09.mp4",
       "from": 0,
-      "dur": 10.0,
+      "dur": 9.5,
       "note": "S09 로로 (노래 1절)"
     },
     {
-      "start": 82.0,
-      "file": "clips/ep28_s06.mp4",
+      "start": 81.5,
+      "file": "clips/ep28_s06nr.mp4",
       "from": 0,
       "dur": 1.7,
       "note": "S06 웅덩이 (노래 1절 '물웅덩이')"
     },
     {
-      "start": 83.7,
+      "start": 83.2,
       "file": "clips/ep28_s09.mp4",
-      "from": 7.5,
-      "dur": 2.5,
+      "from": 7.0,
+      "dur": 3.0,
       "note": "S09 뒤 로로 첨벙 (노래 1절 '첨벙')"
     },
     {
       "start": 86.2,
       "file": "clips/ep28_s10.mp4",
       "from": 0,
-      "dur": 9.6,
+      "dur": 9.5,
       "note": "S10 피오 (노래 2절)"
     },
     {
-      "start": 95.8,
-      "file": "clips/ep28_s06.mp4",
-      "from": 3.0,
-      "dur": 1.9,
+      "start": 95.7,
+      "file": "clips/ep28_s06nr.mp4",
+      "from": 1.7,
+      "dur": 1.7,
       "note": "S06 웅덩이 (노래 2절 '물웅덩이')"
     },
     {
-      "start": 97.7,
+      "start": 97.4,
       "file": "clips/ep28_s10.mp4",
-      "from": 6.0,
-      "dur": 2.7,
+      "from": 5.7,
+      "dur": 3.0,
       "note": "S10 뒤 피오 첨벙 (노래 2절 '첨벙')"
     },
     {
       "start": 100.4,
       "file": "clips/ep28_s11.mp4",
       "from": 0,
-      "dur": 10.0,
+      "dur": 9.5,
       "note": "S11 치키 (노래 3절)"
     },
     {
-      "start": 110.4,
-      "file": "clips/ep28_s06.mp4",
-      "from": 6.0,
+      "start": 109.9,
+      "file": "clips/ep28_s06nr.mp4",
+      "from": 3.4,
       "dur": 1.7,
       "note": "S06 웅덩이 (노래 3절 '물웅덩이')"
     },
     {
-      "start": 112.1,
+      "start": 111.6,
       "file": "clips/ep28_s11.mp4",
-      "from": 6.0,
-      "dur": 2.5,
+      "from": 5.5,
+      "dur": 3.0,
       "note": "S11 뒤 치키 첨벙 (노래 3절 '첨벙')"
     },
     {
@@ -394,11 +394,11 @@
     },
     {
       "at": 76.7,
-      "end": 82.4,
+      "end": 81.7,
       "text": "크앙! 로로가 첨벙"
     },
     {
-      "at": 82.4,
+      "at": 81.7,
       "end": 85.9,
       "text": "물웅덩이 (첨벙!)"
     },
@@ -409,11 +409,11 @@
     },
     {
       "at": 90.8,
-      "end": 96.0,
+      "end": 95.8,
       "text": "슝~ 피오가 첨벙"
     },
     {
-      "at": 96.0,
+      "at": 95.8,
       "end": 100.1,
       "text": "물웅덩이 (첨벙!)"
     },
@@ -424,11 +424,11 @@
     },
     {
       "at": 105.0,
-      "end": 110.6,
+      "end": 110.0,
       "text": "치키도 첨벙"
     },
     {
-      "at": 110.6,
+      "at": 110.0,
       "end": 114.3,
       "text": "물웅덩이 (첨벙!)"
     },
