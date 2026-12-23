@@ -187,10 +187,10 @@
     },
     {
       "start": 133.0,
-      "file": "clips/ep30_s16.mp4",
-      "from": 0,
+      "file": "clips/ep30_s04.mp4",
+      "from": 0.5,
       "dur": 6.5,
-      "note": "S16"
+      "note": "S04"
     },
     {
       "start": 139.5,
