@@ -1,0 +1,39 @@
+{
+ "segments": [
+  {
+   "file": "output/ep33_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep33_ko_v1_hq_nosubs.srt",
+   "label": "",
+   "from": 10.6,
+   "to": 13.2
+  },
+  {
+   "file": "output/ep33_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep33_ko_v1_hq_nosubs.srt",
+   "label": "",
+   "from": 18.3,
+   "to": 20.6
+  },
+  {
+   "file": "output/ep33_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep33_ko_v1_hq_nosubs.srt",
+   "label": "",
+   "from": 0,
+   "to": 3.0
+  },
+  {
+   "file": "episodes/ep33/clips/title_card.mp4",
+   "srt": "episodes/ep33/clips/title_card.srt",
+   "label": "",
+   "from": 0,
+   "to": 3.0
+  },
+  {
+   "file": "output/ep33_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep33_ko_v1_hq_nosubs.srt",
+   "label": "",
+   "from": 3.0,
+   "to": 147.7
+  }
+ ]
+}
