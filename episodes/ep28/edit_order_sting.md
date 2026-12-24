@@ -53,7 +53,7 @@
 
 - 0:00.2 `../ep01/audio/songs/opening.wav` (17.9초부터 2.1초, 볼륨 0.9) — 치키치키 출발! (로고 인트로)
 - 0:03.0 `../ep01/audio/songs/bgm.wav` (0초부터 38.1초, 볼륨 0.3) — 배경음악
-- 0:40.5 `audio/songs/umbrella_song_suno.wav` (1.85초부터 69.0초, 볼륨 0.9) — 노래
+- 0:40.5 `audio/songs/umbrella_song_fixed.wav` (1.85초부터 69.0초, 볼륨 0.9) — 노래
 - 1:49.5 `../ep01/audio/songs/bgm.wav` (0초부터 16.9초, 볼륨 0.3) — 배경음악
 - 2:06.4 `../ep01/audio/songs/ending.wav` (0초부터 19.56초, 볼륨 0.9) — 엔딩 주제가
 
