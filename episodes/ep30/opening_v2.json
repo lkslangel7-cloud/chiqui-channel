@@ -1,22 +1,22 @@
 {
  "segments": [
   {
-   "file": "output/ep30_ko_v1_hq_nosubs.mp4",
-   "srt": "output/ep30_ko_v1_hq_nosubs.srt",
+   "file": "output/ep30_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_body_hq_nosubs.srt",
    "from": 101.5,
    "to": 103.9,
    "label": ""
   },
   {
-   "file": "output/ep30_ko_v1_hq_nosubs.mp4",
-   "srt": "output/ep30_ko_v1_hq_nosubs.srt",
+   "file": "output/ep30_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_body_hq_nosubs.srt",
    "from": 107.3,
    "to": 110.7,
    "label": ""
   },
   {
-   "file": "output/ep30_ko_v1_hq_nosubs.mp4",
-   "srt": "output/ep30_ko_v1_hq_nosubs.srt",
+   "file": "output/ep30_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_body_hq_nosubs.srt",
    "from": 0,
    "to": 3.0,
    "label": ""
@@ -29,8 +29,8 @@
    "label": ""
   },
   {
-   "file": "output/ep30_ko_v1_hq_nosubs.mp4",
-   "srt": "output/ep30_ko_v1_hq_nosubs.srt",
+   "file": "output/ep30_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_body_hq_nosubs.srt",
    "from": 3.0,
    "to": 140.5,
    "label": ""
