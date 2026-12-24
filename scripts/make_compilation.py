@@ -5,6 +5,7 @@ spec.json: {"segments": [{"file": "output/ep01_ko_v5.mp4", "srt": "output/ep01_k
                           "from": 0, "to": 160.4, "label": "1화 · 공룡알 하나 둘 셋"}, ...]}
 - 각 구간 시작 4초 동안 왼쪽 위에 화 이름 배지를 띄운다 (label이 비어 있으면 생략).
 - 구간 경계마다 소리를 0.3초 페이드해 툭 끊기지 않게 한다.
+- 화질: 기본 crf 16. 400MB 전송 한도에 맞춘 판은 환경 변수 CRF=17 처럼 준다 (12-24).
 - srt가 있으면 시간을 옮겨 하나의 SRT로 합친다 (out과 같은 이름 .srt).
 """
 import json
@@ -68,7 +69,7 @@ def main(spec_path: str, out: str) -> None:
         t0 += dur
     fc.append("".join(f"[v{i}][a{i}]" for i in range(len(segs))) + f"concat=n={len(segs)}:v=1:a=1[vout][aout]")
     cmd = ["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
-           "-c:v", "libx264", "-preset", "slow" if hq else "medium", "-crf", "16" if hq else "20", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+           "-c:v", "libx264", "-preset", "slow" if hq else "medium", "-crf", __import__("os").environ.get("CRF", "16" if hq else "20"), "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
            "-movflags", "+faststart", out]
     if "--srt-only" not in sys.argv:  # --srt-only: 영상은 두고 자막만 다시 만든다
         subprocess.run(cmd, check=True)
