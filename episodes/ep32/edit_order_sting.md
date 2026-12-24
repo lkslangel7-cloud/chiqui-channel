@@ -55,7 +55,6 @@
 - 1:29.5 `../ep01/audio/songs/bgm.wav` (0초부터 28.3초, 볼륨 0.3) — 배경음악
 - 1:57.8 `../ep01/audio/songs/ending.wav` (0초부터 19.56초, 볼륨 0.9) — 엔딩 주제가
 - 1:29.5 `audio/songs/drum_boom.wav` (0초부터 1.3초, 볼륨 0.9) — 효과음 쾅
-- 1:38.1 `audio/songs/drum_boom.wav` (0초부터 1.3초, 볼륨 0.6) — 효과음 쾅
 - 1:39.5 `audio/songs/drum_boom.wav` (0초부터 1.3초, 볼륨 0.8) — 효과음 쾅
 - 1:41.3 `audio/songs/drum_boom.wav` (0초부터 1.3초, 볼륨 0.6) — 효과음 쾅
 - 1:42.7 `audio/songs/drum_boom.wav` (0초부터 1.3초, 볼륨 0.9) — 효과음 쾅
