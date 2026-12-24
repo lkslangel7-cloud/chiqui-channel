@@ -48,7 +48,7 @@
     {
       "start": 29.0,
       "file": "clips/ep35_s07.mp4",
-      "from": 0,
+      "from": 1.6,
       "dur": 5.5,
       "note": "S07"
     },
@@ -132,7 +132,7 @@
     {
       "start": 95.8,
       "file": "clips/ep35_s07.mp4",
-      "from": 1.0,
+      "from": 1.6,
       "dur": 3.5,
       "note": "S07 (노래 끝 후렴 '초록불 건너요')"
     },
