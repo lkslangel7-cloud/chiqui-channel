@@ -1,0 +1,32 @@
+{
+ "segments": [
+  {
+   "file": "output/ep35_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep35_ko_v1_hq_nosubs.srt",
+   "label": "",
+   "from": 87.5,
+   "to": 92.0
+  },
+  {
+   "file": "output/ep35_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep35_ko_v1_hq_nosubs.srt",
+   "label": "",
+   "from": 0,
+   "to": 3.0
+  },
+  {
+   "file": "episodes/ep35/clips/title_card.mp4",
+   "srt": "episodes/ep35/clips/title_card.srt",
+   "label": "",
+   "from": 0,
+   "to": 3.0
+  },
+  {
+   "file": "output/ep35_ko_v1_hq_nosubs.mp4",
+   "srt": "output/ep35_ko_v1_hq_nosubs.srt",
+   "label": "",
+   "from": 3.0,
+   "to": 136.2
+  }
+ ]
+}

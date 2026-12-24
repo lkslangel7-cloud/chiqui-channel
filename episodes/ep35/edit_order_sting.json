@@ -1,0 +1,415 @@
+{
+ "title": "35화 빨간불 멈춰요! (짧은 인트로)",
+ "length": 136.2,
+ "draft": "완성",
+ "video": [
+  {
+   "start": 0.0,
+   "file": "../../branding/sting3_ko.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "note": "치키 타운 로고 인트로 3.0초"
+  },
+  {
+   "start": 3.0,
+   "file": "clips/ep35_s02.mp4",
+   "from": 0,
+   "dur": 3.5,
+   "note": "S02"
+  },
+  {
+   "start": 6.5,
+   "file": "clips/ep35_s03.mp4",
+   "from": 0,
+   "dur": 5.5,
+   "note": "S03"
+  },
+  {
+   "start": 12.0,
+   "file": "clips/ep35_s07.mp4",
+   "from": 0,
+   "dur": 5.5,
+   "note": "S07"
+  },
+  {
+   "start": 17.5,
+   "file": "clips/ep35_s04.mp4",
+   "from": 0,
+   "dur": 6.4,
+   "note": "S04 (노래 첫 후렴)"
+  },
+  {
+   "start": 23.9,
+   "file": "clips/ep35_s05.mp4",
+   "from": 0,
+   "dur": 4.3,
+   "note": "S05 (노래 첫 후렴 '빨간불 멈춰요')"
+  },
+  {
+   "start": 28.2,
+   "file": "clips/ep35_s07.mp4",
+   "from": 5.0,
+   "dur": 3.4,
+   "note": "S07 (노래 첫 후렴 '초록불 건너요')"
+  },
+  {
+   "start": 31.6,
+   "file": "clips/ep35_s15.mp4",
+   "from": 0,
+   "dur": 4.5,
+   "note": "S15 (노래 첫 후렴 '치키치키 안전')"
+  },
+  {
+   "start": 36.1,
+   "file": "clips/ep35_s09.mp4",
+   "from": 0,
+   "dur": 8.6,
+   "note": "S09 (노래 1절 로로도 멈춰)"
+  },
+  {
+   "start": 44.7,
+   "file": "clips/ep35_s10.mp4",
+   "from": 0,
+   "dur": 8.2,
+   "note": "S10 (노래 2절 토롱 천천히)"
+  },
+  {
+   "start": 52.9,
+   "file": "clips/ep35_s11.mp4",
+   "from": 0,
+   "dur": 8.3,
+   "note": "S11 (노래 3절 오른쪽 왼쪽)"
+  },
+  {
+   "start": 61.2,
+   "file": "clips/ep35_s12.mp4",
+   "from": 0,
+   "dur": 5.6,
+   "note": "S12 (노래 4절 '공을 따라')"
+  },
+  {
+   "start": 66.8,
+   "file": "clips/ep35_s06.mp4",
+   "from": 0,
+   "dur": 3.7,
+   "note": "S06 (노래 4절 '휴~ 기다려요')"
+  },
+  {
+   "start": 70.5,
+   "file": "clips/ep35_s06.mp4",
+   "from": 5.0,
+   "dur": 4.0,
+   "note": "S06 (노래 끝 후렴)"
+  },
+  {
+   "start": 74.5,
+   "file": "clips/ep35_s05.mp4",
+   "from": 5.0,
+   "dur": 4.3,
+   "note": "S05 (노래 끝 후렴 '빨간불 멈춰요')"
+  },
+  {
+   "start": 78.8,
+   "file": "clips/ep35_s07.mp4",
+   "from": 1.0,
+   "dur": 3.5,
+   "note": "S07 (노래 끝 후렴 '초록불 건너요')"
+  },
+  {
+   "start": 82.3,
+   "file": "clips/ep35_s15.mp4",
+   "from": 4.5,
+   "dur": 5.1,
+   "note": "S15 (노래 끝 후렴 '치키치키 안전')"
+  },
+  {
+   "start": 87.4,
+   "file": "clips/ep35_s13.mp4",
+   "from": 0,
+   "dur": 7.3,
+   "note": "S13"
+  },
+  {
+   "start": 94.7,
+   "file": "clips/ep35_s14.mp4",
+   "from": 0,
+   "dur": 5.0,
+   "note": "S14"
+  },
+  {
+   "start": 99.7,
+   "file": "clips/ep35_s15.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "note": "S15"
+  },
+  {
+   "start": 105.7,
+   "file": "clips/ep35_s16.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "note": "S16"
+  },
+  {
+   "start": 111.7,
+   "file": "clips/ep35_s17.mp4",
+   "from": 0,
+   "dur": 4.5,
+   "note": "S17"
+  },
+  {
+   "start": 116.2,
+   "file": "../ep04/clips/ep04_s20.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "엔딩 춤 (4화)"
+  },
+  {
+   "start": 126.2,
+   "file": "../ep05/clips/ep05_s18.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "엔딩 인사 (5화 무지개 아래 다섯 친구)",
+   "speed": 1.0
+  }
+ ],
+ "lines": [
+  {
+   "at": 7.3,
+   "audio": "audio/ko/01_bau.wav",
+   "who": "바우 할아버지",
+   "text": "빨간불은?"
+  },
+  {
+   "at": 8.8,
+   "audio": "audio/ko/02_all.wav",
+   "who": "모두",
+   "text": "멈춰요!"
+  },
+  {
+   "at": 12.8,
+   "audio": "audio/ko/03_bau.wav",
+   "who": "바우 할아버지",
+   "text": "초록불은?"
+  },
+  {
+   "at": 14.3,
+   "audio": "audio/ko/04_all.wav",
+   "who": "모두",
+   "text": "건너요!"
+  },
+  {
+   "at": 88.0,
+   "audio": "audio/ko/05_narr.wav",
+   "who": "내레이션",
+   "text": "치키는 어떻게 해야 할까?"
+  },
+  {
+   "at": 93.1,
+   "audio": "audio/ko/06_all.wav",
+   "who": "모두",
+   "text": "치키야, 멈춰!"
+  },
+  {
+   "at": 95.1,
+   "audio": "audio/ko/07_chiqui.wav",
+   "who": "치키",
+   "text": "휴~ 기다릴게요."
+  },
+  {
+   "at": 100.2,
+   "audio": "audio/ko/04_all.wav",
+   "who": "모두",
+   "text": "건너요!"
+  },
+  {
+   "at": 106.5,
+   "audio": "audio/ko/08_bau.wav",
+   "who": "바우 할아버지",
+   "text": "공룡들도 무리 지어 천천히 함께 걸었단다!"
+  },
+  {
+   "at": 112.2,
+   "audio": "audio/ko/21_all.wav",
+   "who": "모두",
+   "text": "와아~"
+  },
+  {
+   "at": 133.8,
+   "audio": "audio/ko/30_chiqui.wav",
+   "who": "치키",
+   "text": "안녕!"
+  }
+ ],
+ "music": [
+  {
+   "file": "../ep01/audio/songs/opening.wav",
+   "at": 0.2,
+   "from": 17.9,
+   "dur": 2.1,
+   "volume": 0.9,
+   "fade_out": 0.25,
+   "note": "치키치키 출발! (로고 인트로)"
+  },
+  {
+   "file": "../ep01/audio/songs/bgm.wav",
+   "at": 3.0,
+   "from": 0,
+   "dur": 15.1,
+   "volume": 0.3,
+   "fade_in": 1,
+   "fade_out": 1.5,
+   "note": "배경음악"
+  },
+  {
+   "file": "audio/songs/redlight_song_suno.wav",
+   "at": 17.5,
+   "from": 0,
+   "dur": 69.9,
+   "volume": 0.9,
+   "fade_out": 1,
+   "note": "노래"
+  },
+  {
+   "file": "../ep01/audio/songs/bgm.wav",
+   "at": 87.4,
+   "from": 0,
+   "dur": 29.2,
+   "volume": 0.3,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "note": "배경음악"
+  },
+  {
+   "file": "../ep01/audio/songs/ending.wav",
+   "at": 116.6,
+   "from": 0,
+   "dur": 19.56,
+   "volume": 0.9,
+   "note": "엔딩 주제가"
+  }
+ ],
+ "captions": [
+  {
+   "at": 20.0,
+   "end": 23.9,
+   "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+  },
+  {
+   "at": 23.9,
+   "end": 28.2,
+   "text": "빨간불 멈춰요 (멈춰!)"
+  },
+  {
+   "at": 28.2,
+   "end": 31.6,
+   "text": "초록불 건너요"
+  },
+  {
+   "at": 31.6,
+   "end": 34.7,
+   "text": "치키치키 안전!"
+  },
+  {
+   "at": 36.4,
+   "end": 38.1,
+   "text": "빨간불 반짝"
+  },
+  {
+   "at": 38.1,
+   "end": 40.9,
+   "text": "크앙! 로로도 멈춰"
+  },
+  {
+   "at": 40.9,
+   "end": 44.5,
+   "text": "기다려요 (멈춰!)"
+  },
+  {
+   "at": 44.9,
+   "end": 46.4,
+   "text": "초록불 반짝"
+  },
+  {
+   "at": 46.4,
+   "end": 49.3,
+   "text": "쭈욱~ 토롱 천천히"
+  },
+  {
+   "at": 49.3,
+   "end": 52.5,
+   "text": "건너가요 (건너!)"
+  },
+  {
+   "at": 52.9,
+   "end": 55.0,
+   "text": "오른쪽 왼쪽"
+  },
+  {
+   "at": 55.0,
+   "end": 58.1,
+   "text": "슝~ 피오가 살펴"
+  },
+  {
+   "at": 58.1,
+   "end": 60.8,
+   "text": "잘 보고요 (살펴!)"
+  },
+  {
+   "at": 61.5,
+   "end": 63.8,
+   "text": "치키가 공을 따라"
+  },
+  {
+   "at": 63.8,
+   "end": 66.9,
+   "text": "빨간불인데 (멈춰!)"
+  },
+  {
+   "at": 66.9,
+   "end": 70.5,
+   "text": "휴~ 기다려요 (휴~)"
+  },
+  {
+   "at": 70.7,
+   "end": 74.6,
+   "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+  },
+  {
+   "at": 74.6,
+   "end": 78.9,
+   "text": "빨간불 멈춰요 (멈춰!)"
+  },
+  {
+   "at": 78.9,
+   "end": 82.3,
+   "text": "초록불 건너요"
+  },
+  {
+   "at": 82.3,
+   "end": 85.5,
+   "text": "치키치키 안전!"
+  },
+  {
+   "at": 116.6,
+   "end": 120.0,
+   "text": "오늘도 재밌었지? (응!)"
+  },
+  {
+   "at": 120.0,
+   "end": 123.0,
+   "text": "바우 할아버지도 (허허!)"
+  },
+  {
+   "at": 123.0,
+   "end": 128.0,
+   "text": "안녕! 바이바이! 아디오스!"
+  },
+  {
+   "at": 128.0,
+   "end": 132.1,
+   "text": "내일 또 만나요, 크앙!"
+  }
+ ],
+ "sfx_suggestions": []
+}
