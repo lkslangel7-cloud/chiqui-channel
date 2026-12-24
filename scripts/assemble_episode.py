@@ -62,7 +62,10 @@ def main(ep_dir: str, out: str, no_subs: bool = False, order: str = "edit_order.
             args[-3] = str(half)  # 입력 길이를 절반만
             fc.append(f"[{i}:v]{slow}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p,split[pa{i}][pb{i}];[pb{i}]reverse[pr{i}];[pa{i}][pr{i}]concat=n=2:v=1:a=0[v{i}]")
             continue
-        fc.append(f"[{i}:v]{slow}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p[v{i}]")
+        # (2026-12-24) 24fps 클립을 30fps로 바꿀 때 조각마다 길이가 1프레임쯤 늘어나 뒤로 갈수록 영상이 소리보다 늦어졌다(32화 끝에서 0.27초).
+        # 조각 길이를 순서표의 dur에 딱 맞춘다(모자라면 마지막 프레임을 늘림).
+        fc.append(f"[{i}:v]{slow}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p,"
+                  f"tpad=stop_mode=clone:stop_duration=0.5,trim=duration={v['dur']},setpts=PTS-STARTPTS[v{i}]")
     if missing:
         print("그림으로 대신한 장면:", len(missing), "개")
     n = len(spec["video"])
