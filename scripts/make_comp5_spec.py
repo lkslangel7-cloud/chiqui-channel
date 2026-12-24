@@ -22,6 +22,9 @@ def music(ep):
 
 
 def src(ep):
+    b = f"output/ep{ep}_ko_body_hq_nosubs"  # (12-24) 27화부터는 완성본 맨 앞에 맛보기·제목 카드가 있어서, 그것이 없는 본편(body)을 쓴다
+    if V[ep]["no"] >= 27:
+        return b + ".mp4", b + ".srt"
     f = V[ep]["file"] + ("_nosubs" if V[ep]["no"] >= 16 else "")
     return f"output/{f}.mp4", f"output/{f}.srt"
 
@@ -52,7 +55,7 @@ for kind, order in (("story", story), ("songs", songs)):
         if kind == "story":
             a, b = 3.0, ending(ep)[0]
         else:
-            s = [x for x in music(ep) if x["file"].endswith("_song.wav")][0]
+            s = [x for x in music(ep) if "_song" in x["file"]][0]
             a, b = s["at"], s["at"] + s["dur"]
         ch.append((t, f'{V[ep]["short"]} ({V[ep]["theme"]})' if kind == "story" else V[ep]["short"]))
         segs.append(seg(ep, a, b, label(ep))); t += b - a

@@ -123,7 +123,25 @@ PROG = (f'<section class="panel" id="prog" role="tabpanel" hidden><header class=
         f'<div class="sum"><div><b>{_c(5)}</b><span>완성</span></div><div><b>{_c(2)}</b><span>그림 끝</span></div><div><b>{_c(3)}</b><span>영상 끝</span></div><div><b>{len(PR)}</b><span>전체</span></div></div>'
         f'<ul class="prl">{_rows}</ul></section>')
 
-tabs, panels = ['<a class="tab prog" href="#prog" data-ep="prog" role="tab"><span class="no">진행 현황</span></a>'], [PROG]
+# ---------- 모음집 탭 (2026-12-24): episodes/compilations/upload_info_<이름>.md 의 "## A. 이야기 모음 (m:ss)" / "## B. 노래 모음" ----------
+COMPS = ["27_31", "16_22", "23_26"]  # 최근 것부터. 새 모음집을 만들면 여기에 넣는다
+def comp_panel():
+    body = ""
+    for name in COMPS:
+        f = ROOT / f"episodes/compilations/upload_info_{name}.md"
+        for m in re.finditer(r"^## [AB]\. (이야기|노래) 모음 \((\d+:\d\d)\)\n(.*?)(?=^## |\Z)", f.read_text(encoding="utf-8"), re.M | re.S):
+            kind, ln, sec = m.groups(); k = "story" if kind == "이야기" else "songs"; cid = f"{k}_{name}"
+            boxes = "".join(f'<div class="copybox"><div class="cb-head"><span>{lab}</span><button type="button" class="copy" data-target="c{cid}-{i}">복사</button></div><pre id="c{cid}-{i}">{e(t)}</pre></div>'
+                            for i, (lab, t) in enumerate(re.findall(r"### (제목|설명|태그)\n+```\n(.*?)\n```", sec, re.S)))
+            png = ROOT / f"episodes/compilations/thumbnail_logo_{cid}.png"; th = out_dir / f"th/comp_{cid}.jpg"; fig = ""
+            if png.exists():
+                if not th.exists():
+                    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(png), "-q:v", "2", str(th)], check=True)
+                fig = f'<figure class="thumb"><img src="th/comp_{cid}.jpg" alt="{name.replace("_", "~")}화 {kind} 모음 썸네일" loading="lazy" width="1280" height="720"></figure>'
+            body += f'<section class="yt"><h3>{name.replace("_", "~")}화 {kind} 모음 · {ln}</h3>{fig}{boxes}</section>'
+    return f'<section class="panel" id="comp" role="tabpanel" hidden><header class="ph"><h2>모음집</h2><span class="hint">올릴 정보예요 · 설정은 본편과 같아요(아동용 예, 카테고리 교육)</span></header>{body}</section>'
+
+tabs, panels = ['<a class="tab prog" href="#prog" data-ep="prog" role="tab"><span class="no">진행 현황</span></a>', '<a class="tab prog" href="#comp" data-ep="comp" role="tab"><span class="no">모음집</span></a>'], [PROG, comp_panel()]
 for x in eps:
     ep = x["ep"]; n = x.get("no", int(ep)); done = "file" in x
     tabs.append(f'<a class="tab{" soon" if not done else ""}" href="#ep{ep}" data-ep="ep{ep}" role="tab"><span class="no">{n}화</span></a>')

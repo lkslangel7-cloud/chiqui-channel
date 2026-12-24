@@ -1,0 +1,53 @@
+{
+ "segments": [
+  {
+   "file": "output/ep27_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep27_ko_body_hq_nosubs.srt",
+   "from": 0,
+   "to": 3.0,
+   "label": ""
+  },
+  {
+   "file": "output/ep27_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep27_ko_body_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 164.4,
+   "label": "쉬~ 화장실!"
+  },
+  {
+   "file": "output/ep42_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep42_ko_body_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 157.8,
+   "label": "콜록콜록 에취!"
+  },
+  {
+   "file": "output/ep28_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep28_ko_body_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 126.0,
+   "label": "우산 쓰고 첨벙첨벙!"
+  },
+  {
+   "file": "output/ep31_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep31_ko_body_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 120.8,
+   "label": "퐁퐁 비눗방울!"
+  },
+  {
+   "file": "output/ep30_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_body_hq_nosubs.srt",
+   "from": 3.0,
+   "to": 120.5,
+   "label": "치키가 말했어요!"
+  },
+  {
+   "file": "output/ep30_ko_body_hq_nosubs.mp4",
+   "srt": "output/ep30_ko_body_hq_nosubs.srt",
+   "from": 120.5,
+   "to": 140.5,
+   "label": ""
+  }
+ ]
+}
