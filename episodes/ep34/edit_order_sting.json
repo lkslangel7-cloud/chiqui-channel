@@ -1,0 +1,407 @@
+{
+ "title": "34화 나 혼자 할래! (짧은 인트로)",
+ "length": 128.4,
+ "draft": "완성",
+ "video": [
+  {
+   "start": 0.0,
+   "file": "../../branding/sting3_ko.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "note": "치키 타운 로고 인트로 3.0초"
+  },
+  {
+   "start": 3.0,
+   "file": "clips/ep34_s02.mp4",
+   "from": 0,
+   "dur": 4.0,
+   "note": "S02"
+  },
+  {
+   "start": 7.0,
+   "file": "clips/ep34_s03.mp4",
+   "from": 0,
+   "dur": 4.0,
+   "note": "S03"
+  },
+  {
+   "start": 11.0,
+   "file": "clips/ep34_s04.mp4",
+   "from": 5.0,
+   "dur": 3.5,
+   "note": "S04"
+  },
+  {
+   "start": 14.5,
+   "file": "clips/ep34_s05.mp4",
+   "from": 0,
+   "dur": 3.5,
+   "note": "S05"
+  },
+  {
+   "start": 18.0,
+   "file": "clips/ep34_s06.mp4",
+   "from": 0,
+   "dur": 4.5,
+   "note": "S06"
+  },
+  {
+   "start": 22.5,
+   "file": "clips/ep34_s05.mp4",
+   "from": 4.5,
+   "dur": 5.5,
+   "note": "S05 (노래 첫 후렴)"
+  },
+  {
+   "start": 28.0,
+   "file": "clips/ep34_s02.mp4",
+   "from": 5.0,
+   "dur": 3.1,
+   "note": "S02 (노래 첫 후렴 '모자 쓰고 나가요')"
+  },
+  {
+   "start": 31.1,
+   "file": "clips/ep34_s06.mp4",
+   "from": 3.0,
+   "dur": 6.1,
+   "note": "S06 (노래 첫 후렴 '치키치키 혼자서')"
+  },
+  {
+   "start": 37.2,
+   "file": "clips/ep34_s07.mp4",
+   "from": 0,
+   "dur": 9.1,
+   "note": "S07 (노래 1절 로로)"
+  },
+  {
+   "start": 46.3,
+   "file": "clips/ep34_s09.mp4",
+   "from": 0,
+   "dur": 9.1,
+   "note": "S09 (노래 2절 토롱)"
+  },
+  {
+   "start": 55.4,
+   "file": "clips/ep34_s10.mp4",
+   "from": 0,
+   "dur": 9.0,
+   "note": "S10 (노래 3절 피오)"
+  },
+  {
+   "start": 64.4,
+   "file": "clips/ep34_s11.mp4",
+   "from": 0,
+   "dur": 8.1,
+   "note": "S11 (노래 4절 치키 '너무 커')"
+  },
+  {
+   "start": 72.5,
+   "file": "clips/ep34_s07.mp4",
+   "from": 5.0,
+   "dur": 3.2,
+   "note": "S07 (노래 끝 후렴)"
+  },
+  {
+   "start": 75.7,
+   "file": "clips/ep34_s09.mp4",
+   "from": 6.0,
+   "dur": 2.5,
+   "note": "S09 (노래 끝 후렴 '나 혼자 할래요')"
+  },
+  {
+   "start": 78.2,
+   "file": "clips/ep34_s10.mp4",
+   "from": 7.1,
+   "dur": 1.9,
+   "note": "S10 (노래 끝 후렴 '모자 쓰고')"
+  },
+  {
+   "start": 80.1,
+   "file": "clips/ep34_s12.mp4",
+   "from": 0,
+   "dur": 5.5,
+   "note": "S12 (노래 끝 후렴 '치키치키 혼자서')"
+  },
+  {
+   "start": 85.6,
+   "file": "clips/ep34_s13.mp4",
+   "from": 0,
+   "dur": 7.8,
+   "note": "S13"
+  },
+  {
+   "start": 93.4,
+   "file": "clips/ep34_s14.mp4",
+   "from": 0,
+   "dur": 4.5,
+   "note": "S14"
+  },
+  {
+   "start": 97.9,
+   "file": "clips/ep34_s15.mp4",
+   "from": 0,
+   "dur": 4.5,
+   "note": "S15"
+  },
+  {
+   "start": 102.4,
+   "file": "clips/ep34_s16.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "note": "S16"
+  },
+  {
+   "start": 108.4,
+   "file": "clips/ep34_s17.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "엔딩 (ep34_s17.mp4)"
+  },
+  {
+   "start": 118.4,
+   "file": "clips/ep34_s18.mp4",
+   "from": 0,
+   "dur": 10,
+   "note": "엔딩 (ep34_s18.mp4)"
+  }
+ ],
+ "lines": [
+  {
+   "at": 7.6,
+   "audio": "audio/ko/01_bau.wav",
+   "who": "바우 할아버지",
+   "text": "밖에 나가자, 모자 쓰고!"
+  },
+  {
+   "at": 11.9,
+   "audio": "audio/ko/02_chiqui.wav",
+   "who": "치키",
+   "text": "나 혼자 할래!"
+  },
+  {
+   "at": 15.1,
+   "audio": "audio/ko/20_all.wav",
+   "who": "모두",
+   "text": "좋아!"
+  },
+  {
+   "at": 18.4,
+   "audio": "audio/ko/03_chiqui.wav",
+   "who": "치키",
+   "text": "혼자서 쏙!"
+  },
+  {
+   "at": 86.0,
+   "audio": "audio/ko/04_chiqui.wav",
+   "who": "치키",
+   "text": "어? 깜깜해!"
+  },
+  {
+   "at": 88.4,
+   "audio": "audio/ko/05_narr.wav",
+   "who": "내레이션",
+   "text": "이건 누구 모자일까?"
+  },
+  {
+   "at": 93.7,
+   "audio": "audio/ko/06_all.wav",
+   "who": "모두",
+   "text": "할아버지 모자!"
+  },
+  {
+   "at": 95.6,
+   "audio": "audio/ko/22_all.wav",
+   "who": "모두",
+   "text": "하하하!"
+  },
+  {
+   "at": 98.6,
+   "audio": "audio/ko/21_all.wav",
+   "who": "모두",
+   "text": "와아~"
+  },
+  {
+   "at": 103.2,
+   "audio": "audio/ko/07_bau.wav",
+   "who": "바우 할아버지",
+   "text": "아기 공룡도 알에서 나와 쑥쑥 자랐단다!"
+  },
+  {
+   "at": 126.0,
+   "audio": "audio/ko/30_chiqui.wav",
+   "who": "치키",
+   "text": "안녕!"
+  }
+ ],
+ "music": [
+  {
+   "file": "../ep01/audio/songs/opening.wav",
+   "at": 0.2,
+   "from": 17.9,
+   "dur": 2.1,
+   "volume": 0.9,
+   "fade_out": 0.25,
+   "note": "치키치키 출발! (로고 인트로)"
+  },
+  {
+   "file": "../ep01/audio/songs/bgm.wav",
+   "at": 3.0,
+   "from": 0,
+   "dur": 20.1,
+   "volume": 0.3,
+   "fade_in": 1,
+   "fade_out": 1.5,
+   "note": "배경음악"
+  },
+  {
+   "file": "audio/songs/myself_song_suno.wav",
+   "at": 22.5,
+   "from": 0,
+   "dur": 63.1,
+   "volume": 0.9,
+   "fade_out": 1,
+   "note": "노래"
+  },
+  {
+   "file": "../ep01/audio/songs/bgm.wav",
+   "at": 85.6,
+   "from": 0,
+   "dur": 23.2,
+   "volume": 0.3,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "note": "배경음악"
+  },
+  {
+   "file": "../ep01/audio/songs/ending.wav",
+   "at": 108.8,
+   "from": 0,
+   "dur": 19.56,
+   "volume": 0.9,
+   "note": "엔딩 주제가"
+  }
+ ],
+ "captions": [
+  {
+   "at": 23.3,
+   "end": 26.7,
+   "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+  },
+  {
+   "at": 26.7,
+   "end": 29.2,
+   "text": "나 혼자 할래요 (혼자서!)"
+  },
+  {
+   "at": 29.2,
+   "end": 31.1,
+   "text": "모자 쓰고 나가요"
+  },
+  {
+   "at": 31.1,
+   "end": 33.8,
+   "text": "치키치키 혼자서!"
+  },
+  {
+   "at": 37.3,
+   "end": 39.5,
+   "text": "노란 모자 쏙"
+  },
+  {
+   "at": 39.5,
+   "end": 41.7,
+   "text": "크앙! 로로 혼자서"
+  },
+  {
+   "at": 41.7,
+   "end": 45.0,
+   "text": "잘했어요 (쏙!)"
+  },
+  {
+   "at": 46.5,
+   "end": 48.5,
+   "text": "초록 모자 쏙"
+  },
+  {
+   "at": 48.5,
+   "end": 50.8,
+   "text": "쭈욱~ 토롱 고개 숙여"
+  },
+  {
+   "at": 50.8,
+   "end": 54.7,
+   "text": "잘했어요 (쏙!)"
+  },
+  {
+   "at": 55.5,
+   "end": 57.6,
+   "text": "하늘색 모자 쏙"
+  },
+  {
+   "at": 57.6,
+   "end": 59.6,
+   "text": "슝~ 피오 혼자서"
+  },
+  {
+   "at": 59.6,
+   "end": 63.5,
+   "text": "잘했어요 (쏙!)"
+  },
+  {
+   "at": 64.5,
+   "end": 66.7,
+   "text": "치키 모자는 너무 커"
+  },
+  {
+   "at": 66.7,
+   "end": 69.2,
+   "text": "앞이 안 보여요 (깜깜!)"
+  },
+  {
+   "at": 69.2,
+   "end": 72.3,
+   "text": "누구 모자? (누구?)"
+  },
+  {
+   "at": 72.5,
+   "end": 75.7,
+   "text": "쿵쿵 쾅! 쿵쿵 쾅!"
+  },
+  {
+   "at": 75.7,
+   "end": 78.2,
+   "text": "나 혼자 할래요 (혼자서!)"
+  },
+  {
+   "at": 78.2,
+   "end": 80.1,
+   "text": "모자 쓰고 나가요"
+  },
+  {
+   "at": 80.1,
+   "end": 82.8,
+   "text": "치키치키 혼자서!"
+  },
+  {
+   "at": 108.8,
+   "end": 112.2,
+   "text": "오늘도 재밌었지? (응!)"
+  },
+  {
+   "at": 112.2,
+   "end": 115.2,
+   "text": "바우 할아버지도 (허허!)"
+  },
+  {
+   "at": 115.2,
+   "end": 120.2,
+   "text": "안녕! 바이바이! 아디오스!"
+  },
+  {
+   "at": 120.2,
+   "end": 124.3,
+   "text": "내일 또 만나요, 크앙!"
+  }
+ ],
+ "sfx_suggestions": []
+}
