@@ -4,6 +4,8 @@
 순서표 `story_ep27_31.json`, `songs_ep27_31.json` → `python3 -I scripts/make_compilation.py <json> <out.mp4>` (순서표는 `python3 -I scripts/make_comp5_spec.py 27_31 27,42,28,31,30 31,42,30,27,28`, 폴더 번호).
 재료는 맛보기·제목 카드가 없는 본편 `output/epXX_ko_body_hq_nosubs.mp4`(`scripts/assemble_episode.py episodes/epXX <출력> --no-subs --order=edit_order_sting.json`).
 
+사용자에게 보낸 것은 전송 한도(400MB)에 맞춘 한 파일짜리 `output/compilation_{story,songs}_ep27_31_one.mp4`(CRF=21.5 / 17, 원본과 SSIM 0.99, 12-24).
+
 맨 앞에 로고 3초를 한 번, 맨 끝에 엔딩을 한 번만 넣었다. 화가 바뀔 때 왼쪽 위에 4초 동안 제목이 뜬다(화 번호 없이).
 
 ## A. 이야기 모음 (11:37)
