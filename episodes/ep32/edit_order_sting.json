@@ -349,6 +349,16 @@
    "fade_in": 0,
    "fade_out": 0.1,
    "note": "효과음 쾅"
+  },
+  {
+   "file": "audio/songs/band_instruments.wav",
+   "at": 0,
+   "from": 0,
+   "dur": 137.4,
+   "volume": 0.8,
+   "fade_in": 0,
+   "fade_out": 0,
+   "note": "악기 소리(작은북·큰북·피리·마라카스)"
   }
  ],
  "captions": [

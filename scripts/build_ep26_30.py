@@ -236,6 +236,11 @@ if want("ep32"):
   P = 39.5 + 67.0
   boom("ep32", [(P + 0.05, 0.9), (P + 10.0, 0.8), (P + 11.8, 0.6), (P + 13.2, 0.9), (P + 14.6, 0.7), (P + 15.8, 0.7)])
   new_farewell("ep32")
+  # (2026-12-29 사용자 요청) 악기 소리 트랙. 만들기: python3 scripts/make_band_sfx.py (시간은 edit_order_sting.json 기준)
+  _p = R / "ep32" / "edit_order_sting.json"; _d = json.loads(_p.read_text(encoding="utf-8"))
+  if not any("band_instruments" in x["file"] for x in _d["music"]):
+    _d["music"].append(dict(file="audio/songs/band_instruments.wav", at=0, **{"from": 0}, dur=137.4, volume=0.8, fade_in=0, fade_out=0, note="악기 소리(작은북·큰북·피리·마라카스)"))
+    _p.write_text(json.dumps(_d, ensure_ascii=False, indent=1), encoding="utf-8")
 
 # 33화(폴더 ep33) 미안해, 괜찮아! — 노래 sorry_song_fixed.wav 78.6초(끝 후렴이 잘려 이어 붙임), 앞 4.8초를 잘라 씀. 시간은 받아쓰기 − 4.8.
 # 사과·용서 대사를 노래 앞에서 끝내고 노래가 되풀이한다. 노래 뒤는 블록을 더 높이.

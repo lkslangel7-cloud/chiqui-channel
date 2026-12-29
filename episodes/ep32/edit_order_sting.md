@@ -60,6 +60,7 @@
 - 1:42.7 `audio/songs/drum_boom.wav` (0초부터 1.3초, 볼륨 0.9) — 효과음 쾅
 - 1:44.1 `audio/songs/drum_boom.wav` (0초부터 1.3초, 볼륨 0.7) — 효과음 쾅
 - 1:45.3 `audio/songs/drum_boom.wav` (0초부터 1.3초, 볼륨 0.7) — 효과음 쾅
+- 0:00.0 `audio/songs/band_instruments.wav` (0초부터 137.4초, 볼륨 0.8) — 악기 소리(작은북·큰북·피리·마라카스)
 
 ## 효과음 (캡컷 무료 효과음에서 검색)
 
